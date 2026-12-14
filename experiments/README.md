@@ -1,6 +1,49 @@
 # Reproduce the experiments
 
-Run the commands below from the repository root with Python 3.10 or later. Each experiment has a saved example output. The curve, ordered-event and missing-bit checks use only the standard library.
+Run the commands below from the repository root with Python 3.10 or later. The new round scripts regenerate their own output files. Earlier checks have saved examples below. The curve, ordered-event and missing-bit checks use only the standard library.
+
+## Two universes
+
+[Download the bilingual HTML file](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-universes.html) or [view its source](two-universes.html). Open the downloaded file locally. Choose **Česky** or **English** at any point to keep playing in the other language. To hear the two reference patterns, expand the sound panel and press a rhythm button. The app uses no network resources.
+
+Try a pair of different ticks. The phase counts on the two rows will agree. Undo both choices and follow the green suggestions from the first look. Even the hardest secret will be identified in five looks. See [note 15](../research/15-two-skies-and-the-limits-of-waiting.md) for what counts as a look.
+
+## Round 07
+
+The next two rounds use Python, NumPy and SciPy. We reproduced them with Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0. Run in a fresh checkout. Each evaluation creates or replaces files in its own `vystupy` (outputs) folder. The scripts need no model calls or downloads after dependency installation.
+
+~~~sh
+python3 -m pip install numpy scipy
+(
+  cd experiments/round-07
+  python3 -B evaluate.py
+  python3 -B diagnostics.py
+)
+~~~
+
+[Evaluation](round-07/evaluate.py) regenerates all four ride classifications and the F4, F1 and F4b tables in [note 12](../research/12-the-third-block.md). [Diagnostics](round-07/diagnostics.py) repeats the F4 run to check cancellation and score the model-aware controls. Expect 96.075% versus 97.625% on the rides and 0, 1, 18 uninformative F4 tables for the unhinted, hinted and fixed bits.
+
+The release starts from the [frozen optical fit](round-07/optika/par.json) and the two fixed rules. It regenerates test rides, without repeating the original design session or fitting on the 60 development rides. The pattern solvers retrain on each new calibration set. The CSV and JSON keys retain the working labels. `bez` and `s` mean without and with a hint. `plne`, `zkracene` and `pevne` refer to full duration, capped duration and fixed bit. `souhrn.json` is the summary.
+
+## Round 08
+
+~~~sh
+(
+  cd experiments/round-08
+  python3 -B evaluate.py
+  python3 -B choices.py
+  python3 -B scores.py
+  python3 -B theory.py
+  python3 -B clocks.py
+)
+~~~
+
+- [Evaluation](round-08/evaluate.py) calculates the results in [note 14](../research/14-can-agents-find-the-threshold.md). [Choices](round-08/choices.py) regenerates 360 labelled calibrations and checks the 1,800 decisions made without the true generator. [Scores](round-08/scores.py) independently integrates the sensor response and checks all 2,160 scores including the model-aware upper bound. Its secondary bootstrap uses a different seed. See `vystupy/vysledek.json` for the reported intervals.
+- The three groups are `hlavni` (main), `slaba` (weaker) and `slozena` (folded sensor). The six columns correspond to the rows of the published table in order. The main means should begin 71.02%, 84.97%, 83.96%. Check that all six final control means equal 50%.
+- [Theory](round-08/theory.py) checks the integrals and inversion in [note 13](../research/13-what-survives-a-redraw.md), finite differences through horizon 25 and parity through length 8. [Clocks](round-08/clocks.py) checks all phases and returns worst-case minima of 8, 6 and 5 in [note 15](../research/15-two-skies-and-the-limits-of-waiting.md).
+- Optionally run `node test-app.cjs` from [round-08](round-08/) after running `clocks.py`. The [test](round-08/test-app.cjs) uses a minimal document and audio mock. It covers both languages, all 24 starts, repeated and distinct pairs, the two fixed schedules, recommendations, undo, reset and timing of both rhythms. It does not test browser rendering or audible output.
+
+The original working files used local checksums to lock the submissions before evaluation. These public scripts contain the evaluation seeds directly. They reproduce computations from fixed programs. They do not authenticate the time at which those programs were chosen.
 
 ## Two rides, one bit
 

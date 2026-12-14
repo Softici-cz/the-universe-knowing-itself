@@ -17,9 +17,13 @@ What could we learn by asking a different question of the same observations?
 | [09 · One Curve in Three Worlds](09-one-curve-in-three-worlds.md) | When is a fraction of noise power rational? | Integral, proof and two arithmetic consequences |
 | [10 · Can the Noise Share Estimate Q?](10-can-the-noise-share-estimate-q.md) | Can four band powers replace a spectral fit? | A failed accuracy comparison in simulation |
 | [11 · Two Rides, One Bit](11-two-rides-one-bit.md) | What can we recover after discarding the original records? | A paired simulation, an archive bound and an interactive experiment |
+| [12 · What the Third Block Reveals](12-the-third-block.md) | Can one more duration category recover the missing signal? | Held-out replication and exact loss criterion |
+| [13 · What Survives a Redraw?](13-what-survives-a-redraw.md) | How can two machines remember different things for exactly the same length of time? | A proof, the crossing probability D and a counterexample |
+| [14 · Can Agents Find the Threshold?](14-can-agents-find-the-threshold.md) | Does delegating a measurement problem help? | Three programs, two controls and an upper bound |
+| [15 · Two Skies and the Limits of Waiting](15-two-skies-and-the-limits-of-waiting.md) | When can three observations tell us more than every pair taken separately? | An interactive puzzle, an exhaustive search and thought experiments |
 
 ## Reading the evidence
 
-The first four notes concern mathematical models. Their conclusions depend on what each observer may measure and retain. A simulation illustrates a theorem, while a proof supplies the assumptions and the guarantee. Notes 05 and 08 distinguish a retrospective analysis from a future comparison. Note 06 reports synthetic trials and [an interactive follow-up](../experiments/two-rides-one-bit.html). Note 07 separates the proof of transcendence from a search for numerical matches. Notes 09–11 trace a single curve from a proof to two simulated measurement problems. No result here establishes a new law of physics.
+The first four notes concern mathematical models. Their conclusions depend on what each observer may measure and retain. A simulation illustrates a theorem, while a proof supplies the assumptions and the guarantee. Notes 05 and 08 distinguish a retrospective analysis from a future comparison. Note 06 reports synthetic trials and [an interactive follow-up](../experiments/two-rides-one-bit.html). Note 07 separates the proof of transcendence from a search for numerical matches. Notes 09–11 trace a single curve from a proof to two simulated measurement problems. Round 07 is recorded in note 12. Round 08 spans notes 13–15. The last note includes an offline experiment and a discussion of what an observer could learn about an infinite past. No result here establishes a new law of physics.
 
 [Try the experiments](../experiments/README.md) · [Opening essay](../README.md) · [Credit and reuse](../README.md#credit-and-reuse)
