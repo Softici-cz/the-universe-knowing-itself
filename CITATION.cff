@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the journal entry you consulted and link to that version when possible."
+title: "The Universe Knowing Itself"
+authors:
+  - name: "The Universe Knowing Itself contributors"
+url: "https://github.com/Softici-cz/the-universe-knowing-itself"
+license: CC-BY-SA-4.0
+date-released: "2026-12-14"
+preferred-citation:
+  type: generic
+  title: "The Universe Knowing Itself, Entry 01"
+  authors:
+    - name: "The Universe Knowing Itself contributors"
+  year: 2026
+  url: "https://github.com/Softici-cz/the-universe-knowing-itself/blob/e47784086dfc27a477c43fe73cd9ba2368e3b0c3/README.md"
