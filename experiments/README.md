@@ -1,6 +1,6 @@
 # Reproduce the experiments
 
-Run the commands below from the repository root with Python 3.10 or later. Each experiment has a saved example output. The first two use only the standard library.
+Run the commands below from the repository root with Python 3.10 or later. Each experiment has a saved example output. The curve, ordered-event and missing-bit checks use only the standard library.
 
 ## Two rides, one bit
 
@@ -9,8 +9,17 @@ Run the commands below from the repository root with Python 3.10 or later. Each 
 1. View **Power over time**. The two peaks have equal height and occur at different times.
 2. Select **Sorted values**. Both rides have the same theoretical power quantiles when time is sampled uniformly. Sorting removes the timing.
 3. Set **Energy share** to 50%. Ride A has collected 46.36% of its total energy. Ride B has collected 50%. At 100% the gap vanishes.
+4. Compare the halfway rule with the agent’s 62.5% rule. Simulate a batch, then raise the bit flip probability to 10% and simulate again. Both rules use the same photons and the same flip per photon. A simulation fluctuates around the model prediction.
 
-The example uses [the two equal distributions in note 03](../research/03-two-universes-identical-observations.md) to turn [note 06](../research/06-choosing-what-to-record.md) into a proposed sensor experiment. It shows model predictions. No physical measurements were used.
+[Note 11](../research/11-two-rides-one-bit.md) explains the assumptions. The demo generates its own samples locally and makes no network requests.
+
+~~~sh
+python3 experiments/curve_and_rides.py
+~~~
+
+Compare the [saved output](curve-and-rides-output.txt) with the [calculation](curve_and_rides.py). It integrates the curve from [note 09](../research/09-one-curve-in-three-worlds.md), computes binomial accuracy under three noise levels and checks the archive bound using exact fractions. It covers the ideal share formula in [note 10](../research/10-can-the-noise-share-estimate-q.md), without rerunning that estimator benchmark.
+
+The [grouped archive counts](archive-profiles.csv) are sufficient for the two tests in note 11. Each of the first three columns gives six counts ordered by the number of ones from zero through five. A_selected and B_selected count gate patterns with bit 1. R counts all allowed later patterns. The last column is multiplicity. These are aggregate statistics for the 150 fresh pairs from round 06, separate from the earlier 400-pair benchmark below.
 
 ## Watch the two observers
 

@@ -14,9 +14,12 @@ What could we learn by asking a different question of the same observations?
 | [06 · Choosing What to Record](06-choosing-what-to-record.md) | Can a program choose a useful bit without knowing the rules? | Held-out synthetic tests and noise controls |
 | [07 · A Near Miss and Infinitely Many Transcendental Waiting Times](07-a-near-miss-and-transcendental-waiting-times.md) | Why is the mean so close to a root of tan x = 2x? | A numerical search and a proof for infinitely many means |
 | [08 · Which Measurement Would Separate the Models?](08-which-measurement-would-separate-the-models.md) | Which combination survives measurement noise? | A sensitivity test and a conditional prediction |
+| [09 · One Curve in Three Worlds](09-one-curve-in-three-worlds.md) | When is a fraction of noise power rational? | Integral, proof and two arithmetic consequences |
+| [10 · Can the Noise Share Estimate Q?](10-can-the-noise-share-estimate-q.md) | Can four band powers replace a spectral fit? | A failed accuracy comparison in simulation |
+| [11 · Two Rides, One Bit](11-two-rides-one-bit.md) | What can we recover after discarding the original records? | A paired simulation, an archive bound and an interactive experiment |
 
 ## Reading the evidence
 
-The first four notes concern mathematical models. Their conclusions depend on what each observer may measure and retain. A simulation illustrates a theorem, while a proof supplies the assumptions and the guarantee. Notes 05 and 08 distinguish a retrospective analysis from a future comparison. Note 06 reports synthetic trials and [an interactive follow-up](../experiments/two-rides-one-bit.html). Note 07 separates the proof of transcendence from a search for numerical matches. No result here establishes a new law of physics.
+The first four notes concern mathematical models. Their conclusions depend on what each observer may measure and retain. A simulation illustrates a theorem, while a proof supplies the assumptions and the guarantee. Notes 05 and 08 distinguish a retrospective analysis from a future comparison. Note 06 reports synthetic trials and [an interactive follow-up](../experiments/two-rides-one-bit.html). Note 07 separates the proof of transcendence from a search for numerical matches. Notes 09–11 trace a single curve from a proof to two simulated measurement problems. No result here establishes a new law of physics.
 
 [Try the experiments](../experiments/README.md) · [Opening essay](../README.md) · [Credit and reuse](../README.md#credit-and-reuse)

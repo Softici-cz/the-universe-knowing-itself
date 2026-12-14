@@ -12,7 +12,20 @@ canvas{display:block;width:100%;height:265px}
 #hint{font:20px/1.42 Georgia;margin:12px 0 0}.sub{color:#45616a;font-size:14px;margin-top:18px}summary{font-weight:600;cursor:pointer}details{border-top:1px solid #bccbc5;padding-top:14px}code{overflow-wrap:anywhere}
 @media(max-width:560px){main{padding:20px 12px}section{padding:14px}button{font-size:12px;padding:7px 10px}header,.legend{font-size:11px}.nums{font-size:12px}.nums strong{font-size:17px}.legend{gap:10px}canvas{height:225px}}
 header{align-items:center;gap:8px}header button{font:600 13px system-ui;letter-spacing:normal;padding:5px 12px}.nums div{min-width:0}.nums strong{overflow-wrap:anywhere}.sub{line-height:1.55}.credit{margin:20px 0 0;font-size:13px}a{color:#006c67}button:focus-visible,input:focus-visible{outline:3px solid #2567ab;outline-offset:3px}@media(max-width:480px){.nums strong{font-size:15px}.nums div{font-size:12px}.control input{min-width:90px}}</style>
-<style>html[lang=en] [lang=cs],html[lang=cs] [lang=en]{display:none}</style>
+<style>html[lang=en] [lang=cs],html[lang=cs] [lang=en]{display:none}
+.lab h2{margin:0 0 10px;font:normal clamp(26px,4vw,36px)/1.15 Georgia}
+.lab{margin:20px auto}.lab .control{background:#edf3ee;border-radius:10px;padding:12px}
+#rate,#mark{width:5em;text-align:right;font-variant-numeric:tabular-nums}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.rule{--ink:#086966;border-top:3px solid var(--ink);padding-top:12px;color:#183c46;display:grid;grid-template-rows:auto 1fr auto auto auto auto;gap:7px}
+.rule:last-child{--ink:#9b451c}.rule h3{margin:0;font:600 16px system-ui;color:var(--ink)}.rule p{font-size:14px;margin:0 0 6px}
+.rule div{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;justify-content:space-between;font-size:14px}
+.rule strong{font:600 clamp(17px,2.1vw,22px) system-ui;color:var(--ink);font-variant-numeric:tabular-nums}
+.rule .bar{background:#e5ebe8;overflow:hidden;border-radius:6px;height:7px}.bar i{display:block;height:100%;background:var(--ink)}
+.rule small{font-size:13px;font-variant-numeric:tabular-nums}.lab .sub{margin:14px 0 0}#simulate{background:#183c46;color:white}
+.lab button:hover{border-color:#183c46}#reading{font:20px/1.35 Georgia;margin:14px 0 0}
+@media(max-width:600px){.rules{grid-template-columns:1fr;gap:20px}.rule{gap:4px}.lab .control input{min-width:100px}.lab .control label{flex:1 0 100%}}
+</style>
 <main>
 <header><span>THE UNIVERSE KNOWING ITSELF</span><button id="language" type="button">Česky</button></header>
 <h1><span lang="en">Two rides, one bit</span><span lang="cs">Dvě jízdy, jeden bit</span></h1>
@@ -25,7 +38,7 @@ header{align-items:center;gap:8px}header button{font:600 13px system-ui;letter-s
 <b class="b">B · <span lang="en">symmetric ride</span><span lang="cs">symetrická jízda</span></b>
 </div>
 <canvas id="graph" role="img"></canvas>
-<label class="control"><span id="label">Time</span><input id="pos" type="range" min="0" max="100" step="1" value="50"><output id="mark" for="pos">50%</output></label>
+<label class="control"><span id="label">Time</span><input id="pos" type="range" min="0" max="100" step="0.5" value="50"><output id="mark" for="pos">50%</output></label>
 <div class="nums" aria-live="polite">
 <div class="a"><span lang="en">Ride A</span><span lang="cs">Jízda A</span><strong id="va"></strong></div>
 <div class="b"><span lang="en">Ride B</span><span lang="cs">Jízda B</span><strong id="vb"></strong></div>
@@ -34,14 +47,48 @@ header{align-items:center;gap:8px}header button{font:600 13px system-ui;letter-s
 <p id="hint"></p></section>
 <p lang="en" class="sub">Compare all three views. In “Energy share”, set the slider to 50%. For each photon we can save just one bit. Did it arrive in the first half? We need many detections to tell the rides apart.</p>
 <p lang="cs" class="sub">Vyzkoušej všechny tři pohledy. V režimu „Podíl energie“ nastav 50 %. Pro každý zachycený foton stačí uchovat odpověď na otázku, zda přišel před tímto předělem. Jediný foton k rozlišení jízd nestačí.</p>
+<section class="lab" aria-labelledby="labtitle">
+<h2 id="labtitle"><span lang="en">Which question survives the noise?</span><span lang="cs">Která otázka obstojí v šumu?</span></h2>
+<p lang="en">Take 2,000 photons per ride. Each rule counts a different set of arrivals and predicts A or B. Try changing the chance that the detector flips a bit. The thresholds stay fixed.</p>
+<p lang="cs">Při každé jízdě zachytíme 2 000 fotonů. Každé pravidlo počítá jiné přílety a tipuje A nebo B. Změň pravděpodobnost, že čidlo otočí odpověď. Rozhodovací meze zůstanou stejné.</p>
+<div class="control">
+<label for="noise"><span lang="en">Bit flip probability</span><span lang="cs">Pravděpodobnost chyby</span></label>
+<input id="noise" type="range" min="0" max="10" step=".5" value="0">
+<output id="rate" for="noise">0%</output>
+</div>
+<div class="rules" aria-live="polite">
+<article class="rule">
+<h3><span lang="en">Before 50% · original</span><span lang="cs">Před 50 % · původní otázka</span></h3>
+<p><span lang="en">Choose A for 962 or fewer early photons.</span><span lang="cs">Zvol A při nejvýše 962 časných fotonech.</span></p>
+<div><span lang="en">Model accuracy</span><span lang="cs">Přesnost modelu</span><strong id="halfBA"></strong></div>
+<div class="bar" aria-hidden="true"><i id="halfBar"></i></div>
+<small><span lang="en">False alarms</span><span lang="cs">Falešné poplachy</span> · <span id="halfFalse"></span></small>
+<div><span lang="en">Simulated accuracy</span><span lang="cs">Přesnost v simulaci</span><strong id="halfMC">—</strong></div>
+</article>
+<article class="rule">
+<h3><span lang="en">After 62.5% · agent</span><span lang="cs">Po 62,5 % · otázka agenta</span></h3>
+<p><span lang="en">Choose A for 759 or more late photons.</span><span lang="cs">Zvol A při alespoň 759 pozdních fotonech.</span></p>
+<div><span lang="en">Model accuracy</span><span lang="cs">Přesnost modelu</span><strong id="lateBA"></strong></div>
+<div class="bar" aria-hidden="true"><i id="lateBar"></i></div>
+<small><span lang="en">False alarms</span><span lang="cs">Falešné poplachy</span> · <span id="lateFalse"></span></small>
+<div><span lang="en">Simulated accuracy</span><span lang="cs">Přesnost v simulaci</span><strong id="lateMC">—</strong></div>
+</article>
+</div>
+<div class="control"><button type="button" id="simulate"><span lang="en">Simulate 1,000 rides</span><span lang="cs">Simulovat 1 000 jízd</span></button>
+<button type="button" id="reset"><span lang="en">Reset</span><span lang="cs">Obnovit</span></button>
+<output id="batch"></output></div>
+<p id="reading" aria-live="polite"></p>
+<p class="sub" lang="en">Accuracy averages the two success rates. A false alarm means calling B a ride of type A. Each batch uses 500 rides of each type, with the same photons and bit errors for both rules. Changing the noise clears the last batch. The chart above is independent of this test.</p>
+<p class="sub" lang="cs">Přesnost je průměrem úspěšností pro A a B. Falešný poplach znamená, že jízdu B označíme jako A. V každé sadě je 500 jízd od každého typu. Obě pravidla dostávají stejné fotony se stejnými chybami. Změna šumu smaže poslední výsledek. Horní graf je na tomto testu nezávislý.</p>
+</section>
 <details><summary><span lang="en">How the model works</span><span lang="cs">Jak je model sestrojený</span></summary>
 <p lang="en">A sensor moves along one side of an equilateral triangle, always facing a point source at the opposite vertex. Let u be the fraction of travel time elapsed and y the fraction of the path covered. Power relative to the starting point is 1/(1 − y + y²).</p>
 <p lang="en">Ride A follows <code>y = u²</code>. For B set <code>z = 2u − 1</code> and <code>y = (1 + z√(2 − z²))/2</code>. Then y(1 − y) equals u²(1 − u²) for A and 4u²(1 − u)² for B. These have the same distribution at a uniformly sampled time. Their power quantiles coincide and both power curves integrate to C.</p>
 <p lang="en">This theoretical example combines analytic curves with numerical integration. We assume a steady spectrum and intensity, linear detection, no background and no time-dependent losses. A finite sample can give different histograms.</p>
 <p lang="cs">Zdroj je v protějším vrcholu rovnostranného trojúhelníku. Čidlo se stále natáčí ke zdroji. Čas u i poloha y jsou podíly z celkové doby a délky jízdy. Poměr výkonu vůči startu je 1/(1 − y + y²).</p>
 <p lang="cs">A má polohu <code>y = u²</code>. Pro B zaveď <code>z = 2u − 1</code> a zvol <code>y = (1 + z√(2 − z²))/2</code>. Pak je y(1 − y) rovno u²(1 − u²) pro A a 4u²(1 − u)² pro B. Pro rovnoměrný čas mají tyto výrazy stejné rozdělení. Při seřazení tedy vidíme stejnou kvantilovou funkci. Plocha pod oběma křivkami výkonu je C.</p>
-<p lang="cs">Jde o teoretický návrh po pátém kole. Graf používá analytické průběhy a numerickou integraci. Bodový zdroj má konstantní intenzitu a spektrum. Předpokládáme lineární detekci bez pozadí a bez ztrát závislých na čase. Histogram konečného vzorku se může lišit.</p></details>
-<p class="credit">The Universe Knowing Itself contributors · <a href="https://github.com/Softici-cz/the-universe-knowing-itself/blob/main/research/06-choosing-what-to-record.md">06 / Choosing What to Record</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+<p lang="cs">Jde o simulaci idealizovaného modelu. Graf používá analytické průběhy a numerickou integraci. Bodový zdroj má konstantní intenzitu a spektrum. Předpokládáme lineární detekci bez pozadí a bez ztrát závislých na čase. Histogram konečného vzorku se může lišit.</p></details>
+<p class="credit"><a href="https://github.com/Softici-cz/the-universe-knowing-itself/blob/main/research/11-two-rides-one-bit.md">11 / Two Rides, One Bit</a> · The Universe Knowing Itself contributors · <a href="https://github.com/Softici-cz/the-universe-knowing-itself/blob/main/research/06-choosing-what-to-record.md">06 / Choosing What to Record</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
 </main>
 <script>
 'use strict';
@@ -115,7 +162,7 @@ function draw() {
     return local((100*x).toFixed(3)) + (gap ? (cs ? ' p. b.' : ' pp') : percent);
   }
   byId('label').textContent = mode===1 ? (cs?'Percentil':'Percentile') : (cs?'Časový předěl':'Time');
-  byId('mark').textContent = Math.round(100*u)+percent;
+  byId('mark').textContent = local(Math.round(200*u)/2)+percent;
   byId('va').textContent = fmt(f(u));
   byId('vb').textContent = fmt(g(u));
   byId('dif').textContent = fmt(Math.abs(f(u)-g(u)),true);
@@ -142,10 +189,85 @@ function refresh() {
   byId('hint').textContent = hints[mode];
   canvas.setAttribute('aria-label',names[mode]+'. '+hints[mode]);
   draw();
+  showNoise();
 }
 buttons.forEach((b,i) => b.onclick = () => {mode=i; refresh()});
 byId('language').onclick = () => {cs=!cs; refresh()};
 byId('pos').oninput = draw;
+// The count above each split is binomial. Work outward from its mode.
+const photons = 2000;
+const times = curves[2].map(f => [f(.5), f(.625)]);
+function tail(p, limit) {
+  const m = Math.floor((photons+1)*p);
+  let all=1, yes=Number(m>=limit), weight=1;
+  for(let i=m; i<photons; i++){
+    weight *= (photons-i)/(i+1)*p/(1-p);
+    all += weight;
+    if (i+1>=limit) yes += weight;
+  }
+  weight=1;
+  for(let i=m; i>0; i--){
+    weight *= i/(photons-i+1)*(1-p)/p;
+    all += weight;
+    if (i-1>=limit) yes += weight;
+  }
+  return yes/all;
+}
+const errorRate = () => Number(byId('noise').value)/100;
+const pct = r => cs ? (100*r).toFixed(2).replace('.',',')+' %' : (100*r).toFixed(2)+'%';
+let simulated=null, batchNo=0;
+function showNoise(){
+  const e=errorRate();
+  byId('rate').textContent=String(Math.round(e*1000)/10).replace('.',cs?',':'.')+(cs?' %':'%');
+  const scores = ['half','late'].map((key,j) => {
+    // At fixed N, <=962 early counts is equivalent to >=1038 late counts.
+    const [hit,fa] = times.map(t=>tail(e+(1-2*e)*(1-t[j]), j===0 ? 1038 : 759));
+    const ba = (hit+1-fa)/2;
+    byId(key+'BA').textContent=pct(ba);
+    byId(key+'Bar').setAttribute('style','width:'+100*ba+'%');
+    byId(key+'False').textContent=pct(fa);
+    byId(key+'MC').textContent=simulated ? pct(simulated[j]/1000) : '—';
+    return ba;
+  });
+  byId('batch').textContent=simulated ? (cs?'Sada ':'Batch ')+batchNo : '';
+  const ahead = scores[1]>scores[0];
+  const diff = (100*Math.abs(scores[1]-scores[0])).toFixed(2);
+  byId('reading').textContent = cs
+    ? (ahead?'Otázka agenta':'Původní otázka')+' vede podle modelu o '+diff.replace('.',',')+' p. b.'
+    : (ahead?'The agent’s rule':'The original rule')+' leads by '+diff+' percentage points in the model.';
+}
+function clearNoise(){
+  batchNo=0;
+  simulated=null;
+  showNoise();
+}
+byId('noise').oninput=clearNoise;
+byId('reset').onclick=()=>{byId('noise').value=0;clearNoise()};
+byId('simulate').onclick=()=>{
+  // Same seed by batch number so the same photons can be tested at different noise levels.
+  let seed = (0x1234abcd + (++batchNo)*7919)>>>0;
+  function uniform(){
+    seed = (seed+0x6D2B79F5)>>>0;
+    let x = Math.imul(seed^(seed>>>15),seed|1);
+    x ^= x+Math.imul(x^(x>>>7),x|61);
+    return ((x^(x>>>14))>>>0)/4294967296;
+  }
+  const e = errorRate();
+  simulated=[0,0];
+  times.forEach(([half,late],kind)=>{
+    for(let i=0;i<500;i++){
+      let earlyCount=0, lateCount=0;
+      for(let j=0;j<photons;j++){
+        const quantile=uniform(), flip=uniform()<e;
+        earlyCount+=Number((quantile<half)!==flip);
+        lateCount+=Number((quantile>late)!==flip);
+      }
+      simulated[0]+=Number((earlyCount<=962)===(kind===0));
+      simulated[1]+=Number((lateCount>=759)===(kind===0));
+    }
+  });
+  showNoise();
+};
 window.addEventListener('resize',draw);
 refresh();
 </script></html>

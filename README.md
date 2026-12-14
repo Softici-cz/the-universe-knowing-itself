@@ -12,9 +12,9 @@ This journal follows a question from philosophy into experiments you can check. 
 
 **[Two Rides, One Bit](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-rides-one-bit.html)** · [View source](experiments/two-rides-one-bit.html) · English / Česky
 
-Two sensors collect the same total energy. Can you tell which one accelerated steadily? Open the downloaded HTML file in a browser. Switch from **Power over time** to **Sorted values**, then compare **Energy share** halfway through the ride. Both interactive experiments work offline.
+Two sensors collect the same total energy. Can you tell which one accelerated steadily? Open the downloaded HTML file in a browser. Switch from **Power over time** to **Sorted values**, then compare **Energy share** halfway through the ride. Compare two timing rules on simulated photons. Add bit errors and see which rule holds up. Both interactive experiments work offline.
 
-## Eight research notes
+## Eleven research notes
 
 | Read | What you can check |
 | --- | --- |
@@ -26,6 +26,9 @@ Two sensors collect the same total energy. Can you tell which one accelerated st
 | [06 · Choosing What to Record](research/06-choosing-what-to-record.md) | Can a program choose a useful bit without knowing the rules? |
 | [07 · A Near Miss and Infinitely Many Transcendental Waiting Times](research/07-a-near-miss-and-transcendental-waiting-times.md) | Why is the mean so close to a root of tan x = 2x? |
 | [08 · Which Measurement Would Separate the Models?](research/08-which-measurement-would-separate-the-models.md) | Which combination survives measurement noise? |
+| [09 · One Curve in Three Worlds](research/09-one-curve-in-three-worlds.md) | When is a fraction of noise power rational? |
+| [10 · Can the Noise Share Estimate Q?](research/10-can-the-noise-share-estimate-q.md) | Can four band powers replace a spectral fit? |
+| [11 · Two Rides, One Bit](research/11-two-rides-one-bit.md) | What can we recover after discarding the original records? |
 
 **Another experiment.** Download [Two Observers, One Stream](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-observers.html) as an HTML file and open it locally. You can also [run the Python checks](experiments/README.md) or [browse the evidence by type](research/README.md).
 

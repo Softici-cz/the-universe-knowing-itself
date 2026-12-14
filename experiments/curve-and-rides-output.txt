@@ -1,0 +1,17 @@
+Q= 0.2500000   I=0.3474994879   B=0.8849001795
+Q= 0.4330127   I=0.5668123013   B=0.8333333333
+Q= 0.5000000   I=0.6426990817   B=0.8183098862
+Q= 1.0000000   I=1.1655711615   B=0.7420256475
+Q= 3.5000000   I=3.4141963187   B=0.6210128238
+Q=13.0000000   I=11.1986259194   B=0.5484051295
+50.0%  flips  0%  hit 0.943314  false alarm 0.046754  BA 0.948280
+50.0%  flips  5%  hit 0.895533  false alarm 0.046754  BA 0.924390
+50.0%  flips 10%  hit 0.823817  false alarm 0.046754  BA 0.888531
+62.5%  flips  0%  hit 0.969502  false alarm 0.029326  BA 0.970088
+62.5%  flips  5%  hit 0.997315  false alarm 0.281835  BA 0.857740
+62.5%  flips 10%  hit 0.999888  false alarm 0.765022  BA 0.617433
+62.0%  flips  0%  hit 0.969976  false alarm 0.029763  BA 0.970106
+62.0%  flips  5%  hit 0.996912  false alarm 0.265671  BA 0.865620
+62.0%  flips 10%  hit 0.999836  false alarm 0.732543  BA 0.633647
+Archive pairs with equal laws 131, different 19, unresolved 0
+Expected accuracy bound 56.3333%
