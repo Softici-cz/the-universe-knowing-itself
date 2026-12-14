@@ -1,0 +1,98 @@
+# The Universe Knowing Itself
+
+*An open research journal on mathematics, observation, and intelligence · Entry 01 · 14 December 2026*
+
+> What if humanity already has the information needed to discover a fundamental law of nature, but has yet to build an intelligence capable of putting it together?
+
+A civilization has never seen a circle. Could it still discover π? If its scientists knew the number only as the average length of a wait, how would we recognize that we were talking about the same thing?
+
+This journal follows a question from philosophy into small experiments that other people can check. We are starting with what an observer can learn from a sequence of events. We hope to take the same question to measurements of cosmic expansion.
+
+## Where the question came from
+
+Looking at the branches of a tree, I can ask how the tree came to have that shape. I can also step back and ask why the world has regularities that I can understand at all. Our conversation began with a question about God. When I say “nature arranged it that way,” how much have I explained?
+
+The tree, the person looking at it, and the person's idea of how a tree grows all arose in the same universe. In that modest sense, one part of the universe can already study another. Could building artificial intelligence be a continuation of that process?
+
+The title leaves open whether the universe as a whole has any intention. Our experiments address a narrower question. **What can an observer learn by changing the way it examines the evidence it already has?**
+
+## The mistake we want to remember
+
+Imagine a universe that shares just one physical feature with ours. Time passes there as it does here.
+
+For a while, we found ourselves discussing a universe in which *only time exists*.
+
+We had quietly erased everything we could not name. The world we meant to imagine might be extraordinarily rich. Its inhabitants might take for granted properties for which we have no concepts. It was our description that was empty.
+
+Could we be making the same mistake about our own universe?
+
+## What mathematics would they discover?
+
+Give an observer in that world the ability to distinguish events, remember their order, and compare two values of some unfamiliar property. Each ability is an extra assumption. The passage of time alone guarantees none of them.
+
+Now the observer can ask how long a pattern lasts. Another observer might see the same events and choose a different stopping rule. Which regularities survive a change of observer? Which arise from the way we count?
+
+Our working hypothesis is that **the mathematics an intelligence discovers depends in part on the relationship between the structure of its world and the operations it can perform**. Two intelligences might reach the same relationship through entirely different experiences. They might also struggle to translate one another's questions.
+
+Three questions deserve separate treatment.
+
+- Can an observer recognize a relationship that previously escaped it?
+- Can an observer use that relationship to bring about an event that would otherwise never occur?
+- Could a mathematical statement become true because an observer discovers it?
+
+Evidence for either of the first two claims would still leave the third open.
+
+## A small experiment you can check
+
+A device records two readings per trial. An observer keeps only the total. We want to know whether the second reading was higher than the first.
+
+| Trial | First reading | Second reading | Stored total | Did the reading rise? |
+| --- | ---: | ---: | ---: | --- |
+| A | 2 | 5 | 7 | Yes |
+| B | 5 | 2 | 7 | No |
+
+If both original readings are still in the archive, computing their difference answers the question. If the total is all that survives, every method receives the same input for these two trials. Any definite answer based on that input alone must be wrong in at least one case.
+
+The distinction matters when we say “humanity already has the data.” Who has the original records? What was discarded? Which assumptions does the person or machine doing the analysis bring to the problem?
+
+## How we plan to test the idea
+
+| Question | Test | What would change our view? |
+| --- | --- | --- |
+| Can a different representation help? | Give competing methods the same records, prior information, and computational budget. Compare predictions on unseen cases. | An apparent advantage disappears when both methods receive the same information. |
+| Is the evidence sufficient? | Look for two admissible models that agree on every available observation and disagree on the target. | One such pair rules out a guaranteed unique answer under those assumptions. |
+| Have we found a meaningful constant? | Derive the candidate, vary the units and counting rules, and ask what it predicts beyond the data used to find it. | A change of convention explains the number or the prediction fails on fresh data. |
+
+For a first application in physics, we want to study the expansion history of the universe. Can a different combination of existing measurements help distinguish explanations of cosmic acceleration? If two explanations remain compatible with the evidence, which additional observation would best separate them?
+
+A useful discovery might be a number, a symmetry, or a way of comparing quantities usually studied apart. **We have no new result about dark energy to report.**
+
+## Why publish the questions now?
+
+Once we know the outcome, it will be tempting to tell a story in which we knew where we were going all along. We want to preserve the moment when we mistook an unfamiliar world for an empty one. That mistake might save someone else a detour.
+
+This first entry records the motivation and open questions ahead of the fourth research round's evaluation. Detailed solutions and held-out examples are omitted while blind tests are in progress. Future entries should include assumptions, failed approaches, reproducible checks, and corrections.
+
+**When did you last understand something new without acquiring a single new observation?** If you have an example, [open an issue](https://github.com/Softici-cz/the-universe-knowing-itself/issues/new) describing what was already recorded, the question you wanted to answer, and the step that made the connection visible. Counterexamples are especially welcome.
+
+## Further reading
+
+- [Philosophy of Mathematics](https://plato.stanford.edu/entries/philosophy-mathematics/), Stanford Encyclopedia of Philosophy
+- [Two new diagnostics of dark energy](https://arxiv.org/abs/0807.3548), Sahni, Shafieloo and Starobinsky (2008)
+- [DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints](https://arxiv.org/abs/2503.14738), DESI Collaboration (2025)
+
+## Credit and reuse
+
+The original journal text and illustrations in this repository are licensed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0). External works retain their own terms.
+
+You may share and adapt the material, including for commercial purposes. When sharing it, credit the contributors, link to the source and license, and indicate any changes. If you share an adaptation, license your contributions under the same or a compatible license. See the [full terms](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en).
+
+Here is one way to credit this entry.
+
+> The Universe Knowing Itself contributors (2026). [*The Universe Knowing Itself*, Entry 01](https://github.com/Softici-cz/the-universe-knowing-itself). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+If our questions inspire independent research, we welcome a citation even where copyright does not require one. A link to the specific version you read will help others retrace your steps.
+
+---
+
+*This journal grew out of a conversation in Czech between a human and ChatGPT. AI agents have helped design and check model experiments. This is a working research journal and has not undergone peer review.*
