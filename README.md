@@ -1,12 +1,26 @@
 # The Universe Knowing Itself
 
-*An open research journal on mathematics, observation, and intelligence · Entry 01 · 14 December 2026*
+*An open research journal on mathematics, observation, and intelligence · Updated 14 December 2026*
 
 > What if humanity already has the information needed to discover a fundamental law of nature, but has yet to build an intelligence capable of putting it together?
 
 A civilization has never seen a circle. Could it still discover π? If its scientists knew the number only as the average length of a wait, how would we recognize that we were talking about the same thing?
 
-This journal follows a question from philosophy into small experiments that other people can check. We are starting with what an observer can learn from a sequence of events. We hope to take the same question to measurements of cosmic expansion.
+This journal follows a question from philosophy into experiments you can check. Start with a particle on a line, then ask what the same reasoning can tell us about the expansion of the universe.
+
+## Five research notes
+
+| Read | What you can check |
+| --- | --- |
+| [01 · Discovering π in a Universe Without Circles](research/01-pi-without-circles.md) | A proof linking a random walk to a waiting time |
+| [02 · Finding e at the First Descent](research/02-e-at-the-first-descent.md) | Two observers reading the same sequence |
+| [03 · Two Universes, Identical Observations](research/03-two-universes-identical-observations.md) | Identical waiting-time distributions and a near match with tan x = 2x |
+| [04 · The Mathematics of the Missing Bit](research/04-the-mathematics-of-the-missing-bit.md) | One extra yes-or-no answer per trial distinguishes the two rules |
+| [05 · Does Humanity Already Have Enough Data?](research/05-does-humanity-already-have-enough-data.md) | Synthetic experiments and an interim study of cosmic expansion |
+
+**Try it yourself.** Download [Two Observers, One Stream](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-observers.html) as an HTML file and open it locally. You can also [run the Python checks](experiments/README.md) or [browse the evidence by type](research/README.md).
+
+The first four notes give mathematical results under explicit assumptions. The cosmology study is exploratory. We have no evidence here of a new constant or law of nature.
 
 ## Where the question came from
 
@@ -55,7 +69,7 @@ If both original readings are still in the archive, computing their difference a
 
 The distinction matters when we say “humanity already has the data.” Who has the original records? What was discarded? Which assumptions does the person or machine doing the analysis bring to the problem?
 
-## How we plan to test the idea
+## How we test the idea
 
 | Question | Test | What would change our view? |
 | --- | --- | --- |
@@ -63,7 +77,7 @@ The distinction matters when we say “humanity already has the data.” Who has
 | Is the evidence sufficient? | Look for two admissible models that agree on every available observation and disagree on the target. | One such pair rules out a guaranteed unique answer under those assumptions. |
 | Have we found a meaningful constant? | Derive the candidate, vary the units and counting rules, and ask what it predicts beyond the data used to find it. | A change of convention explains the number or the prediction fails on fresh data. |
 
-For a first application in physics, we want to study the expansion history of the universe. Can a different combination of existing measurements help distinguish explanations of cosmic acceleration? If two explanations remain compatible with the evidence, which additional observation would best separate them?
+Our [first application in physics](research/05-does-humanity-already-have-enough-data.md) studies the expansion history of the universe. Can a different combination of existing measurements help distinguish explanations of cosmic acceleration? If two explanations remain compatible with the evidence, which additional observation would best separate them?
 
 A useful discovery might be a number, a symmetry, or a way of comparing quantities usually studied apart. **We have no new result about dark energy to report.**
 
@@ -71,7 +85,7 @@ A useful discovery might be a number, a symmetry, or a way of comparing quantiti
 
 Once we know the outcome, it will be tempting to tell a story in which we knew where we were going all along. We want to preserve the moment when we mistook an unfamiliar world for an empty one. That mistake might save someone else a detour.
 
-This first entry records the motivation and open questions ahead of the fourth research round's evaluation. Detailed solutions and held-out examples are omitted while blind tests are in progress. Future entries should include assumptions, failed approaches, reproducible checks, and corrections.
+The [original entry](https://github.com/Softici-cz/the-universe-knowing-itself/blob/e47784086dfc27a477c43fe73cd9ba2368e3b0c3/README.md) records our questions before the fourth round was evaluated. The notes above include results from that round, failed approaches and follow-up calculations.
 
 **When did you last understand something new without acquiring a single new observation?** If you have an example, [open an issue](https://github.com/Softici-cz/the-universe-knowing-itself/issues/new) describing what was already recorded, the question you wanted to answer, and the step that made the connection visible. Counterexamples are especially welcome.
 
@@ -87,9 +101,9 @@ The original journal text and illustrations in this repository are licensed unde
 
 You may share and adapt the material, including for commercial purposes. When sharing it, credit the contributors, link to the source and license, and indicate any changes. If you share an adaptation, license your contributions under the same or a compatible license. See the [full terms](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en).
 
-Here is one way to credit this entry.
+For a specific note, include its title and a link to the version you used. Here is a suggested citation for the journal.
 
-> The Universe Knowing Itself contributors (2026). [*The Universe Knowing Itself*, Entry 01](https://github.com/Softici-cz/the-universe-knowing-itself). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+> The Universe Knowing Itself contributors (2026). [*The Universe Knowing Itself*](https://github.com/Softici-cz/the-universe-knowing-itself). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 If our questions inspire independent research, we welcome a citation even where copyright does not require one. A link to the specific version you read will help others retrace your steps.
 

@@ -1,0 +1,11 @@
+Profiles up to reflection, finite means: (8778, 2211)
+A yes-continue, yes-stop, no-continue, no-stop: (12, 12, 4, 92)
+B yes-continue, yes-stop, no-continue, no-stop: (0, 24, 16, 80)
+1 trials: correct A 10.000000%, correct B 100%, equal priors 55.000000%
+10 trials: correct A 65.132156%, correct B 100%, equal priors 82.566078%
+29 trials: correct A 95.289871%, correct B 100%, equal priors 97.644936%
+Tail probabilities agree exactly for m = 0 through 44
+Mean waiting time: (1.165571161547921483, 1.165571161547921484)
+First positive root of tan(x) = 2x: (1.165561185207211306, 1.165561185207211307)
+Difference: (0.000009976340710176, 0.000009976340710177)
+Relative difference (ppm): (8.5592595539, 8.5592595540)

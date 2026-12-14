@@ -1,0 +1,16 @@
+Exact checks passed.
+Steps  Return probability  Interval from exact walk counts
+    2        0.5000000000  (2.66666666, 4.00000000)
+   20        0.1761970520  (3.06770380, 3.22108900)
+  200        0.0563484790  (3.13378749, 3.14945643)
+ 2000        0.0178390111  (3.14080774, 3.14237815)
+20000        0.0056418253  (3.14151411, 3.14167120)
+Biased walk, p=0.6, 200 steps, uncorrected: 11065.957463
+Bounds from 40 terms, rounded outwards
+Pairs:  (3.1415926535892, 3.1415926535930)
+Rise:   (2.7182818284590, 2.7182818284591)
+Simulation, 100000 trials, seed 1401
+At home after 200 steps: 5672/100000
+Walk statistic (finite, noisy): 3.108333
+Pairs mean: 3.143260  estimated standard error: 0.006648
+Rise mean: 2.714830  estimated standard error: 0.002756

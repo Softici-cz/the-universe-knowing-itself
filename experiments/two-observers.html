@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two observers, one stream · The Universe Knowing Itself</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ee;color:#153342;font:16px/1.5 system-ui,sans-serif}
+main{width:min(980px,94%);margin:32px auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{font-size:.77rem;letter-spacing:.08em;font-weight:650;color:#16665c;padding:12px 0;border-bottom:1px solid}
+h1,h2,.big{font-family:Georgia,serif;font-weight:400;line-height:1.13}h1{font-size:clamp(2rem,5vw,3.8rem);margin:28px 0 10px}p{margin:8px 0 16px}
+h2{font-size:1.6rem;margin:4px 0 12px}.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+section{padding:21px 24px;border:1px solid #d5dad3;border-radius:12px;background:#fffefa}
+.kicker{font-size:.77rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#516471}
+button{color:white;background:#11675e;border:1px solid #11675e;border-radius:7px;cursor:pointer;font:inherit;font-weight:600;padding:9px 16px}button:hover{background:#10473f}
+button.light{color:#174c49;background:transparent}button.light:hover{background:#e2eee8}
+.ctrl,.values{display:flex;gap:8px;flex-wrap:wrap}.values{margin:14px 0}
+.values b{display:grid;place-items:center;min-width:42px;padding:8px;background:#e4eeea;border-radius:6px;font-size:1.25rem;font-variant-numeric:tabular-nums}
+.values b:first-child{background:#183c46;color:white}
+.note{font-size:.88rem;color:#4f6269}.trace{padding-top:12px;border-top:1px solid #ddd}
+.big{font-size:2.6rem;font-variant-numeric:tabular-nums;letter-spacing:-.03em}.teal{color:#11675e}.rust{color:#a24523}
+.stats{padding:16px 0 2px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+svg{display:block;width:100%;margin:16px 0 4px}svg text{font:13px system-ui;fill:#536871}
+footer{letter-spacing:0;border-bottom:0;border-top:1px solid;margin-top:24px}a{color:inherit}
+@media(max-width:680px){main{margin:8px auto}.board{grid-template-columns:1fr}section{padding:16px}.big{font-size:1.85rem}.values b{min-width:30px;font-size:1rem}button{padding:8px 10px;font-size:14px}svg text{font-size:18px}}
+</style>
+<main>
+<header><span>THE UNIVERSE KNOWING ITSELF</span><span>EXPERIMENTS &nbsp; / &nbsp; 01 + 02</span></header>
+<h1>Two observers, one stream</h1>
+<p>Give two observers the same sequence of events. Change what they count. Which averages emerge?</p>
+<section><div class="row"><span class="kicker" id="label">Worked example</span><div class="ctrl"><button class="light" id="original">Example</button><button id="again">Draw a new sequence</button></div></div>
+<div class="values" id="sequence"></div>
+<div class="note">Only the order matters. The first value is highlighted. For new sequences, 1 means the smallest value. Events appear in the order observed.</div></section>
+<div class="board"><section><div class="kicker teal">Observer A · Pairs</div><h2>Same side of the first?</h2>
+<p>Skip the first value. Read two values at a time until both are below it or both are above it. Count all values in the pairs.</p>
+<div class="trace" id="pairs"></div></section>
+<section><div class="kicker rust">Observer B · First descent</div><h2>Lower than the previous one?</h2>
+<p>Count from the first value until a value is lower than its predecessor. Include the value that breaks the run.</p>
+<div class="trace" id="rise"></div></section></div>
+<section><div class="row"><div><div class="kicker">Independent trials</div><h2 id="count">0 trials</h2></div><div class="ctrl"><button class="light" id="reset">Reset</button><button id="small">+100</button><button id="many">+10,000</button></div></div>
+<div class="stats" aria-live="polite"><div class="teal">A · Mean values read<div class="big" id="am"></div></div><div class="rust">B · Mean values read<div class="big" id="bm"></div></div></div>
+<svg viewBox="0 0 740 215" role="img" aria-label="Running averages of counts by trial number. Dashed lines show theoretical means."></svg>
+<div class="note">Horizontal axis · Number of trials. Vertical axis · Mean count. Dashed lines mark π and e for comparison only. The demonstration above is separate from the sample.</div>
+</section>
+<p class="note">Each new event takes a random position among all events seen so far, with every position equally likely. This models the order of independent observations from one continuous distribution. The simulation uses your browser’s pseudorandom generator. Expect different results on each run.</p>
+<footer><span>The Universe Knowing Itself contributors</span><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+function trial(){
+ const a=[1];let p=0,r=0;
+ while(!p||!r){
+  const k=1+Math.floor(Math.random()*(a.length+1));
+  for(let i=0;i<a.length;i++) if(a[i]>=k) a[i]++;
+  a.push(k);
+  if(!r && k<a[a.length-2]) r=a.length;
+  if(!p && a.length%2===1 && (a[a.length-2]<a[0])===(k<a[0])) p=a.length-1;
+ }
+ return {a,p,r};
+}
+function show({a,p,r},label){
+ el('label').textContent=label;
+ el('sequence').replaceChildren(...a.map(v=>{const b=document.createElement('b');b.textContent=v;return b}));
+ let msg=[];
+ for(let i=1;i<=p;i+=2) msg.push('('+a[i]+', '+a[i+1]+') '+(i+1===p?'stop':'continue'));
+ el('pairs').textContent='Reference '+a[0]+'. '+msg.join(' · ')+'. Count = '+p+'.';
+ el('rise').textContent=a.slice(0,r).join(' → ')+'. '+a[r-1]+' is below '+a[r-2]+'. Count = '+r+'.';
+}
+let n,sumA,sumB,points;
+function reset(){n=sumA=sumB=0;points=[];draw()}
+function add(m){
+ for(let j=1;j<=m;j++){
+  const t=trial();n++;sumA+=t.p;sumB+=t.r;
+  if(n%10===0)points.push([n,sumA/n,sumB/n]);
+ }
+ draw()
+}
+function draw(){
+ el('count').textContent=n.toLocaleString('en-US')+' trials';
+ el('am').textContent=n?(sumA/n).toFixed(5):'—';
+ el('bm').textContent=n?(sumB/n).toFixed(5):'—';
+ const stride=Math.max(1,Math.ceil(points.length/450));
+ const pts=points.filter((p,i)=>i%stride===0||i===points.length-1);
+ const lo=Math.min(2.4,...pts.flatMap(p=>p.slice(1)))-.05;
+ const hi=Math.max(3.4,...pts.flatMap(p=>p.slice(1)))+.05;
+ const x=i=>48+625*i/(n||1), y=v=>172-146*(v-lo)/(hi-lo);
+ let html='';
+ for(let i=0;i<=4;i++){
+ const v=lo+i*(hi-lo)/4;
+ html+='<text x="0" y="'+(y(v)+4)+'">'+v.toFixed(2)+'</text><path d="M48 '+y(v)+'h625" stroke="#d8dfdf"/>';
+ }
+ for(const [i,t,c,name] of [[1,Math.PI,'#11675e','π'],[2,Math.E,'#a24523','e']]){
+  html+='<path d="M48 '+y(t)+'h625" stroke="'+c+'" stroke-dasharray="6 5"/><text x="686" y="'+(y(t)+5)+'">'+name+'</text>';
+  html+='<polyline fill="none" stroke="'+c+'" stroke-width="2.6" points="'+pts.map(p=>x(p[0])+','+y(p[i])).join(' ')+'"/>';
+ }
+ html+='<text x="48" y="205">0</text>';
+ if(n)html+='<text x="673" text-anchor="end" y="205">'+n.toLocaleString('en-US')+'</text>';
+ document.querySelector('svg').innerHTML=html;
+}
+el('original').onclick=()=>show({a:[7,2,9,8,3,4,6],p:6,r:2},'Worked example');
+el('again').onclick=()=>show(trial(),'Random order');
+el('small').onclick=()=>add(100);
+el('many').onclick=()=>add(10000);
+el('reset').onclick=reset;
+el('original').click();reset();add(100);
+</script>
+</html>

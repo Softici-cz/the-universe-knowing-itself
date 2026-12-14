@@ -1,0 +1,4 @@
+13 measurements, 11 degrees of freedom
+Omega_m = 0.297462
+h r_d = 101.539772 Mpc
+chi^2 = 10.271041
