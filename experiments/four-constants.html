@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four constants · The Universe Knowing Itself</title>
+<style>
+:root{color-scheme:dark;--base:#0a1a23;--panel:#102936;--white:#f7f6ec;--dim:#b3cbd2;--line:#355461;--green:#84e4c4;--gold:#ffcb83;--blue:#8dc9ff;--mono:ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--white);font:16px/1.53 system-ui,sans-serif;background:radial-gradient(ellipse at 93% -10%,#194758,transparent 58%),var(--base);min-height:100vh}
+main{width:min(1020px,100%);margin:auto;padding:26px 30px}
+header,footer,.row,.switches,.legend,.line{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{font:12px/1.55 var(--mono);letter-spacing:1.6px;color:var(--dim);padding:0 0 16px;border-bottom:1px solid var(--line)}
+header b,.green,output,summary{color:var(--green)}.gold{color:var(--gold)}.blue{color:var(--blue)}
+h1,h2,.num{font:400 clamp(40px,6.6vw,67px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:28px 0 10px}
+h2{font-size:clamp(28px,4.5vw,39px);margin:0 0 12px}
+p{margin:8px 0 14px;max-width:76ch}
+.lead{font-size:18px;color:#d4e4e6;max-width:68ch;margin:0 0 20px}
+button,input,summary{cursor:pointer}
+button{color:var(--white);background:#193644;font:600 15px/1.3 system-ui,sans-serif;min-height:42px;padding:10px 15px;border:1px solid #476777;border-radius:12px}
+button:hover{border-color:var(--green)}
+button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid white;outline-offset:3px}
+button[aria-pressed=true]{color:#102d2b;background:var(--green);border-color:var(--green)}
+.switches,.legend{justify-content:flex-start;gap:9px;flex-wrap:wrap;margin:15px 0}
+.legend{color:var(--dim);gap:22px;font-size:14px}
+.legend b:before{content:"";display:inline-block;width:9px;height:9px;background:currentColor;border-radius:50%;margin-right:7px}
+.pane{display:grid;grid-template-columns:31.5% 1fr;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--panel)}
+aside,article{padding:25px;min-width:0}
+aside{background:#0d222c;border-right:1px solid var(--line)}
+label{display:block;font-weight:600;font-size:15px}
+output{font:600 18px var(--mono)}
+.small,small,details{color:var(--dim);font-size:14px}
+input[type=range]{accent-color:var(--green);width:100%;margin:12px 0 0;height:24px}
+aside p{margin:4px 0 20px}aside button{width:100%;font-size:14px}
+aside .ctrl+.ctrl{margin-top:22px}
+aside .options{display:grid;gap:9px;margin:12px 0}
+.row{flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 21px;margin:18px 0 5px}
+.tile{border-top:1px solid var(--line);padding-top:12px;min-width:0}
+.num{font-size:clamp(28px,4.5vw,44px);margin:4px 0 8px;line-height:1.14;font-variant-numeric:tabular-nums}
+.label{font:15px/1.5 var(--mono)}
+.important{margin:18px 0 0;border-left:3px solid var(--blue);background:#163340;color:#e3eef0;padding:14px 16px}
+details{margin-top:18px;border-top:1px solid var(--line);padding:14px 0 2px}
+summary{font-weight:600;font-size:15px}
+details p{margin-bottom:6px}
+.formula{font:15px/1.7 var(--mono);color:var(--gold);overflow-wrap:anywhere}
+.plot{margin:10px 0;padding:12px 12px 16px;border-radius:14px;background:#0b202b}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.axes{font:12px/1.5 var(--mono);color:var(--dim);display:flex;justify-content:space-between;gap:5px}
+.tick{border-bottom:1px solid var(--line);margin:8px 0 5px}
+.readout{margin:15px 0}
+.readout b{font:20px/1.4 var(--mono);color:var(--gold)}
+.sc{height:10px;overflow:hidden;border-radius:6px;background:#27434f;margin:6px 0 10px}
+.sc i{height:100%;background:var(--green);display:block;border-radius:6px}
+.sc i.gold{background:var(--gold)}
+footer{letter-spacing:.3px;border-top:1px solid var(--line);border-bottom:0;margin-top:24px;padding-top:16px;font-size:12px}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:16px}.pane{display:block}aside{border-right:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:18px}aside,article{padding:17px}aside p{margin-bottom:0}aside .ctrl+.ctrl{margin:0}.ctrl.wide{grid-column:span 2}aside .options{display:flex;gap:6px;flex-wrap:wrap}aside .options button{flex:1;min-width:90px}header{font-size:10px;letter-spacing:1px}.lead{font-size:16px}.switches button{flex:1;font-size:14px;padding:9px 10px}.grid{gap:10px}.num{font-size:clamp(23px,6.6vw,36px)}footer,.line{flex-wrap:wrap}.legend{gap:12px}.readout{margin:8px 0}}
+@media(max-width:390px){main{padding:12px}aside{display:block}aside .ctrl+.ctrl{margin-top:15px}.switches{gap:5px}.switches button{font-size:13px;padding:6px}aside,article{padding:14px}.label{font-size:13px}.num{font-size:23px}.small,small{font-size:13px}}
+.ctrl{min-width:0}.switches button{min-width:0}
+@media(max-width:590px){.switches{display:grid;grid-template-columns:1fr 1fr}.legend{gap:9px}aside{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:350px){.grid{grid-template-columns:1fr}.num{font-size:26px}}
+</style>
+</head>
+<body>
+<main>
+<header><b>THE UNIVERSE KNOWING ITSELF</b><span>10 &nbsp; / &nbsp; LAB</span></header>
+<h1>Four constants from one game</h1>
+<p class="lead">For each game you know its duration and one bit about a change of branch. What can this tell you about π, e, C and D? What will it miss?</p>
+<div class="switches" role="group" aria-label="Experiment">
+<button id="go0" aria-pressed="true">Four numbers</button>
+<button id="go1" aria-pressed="false">Cycle memory</button>
+<button id="go2" aria-pressed="false">Filtered noise</button>
+<button id="go3" aria-pressed="false">One extra bit</button>
+</div>
+<section class="pane" id="pane0">
+<aside>
+<div class="ctrl"><label for="terms"><span class="row">Series terms <output id="termsN" for="terms"></output></span></label>
+<input id="terms" type="range" min="1" max="19" value="5">
+<p class="small">How many probabilities should we use for the sums giving C and π?</p></div>
+<div class="ctrl"><label for="tail"><span class="row">Depth n <output id="tailN" for="tail"></output></span></label>
+<input id="tail" type="range" min="0" max="10" value="4">
+<p class="small">How far should we look for e and the second estimate of π?</p></div>
+<div class="ctrl wide"><button id="far">Try the longest series</button></div>
+</aside>
+<article>
+<h2>What do long runs reveal?</h2>
+<p>Let a<sub>n</sub> be the chance of a branch switch at the first transition and at least n successes. All four calculations use theoretical probabilities from one game.</p>
+<div class="grid" aria-live="polite">
+<div class="tile"><div class="label green">D · first step</div><div class="num" id="D"></div><small>Rescaling the first term</small></div>
+<div class="tile"><div class="label green">C · series</div><div class="num" id="C"></div><small>Mean duration of a game</small></div>
+<div class="tile"><div class="label gold">π · series</div><div class="num" id="pi"></div><small id="pError"></small></div>
+<div class="tile"><div class="label gold">e · limit</div><div class="num" id="ee"></div><small>Ratio of consecutive probabilities</small></div>
+</div>
+<div class="important" id="rare"></div>
+<details><summary>How can we calculate without entering π or e?</summary>
+<p>For y uniform on [0,1], the chance of continuing is p = (1−y²)²/4. The chance of switching at the first transition is f = (1−y²)/(2−y²). Then a<sub>n</sub> is the integral of f p<sup>n</sup> over y. We compute the first integral by a geometric series and the rest by recurrence. Displayed values are rounded.</p>
+<p class="formula">D = 7.5 a₁<br>L = (13 − 8D) / 15<br>C = 2 − L − Σ (3n − 1) aₙ<br>π = 9 − 7L − Σ (18n − 3) aₙ<br>e = lim (4 aₙ₊₁ / aₙ)<sup>−2n</sup><br>π = lim 32n (4ⁿ aₙ)²</p>
+<p>Both sums begin at n = 1. The limits converge much more slowly. A finite sample adds uncertainty beyond the errors shown here.</p>
+</details>
+</article>
+</section>
+<section class="pane" id="pane1" hidden>
+<aside>
+<div class="ctrl"><label for="keep"><span class="row">Retention <output id="keepN" for="keep"></output></span></label>
+<input id="keep" type="range" min="0" max="100" value="95">
+<p class="small">Chance of keeping y after a success. Otherwise we draw a new value.</p></div>
+<div class="ctrl"><label for="steps"><span class="row">Successes <output id="stepsN" for="steps"></output></span></label>
+<input id="steps" type="range" min="0" max="10" value="3">
+<p class="small">We observe only the games that have survived this many steps.</p></div>
+<div class="ctrl wide"><div class="options"><button id="exact">Matching rate 1 − 1/C</button><button id="reset">Full reset</button><button id="copy">Keep every time</button></div></div>
+</aside>
+<article>
+<h2>What settles down over cycles?</h2>
+<p>One world keeps the same parameter. Another redraws it frequently. Compare the values of y we observe among surviving games.</p>
+<div class="legend"><b class="green">Survivors</b><b class="gold">Random time in the original game</b></div>
+<div class="plot">
+<div class="axes"><span>Density</span><span id="top"></span></div>
+<svg viewBox="0 0 540 183" role="img" aria-label="Two densities of y between zero and one">
+<path stroke="#284550" stroke-width="1" d="M0 44H540 M0 91H540 M0 137H540 M135 0V183 M270 0V183 M405 0V183" fill="none"/>
+<path id="area" fill="#84e4c41b"/>
+<path id="selected" stroke="#84e4c4" fill="none" stroke-width="4"/>
+<path id="time" stroke="#ffcb83" fill="none" stroke-width="2.6" stroke-dasharray="7 5"/>
+</svg><div class="tick"></div><div class="axes"><span>y = 0</span><span>0.5</span><span>1</span></div>
+</div>
+<div class="grid"><div class="tile"><small>Chance of another success</small><div class="num green" id="ch"></div></div><div class="tile"><small>Chance of two more successes</small><div class="num" id="two"></div></div></div>
+<div class="important" id="story" aria-live="polite"></div>
+<details><summary>Why does the gold curve stay the same?</summary>
+<p>Gold shows the distribution at a random time in a long sequence of independent games with full retention. Longer games count more. The second curve selects games that survived the chosen number of steps. At the matching rate the two distributions converge.</p>
+<p>The plot uses 600 equal bins. The vertical scale adjusts to the peak. With 100% retention, survivors concentrate near y = 0 even though no individual value has changed. A new game has probability at most 4<sup>−n</sup> of surviving n steps.</p></details>
+</article>
+</section>
+<section class="pane" id="pane2" hidden>
+<aside>
+<div class="ctrl"><label for="freq"><span class="row">Frequency <output id="freqN" for="freq"></output></span></label>
+<input id="freq" type="range" min="100" max="5000" step="100" value="1000">
+<p class="small">Both filters have natural frequency f₀.</p></div>
+<div class="ctrl"><label for="th"><span class="row">Threshold <output id="thN" for="th"></output></span></label>
+<input id="th" type="range" min="0" max="3" step=".05" value="1">
+<p class="small">In standard deviations of the output for each bandwidth.</p></div>
+<div class="ctrl wide"><button id="defaults">1 kHz and one deviation</button></div>
+</aside>
+<article>
+<h2>How often does the signal cross?</h2>
+<p>White Gaussian noise passes through two low-pass filters. Count only upward crossings. What changes if we remove everything above f₀?</p>
+<div class="readout"><div class="row"><span>Full band</span><b id="whole"></b></div><div class="sc"><i id="barA"></i></div></div>
+<div class="readout"><div class="row"><span>After cutoff</span><b id="cut"></b></div><div class="sc"><i class="gold" id="barB"></i></div></div>
+<small id="maxCross"></small>
+<div class="plot">
+<div class="axes"><span>Upward crossings</span><span>per second</span></div>
+<svg viewBox="0 0 540 183" role="img" aria-label="Crossing rate against threshold in both bands">
+<path stroke="#284550" d="M0 44H540 M0 91H540 M0 137H540 M180 0V183 M360 0V183"/>
+<path id="curve1" fill="none" stroke="#84e4c4" stroke-width="3.5"/>
+<path id="curve2" fill="none" stroke="#ffcb83" stroke-width="3.5"/>
+<path id="cursor" fill="none" stroke="#b3cbd2" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle id="dot1" r="5" fill="#84e4c4"/><circle id="dot2" r="5" fill="#ffcb83"/>
+</svg>
+<div class="tick"></div><div class="axes"><span>0</span><span>1σ</span><span>2σ</span><span>3σ</span></div>
+</div>
+<div class="important" id="match"></div>
+<details><summary>Where do the four numbers enter?</summary>
+<p>The quality factors are 1 and 1/√2. After the cutoff, the rate depends on area J and threshold h in standard deviations.</p>
+<p class="formula">J = π/(4√2) + (13 − 8D)/30<br>V = 2C − π/2 + π/(2√2) − J<br>ν = f₀ √((C − J)/V) e<sup>−h²/2</sup></p>
+<p>D rewrites the area J. The Gaussian law contributes e when the threshold changes. The curve predicts a continuous model. In each band we use its own standard deviation, so the absolute threshold can change.</p></details>
+</article>
+</section>
+<section class="pane" id="pane3" hidden>
+<aside>
+<div class="ctrl"><label for="memory"><span class="row">Copy probability <output id="memoryN" for="memory"></output></span></label>
+<input id="memory" type="range" min="0" max="100" step="1" value="50">
+<p class="small">From the third reading on, the second machine may copy the branch from two steps ago. Otherwise it makes a fresh choice with the original weights.</p></div>
+<div class="ctrl"><div class="options"><button id="half">Back to 50%</button></div><p class="small">Both machines follow the same survival rule. The first always draws a fresh branch.</p></div>
+</aside>
+<article>
+<h2>How do we detect hidden memory?</h2>
+<p>The archive holds duration and the switch between the first two readings. Add one bit. For each game with at least three readings, record whether the first and third branches differ.</p>
+<div class="switches" role="group" aria-label="Readings to compare"><button id="old" aria-pressed="true">First and second</button><button id="extra" aria-pressed="false">First and third</button></div>
+<div class="readout"><div class="row"><span>Original machine</span><b id="origPct"></b></div><div class="sc"><i id="origBar"></i></div></div>
+<div class="readout"><div class="row"><span>Second machine</span><b id="altPct"></b></div><div class="sc"><i class="gold" id="altBar"></i></div></div>
+<small id="population"></small>
+<div class="important" id="difference" aria-live="polite"></div>
+<details><summary>Why do four constants fall short?</summary>
+<p>Copying only begins after the first two readings. It leaves the duration and first bit unchanged. Even an infinite archive therefore gives the same C, D, π and e.</p>
+<p>For games with at least three readings, a fresh draw gives a difference with probability a₂ / (8/315). The denominator is the probability of at least two successes. A copy always matches. Multiply by the probability of a fresh draw to get the second rate.</p>
+</details>
+</article>
+</section>
+<footer><span>The Universe Knowing Itself · 10</span><span>Local models · No cosmological observations</span></footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const show=(id,t)=>{el(id).textContent=t};
+const fmt=(x,n=3)=>x.toFixed(n);
+const pct=(x,n=2)=>fmt(100*x,n)+' %';
+const attr=(id,k,v)=>el(id).setAttribute(k,String(v));
+function tab(j){for(let i=0;i<4;i++){el('pane'+i).hidden=i!==j;attr('go'+i,'aria-pressed',j===i)}}
+for(let j=0;j<4;j++)el('go'+j).onclick=()=>tab(j);
+
+let L=0;
+for(let j=0;j<96;j++)L+=1/((2*j+1)*2**(j+1));
+const depths=[1,2,3,5,10,20,50,100,1000,10000,100000];
+let d=1-L,integral=1;
+const bb=[],totC=[],totPi=[];
+let sc=0,sp=0;
+for(let n=1;n<=100001;n++){
+ for(let j=2*n-1;j<=2*n;j++){
+  integral*=(2*j)/(2*j+1);
+  d=1-(2*j+1)/(2*j)*d;
+ }
+ bb[n]=d*integral;
+ if(n<=19){
+   const an=bb[n]/4**n;
+   sc+=(3*n-1)*an;sp+=(18*n-3)*an;
+   totC[n]=2-L-sc;totPi[n]=9-7*L-sp;
+ }
+}
+const D=7.5*bb[1]/4;
+function values(m,n){
+ return [D,totC[m],totPi[m],(bb[n+1]/bb[n])**(-2*n),32*n*bb[n]**2]
+}
+function numbers(){
+ const m=+el('terms').value,n=depths[+el('tail').value],r=values(m,n);
+ show('termsN',m);show('tailN',n.toLocaleString('en-US'));
+ ['D','C','pi','ee'].forEach((id,i)=>show(id,fmt(r[i],7)));
+ const bound=(12*(m+1)+2)/4**(m+1);
+ show('pError','Series error at most '+bound.toExponential(2));
+ const count=2e6*bb[n]*4**(-n);
+ let rare=count<.001?'less than 0.001':fmt(count,3);
+ show('rare','The limit approximation to π gives '+fmt(r[4],7)+'. For this value of n, the expected count of qualifying events in two million starts is '+rare+'. Larger n improves the theoretical approximation but makes measurement harder.');
+}
+el('terms').oninput=el('tail').oninput=numbers;
+el('far').onclick=()=>{el('terms').value=19;el('tail').value=10;numbers()};
+const C=totC[19],special=1-1/C;
+const steps=[0,1,2,4,8,16,32,64,128,256,512];
+function evolution(r,n){
+ const size=600,ys=Array.from({length:size},(_,i)=>(i+.5)/size);
+ const p=ys.map(y=>(1-y*y)**2/4),time=p.map(t=>1/(C*(1-t)));
+ const v=p.map(()=>1);
+ function average(){let a=0;for(let i=0;i<size;i++)a+=p[i]*v[i];return a/size}
+ function step(){const q=average();for(let i=0;i<size;i++)v[i]=1-r+r*p[i]*v[i]/q}
+ for(let k=0;k<n;k++)step();
+ const y=v.slice(),q=average();
+ step();return {y,time,q,two:q*average()};
+}
+function line(values,top){
+ return values.map((v,i)=>(i?'L':'M')+((540*i)/(values.length-1)).toFixed(2)+' '+(180-176*v/top).toFixed(3)).join(' ');
+}
+let precise=false;
+function cycles(){
+ const r=precise?special:+el('keep').value/100,n=steps[+el('steps').value],v=evolution(r,n);
+ const top=Math.max(...v.y,...v.time)*1.02;
+ show('top','0 to '+fmt(top,2));show('keepN',pct(r,precise?4:0));show('stepsN',n);
+ attr('keep','aria-valuetext',pct(r,precise?4:0));
+ attr('exact','aria-pressed',precise);attr('reset','aria-pressed',r===0);attr('copy','aria-pressed',r===1);
+ attr('selected','d',line(v.y,top));attr('time','d',line(v.time,top));
+ attr('area','d',line(v.y,top)+' L540 180 L0 180 Z');
+ show('ch',pct(v.q,3));show('two',pct(v.two,3));
+ show('story',precise?'At equilibrium both curves describe the same density. The chance of two more successes is 2.018% with this retention rule and 2.766% at a random time in the original game.':r===1?'The group changes even when every game keeps its own y. Try a full reset.':r===0?'After each success we draw y again. Its distribution at the start of each block stays uniform.':'Try the matching rate 1 − 1/C. Two different mechanisms will agree in a single snapshot after enough steps.');
+}
+el('keep').oninput=()=>{precise=false;cycles()};el('steps').oninput=cycles;
+el('exact').onclick=()=>{precise=true;el('keep').value=14;el('steps').value=5;cycles()};
+el('reset').onclick=()=>{precise=false;el('keep').value=0;cycles()};
+el('copy').onclick=()=>{precise=false;el('keep').value=100;cycles()};
+
+const pi=totPi[19],s=Math.SQRT2,J=pi/(4*s)+(13-8*D)/30,V=2*C-pi/2+pi/(2*s)-J;
+const whole=Math.sqrt(s-1),cut=Math.sqrt((C-J)/V);
+function freq(){
+ const f=+el('freq').value,h=+el('th').value;
+ const change=x=>Math.exp(-x*x/2);
+ const y=change(h);
+ show('freqN',f+' Hz');show('thN',fmt(h,2)+' σ');
+ show('whole',fmt(f*whole*y,2)+' / s');show('cut',fmt(f*cut*y,2)+' / s');
+ show('maxCross','Both the bars and the vertical axis run from 0 to '+fmt(f*whole,1)+' / s.');
+ el('barA').style.width=100*y+'%';el('barB').style.width=100*y*cut/whole+'%';
+ for(const [i,t] of [[1,whole],[2,cut]]){
+  attr('curve'+i,'d',line(Array.from({length:121},(_,j)=>t*change(j/40)),whole));
+  attr('dot'+i,'cx',180*h);attr('dot'+i,'cy',180-176*t*y/whole);
+ }
+ attr('cursor','d','M'+(180*h)+' 0V183');
+ show('match','At the same relative threshold the cutoff removes '+pct(1-cut/whole)+' of the crossings while power drops by '+pct(1-V/(pi/(2*s)))+'. '+(h===1&&f===1000?'With these settings, 32 fresh simulations gave 332.09 ± 1.17 crossings per second after the cutoff. The uncertainty is one standard error.':'Set 1 kHz and one standard deviation to compare against the simulation.'));
+}
+el('freq').oninput=el('th').oninput=freq;
+el('defaults').onclick=()=>{el('freq').value=1000;el('th').value=1;freq()};
+let third=false;
+function bit(){
+ const m=+el('memory').value/100;
+ const a=third?bb[2]/16*315/8:D,b=third?a*(1-m):a;
+ attr('old','aria-pressed',!third);attr('extra','aria-pressed',third);
+ show('memoryN',pct(m,0));show('origPct',pct(a,4));show('altPct',pct(b,4));
+ el('origBar').style.width=100*a+'%';el('altBar').style.width=100*b+'%';
+ show('population','Predicted probability of a change among games with at least '+(third?'three':'two')+' readings. The full bar represents 100%.');
+ const sim=m===.5?' In 50,629 qualifying games from two million starts, the simulated values were 47.84% and 23.86%.':' Set the copy probability to 50% to compare with the simulation.';
+ show('difference',third?'Predicted gap in percentage points is '+fmt(100*(a-b),2)+'.'+sim:'Both machines give D. Change the copy probability. The first pair will agree across machines. Now try “First and third”.');
+}
+el('memory').oninput=bit;el('half').onclick=()=>{el('memory').value=50;bit()};
+el('old').onclick=()=>{third=false;bit()};el('extra').onclick=()=>{third=true;bit()};
+numbers();cycles();freq();bit();
+</script>
+</body></html>

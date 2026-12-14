@@ -2,6 +2,64 @@
 
 Run the commands below from the repository root with Python 3.10 or later. The new round scripts regenerate their own output files. Earlier checks have saved examples below. The curve, ordered-event and missing-bit checks use only the standard library.
 
+## Round 09
+
+Open **Memory of Cycles** locally in [English](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/memory-of-cycles.html) or [Czech](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-09/Pamet-cyklu-09.html). Source files are [here](memory-of-cycles.html) and [here](round-09/Pamet-cyklu-09.html). The slider panels compare synthetic histories. The lower panel selects games from a separate experiment.
+
+Run from the repository root in a fresh checkout. For rounds 09 and 10 the working scripts, local plans and seeds are preserved in their original form, including Czech comments, labels and some filenames. We used Python 3.12.16 and the pinned dependencies. Each run replaces generated files under its own `vystupy` directory. Keep assertions enabled. Both optional Node.js tests use stand-ins for the document interface and check calculations and controls. They do not render screenshots.
+
+~~~sh
+python3 -m pip install -r experiments/round-09/requirements.txt
+(
+  set -e
+  cd experiments/round-09
+  python3 -B prenos.py
+  python3 -B nezavisle.py
+  python3 -B over_D.py
+  python3 -B aplikace.py
+  python3 -B ctyri.py
+  python3 -B most.py
+  node test-en.cjs
+  node test-cs.cjs
+)
+~~~
+
+| Script | What to compare in the generated files |
+| --- | --- |
+| [prenos.py](round-09/prenos.py) | In `osm-vysledku.csv`, the P and H₂ columns agree exactly. See `sila.csv` for power, `simulace.csv` for rejection counts and `ruzne-chyby.csv` for sensitivity to unequal read errors. |
+| [nezavisle.py](round-09/nezavisle.py) | Exact cutoffs and a million extra draws per mechanism from the same triple table. |
+| [ctyri.py](round-09/ctyri.py) | `ctyri.csv` tests pairs of four-reading histories. The H2+ column uses the extra copy error in [note 16](../research/16-memory-or-a-common-source.md). |
+| [over_D.py](round-09/over_D.py) and [aplikace.py](round-09/aplikace.py) | Rational bounds, geometric recurrence, quadrature and the square floor experiment. See `rodina-D.csv` and `monte-carlo-D.csv`. |
+| [most.py](round-09/most.py) | `most.csv` contains the two-million-start comparison with the predictions of [note 17](../research/17-why-seven.md). The last two rows compare theory only. |
+
+## Round 10
+
+Download **Four Constants** in [English](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/four-constants.html) or [Czech](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-10/Ctyri-konstanty-10.html) and open it offline. View the [English](four-constants.html) and [Czech](round-10/Ctyri-konstanty-10.html) sources. In **Cycle memory**, select the matching retention rate. In **Filtered noise**, try 1 kHz and one standard deviation. Sliders recompute theory. The sample values shown at the reference settings are saved observations from synthetic runs.
+
+~~~sh
+python3 -m pip install -r experiments/round-10/requirements.txt
+(
+  set -e
+  cd experiments/round-10
+  python3 -B spustit.py
+  node test-en.cjs
+  node test-cs.cjs
+)
+~~~
+
+The [driver](round-10/spustit.py) runs eight checks. The output names below refer to `experiments/round-10/vystupy`.
+
+| Script | What to compare |
+| --- | --- |
+| [hra.py](round-10/hra.py) | `hra.csv` gives model values, estimates, standard errors and intervals for two million paired games. `davky.csv` holds the 100 batch summaries. `prvni_treti` and `pamet` are the first versus third comparisons. |
+| [rady.py](round-10/rady.py) | `rady.csv` and `limity.csv` compare the series and limits in [note 18](../research/18-four-constants.md). |
+| [vyber.py](round-10/vyber.py) | `selekce.csv`, `dva-typy.csv` and `diagnostika.csv` show selection, a two-state example and convergence in [note 19](../research/19-matching-snapshots.md). |
+| [relace.py](round-10/relace.py) and [kvadraticke.py](round-10/kvadraticke.py) | `relace.txt` and `kvadraticke.txt` certify minima in the specified linear and quadratic searches with rational bounds. |
+| [porovnej.py](round-10/porovnej.py) | `porovnej.txt` reports the separate high-precision check. |
+| [filtr.py](round-10/filtr.py) and [druhy_filtr.py](round-10/druhy_filtr.py) | `filtr.csv` and `druhy-filtr-souhrn.csv` report the initial and follow-up simulations in [note 20](../research/20-counting-crossings.md). The original cubic discrepancy is retained. |
+
+Each round has a local `plan` directory. The hash files check integrity and have no external timestamp. The fourth reading in round 09 and the second noise experiment in round 10 are follow-ups. No observations of a previous cosmic cycle or bench measurements enter these tests.
+
 ## Two universes
 
 [Download the bilingual HTML file](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-universes.html) or [view its source](two-universes.html). Open the downloaded file locally. Choose **Česky** or **English** at any point to keep playing in the other language. To hear the two reference patterns, expand the sound panel and press a rhythm button. The app uses no network resources.

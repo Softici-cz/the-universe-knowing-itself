@@ -66,4 +66,6 @@ A related trap concerns prediction. A lamp reads a public forecast of its final 
 
 For a world that repeats, ask which record survives, how the next observer interprets it and what observable change would follow if that record were different. Your grandmother's labels did all three jobs.
 
+[Next · Memory or a common source?](16-memory-or-a-common-source.md)
+
 [Reproduce the enumeration and app checks](../experiments/README.md#round-08) · [Research index](README.md) · The Universe Knowing Itself contributors · [CC BY-SA 4.0](../LICENSE)

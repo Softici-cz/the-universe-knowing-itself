@@ -1,0 +1,5 @@
+# Dodatek po oponentuře · konkrétní předpověď před kontrolním během
+
+V modelu B z poznámky 13 uvažujme vždy změnu větve mezi prvními dvěma bloky. Podmínka je K ≥ k, nikoli délka přesně k. Pravděpodobnost změny se má rovnat D_(4k−1) pro každé celé k ≥ 2. Po převodu y=b−a je při startu y rovnoměrné, podmíněná hustota po k−1 úspěších je úměrná (1−y²)^(2k−2). Pravděpodobnost změny je (1−y²)/(2−y²). Srovnání s izotropním průměrem dává d=4k−1. Hodnoty předpovídáme rekurzí z D3.
+
+Zkontrolovat šest k od 2 do 7 numerickou integrací přímo přes u, úspěch při absolutní chybě pod 1e−11. Dále 2 000 000 startů, k od 2 do 5, seed z osmého proudu původního seedu. Použít čtyři nezávislá porovnání v každém kroku bez výpočtu p, ponechat váhy kořenů. Očekáváme všechny čtyři naměřené podíly do pěti podmíněných směrodatných chyb od teorie. Podvýběry jsou vnořené. Kontroly A (kopie) a B s chybným losováním půl na půl. Tato zkouška vzešla z již známého D a patří mezi dodatečné matematické kontroly. Jde o předpověď uvnitř již definované hry, bez nezávislé fyzikální interpretace.

@@ -10,15 +10,23 @@ This journal follows a question from philosophy into experiments you can check. 
 
 ## Try the experiments
 
+**[Four Constants](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/four-constants.html)** · [Česky](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-10/Ctyri-konstanty-10.html) · [View source](experiments/four-constants.html) · [Read the proof](research/18-four-constants.md)
+
+Save either HTML file and open it locally. Try **One extra bit**. Changing the chance of copying never changes the first pair of readings. Switch to **First and third** to see a memory that the original archive missed.
+
+**[Memory of Cycles](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/memory-of-cycles.html)** · [Česky](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-09/Pamet-cyklu-09.html) · [View source](experiments/memory-of-cycles.html) · [Read the proof](research/16-memory-or-a-common-source.md)
+
+Two models predict exactly the same triples. Can a fourth reading tell them apart? Try intervening on the second state. Then see how selecting longer games changes a measured constant.
+
 **[Two Universes](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-universes.html)** · [View source](experiments/two-universes.html) · [Read the proof](research/15-two-skies-and-the-limits-of-waiting.md) · English / Česky
 
 The sky flashes four times every twelve ticks. Every pair of readings has exactly the same distribution in both worlds. Can you tell where you woke up in five looks? Save the HTML file and open it locally. Try the suggested ticks, then listen to the two rhythms.
 
 **[Two Rides, One Bit](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-rides-one-bit.html)** · [View source](experiments/two-rides-one-bit.html) · English / Česky
 
-Two sensors collect the same total energy. Can you tell which one accelerated steadily? Open the downloaded HTML file in a browser. Switch from **Power over time** to **Sorted values**, then compare **Energy share** halfway through the ride. Compare two timing rules on simulated photons. Add bit errors and see which rule holds up. All three interactive experiments work offline.
+Two sensors collect the same total energy. Can you tell which one accelerated steadily? Open the downloaded HTML file in a browser. Switch from **Power over time** to **Sorted values**, then compare **Energy share** halfway through the ride. Compare two timing rules on simulated photons. Add bit errors and see which rule holds up. All five interactive experiments work offline.
 
-## Fifteen research notes
+## Twenty research notes
 
 | Read | What you can check |
 | --- | --- |
@@ -37,6 +45,11 @@ Two sensors collect the same total energy. Can you tell which one accelerated st
 | [13 · What Survives a Redraw?](research/13-what-survives-a-redraw.md) | How can two machines remember different things for exactly the same length of time? |
 | [14 · Can Agents Find the Threshold?](research/14-can-agents-find-the-threshold.md) | Does delegating a measurement problem help? |
 | [15 · Two Skies and the Limits of Waiting](research/15-two-skies-and-the-limits-of-waiting.md) | When can three observations tell us more than every pair taken separately? |
+| [16 · Memory or a Common Source?](research/16-memory-or-a-common-source.md) | How can two histories agree on every triple yet disagree after an intervention? |
+| [17 · Why Seven?](research/17-why-seven.md) | Why do longer games select a sequence of higher dimensions? |
+| [18 · Four Constants from One Game](research/18-four-constants.md) | What can a duration and one bit tell us about π, e, C and D? |
+| [19 · Two Different Histories, One Snapshot](research/19-matching-snapshots.md) | When can a frequently redrawn property look perfectly preserved? |
+| [20 · Counting Crossings in Filtered Noise](research/20-counting-crossings.md) | How many upward crossings disappear under a bandwidth cutoff? |
 
 **Another experiment.** Download [Two Observers, One Stream](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-observers.html) as an HTML file and open it locally. You can also [run the Python checks](experiments/README.md) or [browse the evidence by type](research/README.md).
 

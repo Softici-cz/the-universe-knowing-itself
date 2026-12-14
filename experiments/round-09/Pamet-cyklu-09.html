@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paměť cyklů · Laboratoř 09</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--base:#0b1c25;--slab:#102934;--ink:#f2f4ed;--soft:#b6cbd0;--edge:#37525c;--mint:#89e7ca;--amber:#ffca7e;--sky:#9bc9fb;--mono:ui-monospace,Consolas,monospace}
+body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 93% 1%,#174151 0,transparent 56%),var(--base);font:16px/1.53 system-ui,sans-serif}
+main{width:min(1020px,100%);margin:auto;padding:26px 30px}
+header,footer,.line,.tabs,.key{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{font:12px/1.6 var(--mono);letter-spacing:1.2px;color:var(--soft);border-bottom:1px solid var(--edge);padding-bottom:16px}
+header b,output,summary,.on{color:var(--mint)}
+h1,h2,.big{font:400 clamp(36px,6.6vw,67px)/1.07 Georgia,serif;letter-spacing:-.035em;margin:28px 0 12px}
+h2{font-size:clamp(28px,4.4vw,39px);margin:0 0 12px}
+p{margin:8px 0 16px;max-width:76ch}
+.lead{font-size:18px;color:#d4e4e6;max-width:70ch;margin:0 0 24px}
+button,input,summary{cursor:pointer}
+button{color:var(--ink);background:#193644;font:600 15px/1.25 system-ui,sans-serif;min-height:44px;padding:11px 16px;border:1px solid #476777;border-radius:12px}
+button:hover{border-color:var(--mint)}
+button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid white;outline-offset:3px}
+button[aria-pressed=true]{color:#102d2b;background:var(--mint);border-color:var(--mint)}
+.tabs{justify-content:flex-start;gap:9px;flex-wrap:wrap;margin-bottom:15px}
+.panel{display:grid;grid-template-columns:30% 1fr;border:1px solid var(--edge);border-radius:22px;overflow:hidden;background:var(--slab)}
+aside,article{padding:24px}
+aside{background:#0d222c;border-right:1px solid var(--edge)}
+article{min-width:0}
+label{display:block;font-weight:600;font-size:15px}
+output{font:600 17px var(--mono)}
+.small,small,footer,details{color:var(--soft);font-size:14px}
+input[type=range]{accent-color:var(--mint);width:100%;margin:12px 0 0;height:24px}
+.line{font-variant-numeric:tabular-nums}
+aside p{margin:2px 0 24px}
+aside button{width:100%;font-size:14px}
+.key{justify-content:flex-start;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.a{color:var(--mint)}.b{color:var(--amber)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:17px 0 6px}
+.stat{border-top:1px solid var(--edge);padding-top:12px}
+.big{font-size:clamp(30px,5.4vw,50px);margin:4px 0 10px;font-variant-numeric:tabular-nums}
+#verdict,#sample{padding:14px 16px;border-left:3px solid var(--sky);background:#163340;color:#e3eef0;margin:18px 0 0}
+#rows{margin:14px 0 10px}
+.row{display:grid;grid-template-columns:40px 1fr 75px 75px;align-items:center;gap:8px;font:14px/1.7 var(--mono);min-height:29px}
+.row span{text-align:right}
+.track{height:13px;display:grid;align-content:space-between}
+.track i{display:block;height:5px;border-radius:0 3px 3px 0}
+.track i:first-child{background:var(--mint)}
+.track i+i{background:var(--amber)}
+.row:first-child{color:var(--soft);font-size:12px}
+.scale{height:12px;background:#1f4250;border-radius:8px;margin:6px 0 8px;overflow:hidden}
+.scale i{display:block;height:100%;background:var(--mint);border-radius:8px}
+.scale i.b{background:var(--amber)}
+details{margin-top:19px;border-top:1px solid var(--edge);padding:14px 0 2px}
+summary{font-weight:600;font-size:15px}
+details p{margin-bottom:6px}
+section.bottom{margin:32px 0 0;border-top:1px solid var(--edge);padding:26px 0 8px}
+#pickers{display:flex;gap:10px;flex-wrap:wrap;margin:20px auto}
+#pickers button{min-width:64px}
+#bars .row{grid-template-columns:48px minmax(50px,1fr) 120px;font-size:15px;min-height:36px}
+#bars .row .scale i{background:var(--sky)}
+#bars .row.on .scale i{background:var(--mint)}
+#bars .row:first-child{color:inherit}
+#bars .row.on{font-weight:700}
+footer{letter-spacing:.1px;border-top:1px solid var(--edge);border-bottom:0;margin-top:24px;padding-top:16px;font-size:12px}
+[hidden]{display:none!important}
+@media(max-width:750px){main{padding:16px}.panel{display:block}aside{border-right:0;border-bottom:1px solid var(--edge);display:grid;grid-template-columns:1fr 1fr;gap:16px}aside button{grid-column:span 2}aside p{margin-bottom:0}aside,article{padding:16px}header{font-size:10px;letter-spacing:.8px}.lead{font-size:16px}.tabs button{padding:9px 10px;font-size:14px;flex:1}.row{grid-template-columns:32px 1fr 63px 63px;gap:4px;font-size:13px}label .line{flex-wrap:wrap;gap:2px}.big{font-size:34px}.grid{gap:9px}footer{flex-wrap:wrap}}
+@media(max-width:390px){aside{display:block}aside p{margin-bottom:12px}.tabs{gap:5px}.tabs button{font-size:13px;padding:7px}.grid .big{font-size:29px}.row{font-size:12px;grid-template-columns:24px 1fr 55px 55px}main{padding:12px}.key{gap:10px}#pickers button{min-width:49px}.small{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<header><b>ÚVAHY O EXISTENCI</b><span>09 &nbsp; / &nbsp; UMĚLÉ SVĚTY</span></header>
+<h1>Pamatuje si vesmír minulost?</h1>
+<p class="lead">V každém cyklu může mít vazba jednu ze dvou hodnot. V prvním světě se hodnota předává dál. Ve druhém čtou všechny cykly stejnou skrytou předlohu. Které měření je rozliší?</p>
+<div class="tabs" role="group" aria-label="Pokus">
+<button id="tab3" aria-pressed="true">Tři čtení</button>
+<button id="tab4" aria-pressed="false">Čtyři čtení</button>
+<button id="tabI" aria-pressed="false">Zásah do stavu</button>
+</div>
+<div class="panel">
+<aside>
+<div><label for="p"><span class="line">Chyba přenosu <output id="pv" for="p"></output></span></label>
+<input id="p" min="0" max="50" step="1" value="10" type="range">
+<p class="small">V řetězci se každý další bit s touto pravděpodobností obrátí.</p></div>
+<div><label for="e"><span class="line">Chyba čtení <output id="ev" for="e"></output></span></label>
+<input id="e" min="0" max="50" step="1" value="5" type="range">
+<p class="small">Platí nezávisle pro všechna měření v obou světech.</p></div>
+<button id="reset">Původní nastavení</button>
+</aside>
+<article>
+<div class="key"><span class="a">P · Řetězec</span><span class="b">H₂ · Předloha</span></div>
+<div id="three">
+<p>Jak často uvidíš jednotlivé trojice? Zkus změnit obě chyby. Délka pruhu udává pravděpodobnost vzoru na stupnici od 0 do 50 %.</p>
+<div id="rows"></div>
+</div>
+<div id="four" hidden>
+<p>Porovnej součiny korelací. Od dvojic sousedů odečteme dvojice vzdálené o dva kroky.</p>
+<div class="grid"><div class="stat"><small>Rozdíl v P</small><div class="big a" id="pa"></div></div><div class="stat"><small>Rozdíl v H₂</small><div class="big b">0</div></div></div>
+<small>ρ₁₂ ρ₃₄ − ρ₁₃ ρ₂₄ &nbsp;·&nbsp; stupnice 0 až 0,25</small>
+<div class="scale"><i id="deltaBar"></i></div>
+<div class="scale"><i class="b" style="width:0%"></i></div>
+<p class="small" id="ratio"></p>
+</div>
+<div id="intervene" hidden>
+<p>První bit je 0. Porovnej běžný průběh s pokusem, v němž po vzniku druhého stavu obrátíš jeho hodnotu. Společná předloha zůstává stejná. Sleduj šanci, že třetí měření ukáže 1.</p>
+<button id="flip" aria-pressed="false">Obrátit druhý stav</button>
+<div class="grid"><div class="stat"><small>Řetězec</small><div class="big a" id="ip"></div></div><div class="stat"><small>Předloha</small><div class="big b" id="ih"></div></div></div>
+<div class="scale"><i id="ipBar"></i></div>
+<div class="scale"><i class="b" id="ihBar"></i></div>
+<small>Stupnice 0 až 100 %. První skutečný stav známe před chybou čtení.</small>
+</div>
+<div id="verdict" aria-live="polite"></div>
+<details><summary>Jak je postavená předloha?</summary>
+<p>U H₂ čte druhý stav předlohu věrně. První a třetí ji nezávisle obrátí s pravděpodobností p. Čtvrtý stav ji obrátí s pravděpodobností 2p(1−p). Pořád jde o jeden společný zdroj. Navíc má každý odečet chybu e.</p>
+<p>V P lze jako skrytou předlohu pro popis trojice zvolit druhý bit. Proto mají trojice stejné pravděpodobnosti. U čtyř čtení pro P platí ρᵢⱼ = (1−2e)²(1−2p)ᵈ, kde d je vzdálenost pozic. U H₂ se při odčítání součinů korelací obě dvojice přesně vyruší.</p>
+<p>Zásah obrací skutečný stav. Přepsání výsledku v deníku by třetí měření nijak neovlivnilo. Čísla zde jsou přesné modelové pravděpodobnosti zaokrouhlené pro zobrazení.</p>
+</details>
+</article>
+</div>
+<section class="bottom">
+<h2>Které hry se dožily dalšího bloku?</h2>
+<p>V jiném pokusu losuje stroj po každém úspěchu znovu jednu ze dvou větví. Pořád zkoumáme, jestli mezi prvními dvěma čteními větev změnil. Zvol, kolika bloků musí hra dosáhnout, abychom ji započítali.</p>
+<div id="pickers" role="group" aria-label="Minimální délka hry">
+<button id="k2" aria-pressed="true">≥ 2</button><button id="k3" aria-pressed="false">≥ 3</button><button id="k4" aria-pressed="false">≥ 4</button><button id="k5" aria-pressed="false">≥ 5</button>
+</div>
+<div class="grid"><div class="stat"><small id="dim"></small><div class="big a" id="pred"></div></div><div class="stat"><small>Odhad z původní simulace</small><div class="big" id="obs"></div></div></div>
+<div id="bars"></div>
+<small>Předpovědi na stupnici od 0 do 50 %. Zeleně je vybraný řádek.</small>
+<div id="sample" aria-live="polite"></div>
+<details><summary>Jak souvisí délka s dimenzí?</summary>
+<p>Pravděpodobnost úspěchu v jednom bloku je u²(1−u²). Při výběru her dlouhých aspoň k bloků se rozdíl obou kořenů chová jako velikost jedné souřadnice rovnoměrného směru v dimenzi d = 4k − 1. Proto vychází postupně D₇, D₁₁, D₁₅ a D₁₉. Je to vlastnost výběru her. O počtu prostorových rozměrů vesmíru nic nevypovídá.</p>
+<p>Simulace má dva miliony startů. Skupiny se překrývají. Pátého bloku se dočkala jen malá část her, a proto poslední výběrový průměr může přesáhnout i 50 %, přestože teoretická pravděpodobnost zůstává pod polovinou. Posuvníky z prvního pokusu do tohoto modelu nevstupují.</p>
+</details>
+</section>
+<footer><span>The Universe Knowing Itself · 09</span><span>Lokální výpočet · Bez měření skutečného vesmíru</span></footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+// Obě odvození mají při setinovém kroku racionální výsledky. Sjednoť zaokrouhlení v půlce.
+const fmt=(x,k=2)=>(Math.round((x+1e-11)*10**k)/10**k).toFixed(k).replace('.',',');
+const pct=(x,k=2)=>fmt(100*x,k)+' %';
+const ints=x=>x.toLocaleString('cs-CZ');
+let mode='3',flip=false;
+function laws(p,e){
+ const q=(1-(1-2*p)*(1-2*e)**2)/2,z=(1-(1-2*p)**2*(1-2*e)**2)/2;
+ const r=e+p*(1-2*e),factor=(s,j)=>s?j:1-j;
+ return Array.from({length:8},(_,i)=>{
+ const a=i>>2,b=(i>>1)&1,c=i&1;
+ const P=a===c?(b===a?(1-q-z/2)/2:(q-z/2)/2):z/4;
+ const H=[0,1].reduce((s,w)=>s+.5*factor(a^w,r)*factor(b^w,e)*factor(c^w,r),0);
+ return [i.toString(2).padStart(3,'0'),P,H]
+ });
+}
+function render(){
+ const p=+el('p').value/100,e=+el('e').value/100;
+ el('pv').textContent=pct(p,0);el('ev').textContent=pct(e,0);
+ ['3','4','I'].forEach((v,i)=>{el('tab'+v).setAttribute('aria-pressed',String(mode===v));el(['three','four','intervene'][i]).hidden=mode!==v});
+ const a=1-2*p,b=1-2*e;
+ const rows=laws(p,e);
+ el('rows').innerHTML='<div class="row"><b>Vzor</b><div></div><span class="a">P</span><span class="b">H₂</span></div>'+rows.map(([t,u,v])=>'<div class="row"><b>'+t+'</b><div class="track" aria-hidden="true"><i style="width:'+Math.max(0,u*200)+'%"></i><i style="width:'+Math.max(0,v*200)+'%"></i></div><span class="a">'+pct(u)+'</span><span class="b">'+pct(v)+'</span></div>').join('');
+ const delta=b**4*a**2*(1-a**2);
+ el('pa').textContent=delta>0&&delta<.00001?'< 0,00001':fmt(delta,5);
+ el('deltaBar').style.width=400*delta+'%';
+ el('ratio').textContent=a*b===0?'Poměr nelze spočítat, jmenovatel je nulový.':'Poměr ρ₁₃ ρ₂₄ / (ρ₁₂ ρ₃₄) vychází v P '+fmt(a*a,4)+' a v H₂ přesně 1.';
+ const base=(1-a*a*b)/2,after=flip?1-base:base;
+ el('ip').textContent=pct(after);el('ih').textContent=pct(base);
+ el('ipBar').style.width=after*100+'%';el('ihBar').style.width=base*100+'%';
+ el('flip').setAttribute('aria-pressed',String(flip));el('flip').textContent=flip?'Vrátit původní stav':'Obrátit druhý stav';
+ el('verdict').textContent=mode==='3'?'Všech osm pravděpodobností se shoduje. Další nezávislé trojice mezi těmito dvěma modely nerozhodnou. Zkus čtvrté čtení.':
+ mode==='4'?(delta===0?'Obě hodnoty jsou nulové. Nastav obě chyby na 10 % a porovnej výsledek.':'Čtvrté čtení tyto dva modely rozliší v rozdělení. U konkrétního malého vzorku může rozdíl překrýt šum. Směr přenosu tím neurčíš.'):
+ (a*b===0?'Výsledek je náhodný. Zmenši obě chyby pod 50 %.':flip?'Zásah změnil šanci ve světě P o '+fmt(a*a*b*100,3)+' procentního bodu. V H₂ předloha zůstala stejná.':'Bez zásahu oba modely předpovídají totéž. Změň druhý stav tlačítkem.');
+}
+const data=[[267206,121895],[51090,23962],[10755,5092],[2386,1198]];
+function D(d){let v=1-Math.asinh(1)/Math.SQRT2;for(let i=3;i<d;i+=2)v=1-i*v/(i-1);return v}
+function choose(k){
+ const d=4*k-1,[n,h]=data[k-2],val=D(d);
+ el('dim').textContent='Předpověď pro d = '+d;
+ el('pred').textContent=pct(val,3);el('obs').textContent=pct(h/n,3);
+ el('bars').innerHTML=data.map((_,i)=>{
+   const j=i+2,t=4*j-1;
+   el('k'+j).setAttribute('aria-pressed',String(k===j));
+   return '<div class="row '+(k===j?'on':'')+'"><b>D<sub>'+t+'</sub></b><div class="scale"><i style="width:'+200*D(t)+'%"></i></div><span>'+pct(D(t),4)+'</span></div>'
+ }).join('');
+ el('sample').textContent='Ze 2 000 000 startů podmínku splnilo '+ints(n)+' her. Větev se změnila v '+ints(h)+' případech. Směrodatná chyba odhadu je přibližně '+fmt(Math.sqrt(val*(1-val)/n)*100,3)+' procentního bodu.';
+}
+for(const v of ['3','4','I'])el('tab'+v).onclick=()=>{mode=v;render()};
+el('p').oninput=el('e').oninput=render;
+el('flip').onclick=()=>{flip=!flip;render()};
+el('reset').onclick=()=>{el('p').value='10';el('e').value='5';flip=false;render()};
+for(let k=2;k<=5;k++)el('k'+k).onclick=()=>choose(k);
+render();choose(2);
+</script>
+</body></html>

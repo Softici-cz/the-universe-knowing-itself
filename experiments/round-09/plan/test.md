@@ -1,0 +1,11 @@
+# Kolo 09 · Protokol ověření před číselným během
+
+Otázka pro umělé světy. U bezrozměrného parametru se dvěma možnými hodnotami nedokážou jednorázová dnešní měření odlišit přenos od resetu, pokud se shodují marginální zákony. Posuneme se k náročnější úloze, ve které se shodují i zákony sousedních dvojic.
+
+Uvažuj 256 nezávislých historií, pro každou tři po sobě jdoucí bity. Jde o výpočetní experiment s přístupem k hypotetickým záznamům. Nemáme je pro kosmos. V modelu P je první hodnota spravedlivá a před každým dalším cyklem se nezávisle obrátí s pravděpodobností p. V alternativě H se v každé historii vybere společná spravedlivá hodnota a každý ze tří bitů se z ní zvlášť nezávisle přečte s chybou (1−√(1−2p))/2. V obou modelech další nezávislá chyba čtení e pro každou pozici. Hlavní nastavení p=0,10 a e=0,05. Kontrola p=0,5 nebo e=0,5 a dále nulové měřicí chyby. Zkoumat také jiné N a jiné p, e bez úpravy hlavního závěru.
+
+Mezi M různobarevnými trojicemi sleduj počet J těch, u nichž se prostřední bit liší od obou ostatních. Primární test odmítá zaměnitelný model H, když P(Bin(M,1/3) ≤ J) ≤ 0,05. Při M=0 neodmítej. Přesná velikost a síla testu přes M, J, kontrola simulací 50 000 nezávislých datových souborů pro každý ze dvou hlavních případů. Očekáváme velikost nejvýše 5 % a sílu nad 80 % při hlavním nastavení. Chybná hypotéza se netají. Zvlášť testuj, jak často H falešně zamítneme při různých chybách přístrojů a jak přesně lze imitovat P bez přímého mezigeneračního přenosu.
+
+Doplňková úloha D. V 7 rozměrech při izotropním směru připadají na prvních šest složek podíl S z celkové kvadratické velikosti. Uvažuj průměr S/(1+S). Očekáváme D. Zkontroluj 500 000 izotropních vzorků a 3D kontrolu s odlišným výsledkem. Porovnej s mylným postupem E[S]/(1+E[S]) a s neizotropní simulací. Dále nezávisle ověř geometrii skladu a numerické referenční hodnoty. Uvedené aplikace jsou hypotetické a účelově sestavené, nikoli nová fyzikální měření.
+
+První hypotéza vychází z teoretických podnětů rolí 02,04, druhá z rolí 06,10, takže jde o předem určené kontroly odvození po jeho návrhu. U hlavního testu vyhodnoť podmíněnou binomickou metodu, další role mohou navrhnout odlišné doplňkové přístupy. Uzávěrka je místní, bez nezávislého časového razítka.
