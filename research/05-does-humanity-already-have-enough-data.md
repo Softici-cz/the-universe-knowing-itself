@@ -107,6 +107,8 @@ We added the same diagonal measurement covariance to each model, using the indic
 
 For a prospective test, choose the survey and its measurement covariance in advance, account for overlap with existing observations, freeze the weights and predictions, then evaluate the entire new vector. A single additional measurement could also be informative. Small expected separation does not make an extreme observation impossible.
 
+**Follow-up.** [Note 08](08-which-measurement-would-separate-the-models.md) compares the original weights with weights chosen for each noise level and records a decision rule for new data.
+
 ## What readers can reproduce
 
 - The [forecast script](../experiments/forecast.py) recomputes every separation and weight from [the supplied means and covariances](../experiments/forecast-moments.json). These are project estimates obtained by reweighting 8,000 sampled parameter vectors per model with the two set-aside measurements.

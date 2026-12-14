@@ -2,6 +2,16 @@
 
 Run the commands below from the repository root with Python 3.10 or later. Each experiment has a saved example output. The first two use only the standard library.
 
+## Two rides, one bit
+
+[Download the bilingual HTML file](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-rides-one-bit.html) or [read its source](two-rides-one-bit.html). Open the downloaded file locally. It works offline. The language switch preserves the selected view and slider position.
+
+1. View **Power over time**. The two peaks have equal height and occur at different times.
+2. Select **Sorted values**. Both rides have the same theoretical power quantiles when time is sampled uniformly. Sorting removes the timing.
+3. Set **Energy share** to 50%. Ride A has collected 46.36% of its total energy. Ride B has collected 50%. At 100% the gap vanishes.
+
+The example uses [the two equal distributions in note 03](../research/03-two-universes-identical-observations.md) to turn [note 06](../research/06-choosing-what-to-record.md) into a proposed sensor experiment. It shows model predictions. No physical measurements were used.
+
 ## Watch the two observers
 
 Download [two-observers.html](two-observers.html) using GitHub’s **Download raw file** button and open the saved file in your browser. The page works offline. GitHub’s file view shows the HTML source.
@@ -17,6 +27,21 @@ python3 experiments/missing_bit.py
 
 - [ordered_events.py](ordered_events.py) checks a random walk, a waiting time and the first drop in an ordered stream. Its [sample output](example-output.txt) includes exact bounds and simulation errors. Browser and Python samples use different pseudorandom generators.
 - [missing_bit.py](missing_bit.py) enumerates 120 orders, counts the rule profiles, checks 45 tail probabilities with exact fractions and bounds the gap between the shared mean and the first positive root of tan x = 2x. Compare the [exact results](missing-bit-output.txt). The proof for every waiting time is in [note 03](../research/03-two-universes-identical-observations.md).
+
+## Check the published results
+
+Run with Python and NumPy from the repository root.
+
+~~~sh
+python3 -m pip install numpy
+python3 experiments/check_results.py
+~~~
+
+Compare [the output](check-results-output.txt) with the following sources.
+
+- [Note 06](../research/06-choosing-what-to-record.md) uses [400 pair-level scores](pair-scores.csv). Each row is one synthetic pair, evaluated on 100 sets per world. Each set contains 29 trials. Ties count as half a success. The six columns after the family give balanced accuracy for each method. The script resamples entire pairs using 50,000 draws and a new seed, so the interval can differ slightly from the original 10,000-draw interval. The CSV supports aggregation, not retraining or reconstruction of individual test observations.
+- [Note 07](../research/07-a-near-miss-and-transcendental-waiting-times.md) uses finite profiles at lengths four and five, including shorter rules. The script numerically groups means rounded to 12 places, checks 45 slopes, and computes single-target coverage by merging intervals on the log scale. This is a numerical cross-check. The proof and the higher-order catalogue claims have different scopes.
+- For the optical model, the script integrates the power calculated from both positions using Gauss–Legendre quadrature. The browser independently uses a trapezoidal sum.
 
 ## Inspect the forecast comparison
 

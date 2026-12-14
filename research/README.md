@@ -11,9 +11,12 @@ What could we learn by asking a different question of the same observations?
 | [03 · Two Universes, Identical Observations](03-two-universes-identical-observations.md) | Can two different rules produce exactly the same waiting times in distribution? | Proof, enumeration and a numerical near match |
 | [04 · The Mathematics of the Missing Bit](04-the-mathematics-of-the-missing-bit.md) | What extra detail would distinguish the rules? | All 120 orders and a prediction for 29 trials |
 | [05 · Does Humanity Already Have Enough Data?](05-does-humanity-already-have-enough-data.md) | What transfers from synthetic examples to cosmic expansion? | Interim study and forecast design |
+| [06 · Choosing What to Record](06-choosing-what-to-record.md) | Can a program choose a useful bit without knowing the rules? | Held-out synthetic tests and noise controls |
+| [07 · A Near Miss and Infinitely Many Transcendental Waiting Times](07-a-near-miss-and-transcendental-waiting-times.md) | Why is the mean so close to a root of tan x = 2x? | A numerical search and a proof for infinitely many means |
+| [08 · Which Measurement Would Separate the Models?](08-which-measurement-would-separate-the-models.md) | Which combination survives measurement noise? | A sensitivity test and a conditional prediction |
 
 ## Reading the evidence
 
-The first four notes concern mathematical models. Their conclusions depend on what each observer may measure and retain. A simulation illustrates a theorem, while a proof supplies the assumptions and the guarantee. The fifth note reports a retrospective analysis and proposes a future comparison. No result here establishes a new law of physics.
+The first four notes concern mathematical models. Their conclusions depend on what each observer may measure and retain. A simulation illustrates a theorem, while a proof supplies the assumptions and the guarantee. Notes 05 and 08 distinguish a retrospective analysis from a future comparison. Note 06 reports synthetic trials and [an interactive follow-up](../experiments/two-rides-one-bit.html). Note 07 separates the proof of transcendence from a search for numerical matches. No result here establishes a new law of physics.
 
 [Try the experiments](../experiments/README.md) · [Opening essay](../README.md) · [Credit and reuse](../README.md#credit-and-reuse)

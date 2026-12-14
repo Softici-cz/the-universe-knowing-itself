@@ -1,0 +1,151 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Rides, One Bit</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f3ec;color:#162f38;font:16px/1.5 system-ui,sans-serif;margin:0}main{max-width:950px;margin:auto;padding:32px 22px 56px}
+header{display:flex;justify-content:space-between;font: bold 12px monospace;letter-spacing:1.5px;color:#22685d;border-bottom:1px solid #aebfb7;padding-bottom:13px}
+h1{font:normal clamp(38px,6.2vw,64px)/1.04 Georgia;letter-spacing:-1.6px;margin:26px 0 12px}p{margin:8px 0 20px;max-width:78ch}section{border:1px solid #cbd4ce;background:#fffefa;border-radius:16px;padding:22px}
+nav,.legend,.nums,.control{display:flex;gap:8px;align-items:center;flex-wrap:wrap}button{font:inherit;font-weight:600;font-size:14px;cursor:pointer;background:transparent;color:#184450;border:1px solid #c1ccc7;padding:8px 16px;border-radius:30px}
+button[aria-pressed=true]{background:#183c46;color:white;border-color:#183c46}
+.legend{gap:20px;margin-top:18px;font-size:14px}.a{color:#006c67}.b{color:#a74614}.legend b:before{content:'';display:inline-block;width:25px;border-top:3px solid;margin-right:7px;vertical-align:middle}.legend b.b:before{border-top-style:dashed}
+canvas{display:block;width:100%;height:265px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0 10px}.nums div{border-top:1px solid #d5dad6;padding:8px 0}.nums strong{display:block;font-size:clamp(18px,3vw,30px);font-weight:550;font-variant-numeric:tabular-nums}.control{font-weight:600;font-size:14px}.control input{flex:1;min-width:120px;accent-color:#006c67}#mark{width:4em;text-align:right}
+#hint{font:20px/1.42 Georgia;margin:12px 0 0}.sub{color:#45616a;font-size:14px;margin-top:18px}summary{font-weight:600;cursor:pointer}details{border-top:1px solid #bccbc5;padding-top:14px}code{overflow-wrap:anywhere}
+@media(max-width:560px){main{padding:20px 12px}section{padding:14px}button{font-size:12px;padding:7px 10px}header,.legend{font-size:11px}.nums{font-size:12px}.nums strong{font-size:17px}.legend{gap:10px}canvas{height:225px}}
+header{align-items:center;gap:8px}header button{font:600 13px system-ui;letter-spacing:normal;padding:5px 12px}.nums div{min-width:0}.nums strong{overflow-wrap:anywhere}.sub{line-height:1.55}.credit{margin:20px 0 0;font-size:13px}a{color:#006c67}button:focus-visible,input:focus-visible{outline:3px solid #2567ab;outline-offset:3px}@media(max-width:480px){.nums strong{font-size:15px}.nums div{font-size:12px}.control input{min-width:90px}}</style>
+<style>html[lang=en] [lang=cs],html[lang=cs] [lang=en]{display:none}</style>
+<main>
+<header><span>THE UNIVERSE KNOWING ITSELF</span><button id="language" type="button">Česky</button></header>
+<h1><span lang="en">Two rides, one bit</span><span lang="cs">Dvě jízdy, jeden bit</span></h1>
+<p lang="en">A sensor travels the same route twice, changing its speed profile. On both trips it collects <b>C ≈ 1.165571</b> times the energy it would collect at rest. What must we record to tell the two rides apart?</p>
+<p lang="cs">Stejné čidlo projede tutéž dráhu dvěma různými způsoby. V obou případech přijme <b>C ≈ 1,165571</b> násobku energie čidla v klidu. Co musí přístroj zaznamenat, abychom poznali, jak se pohyboval?</p>
+<section>
+<nav id="views"><button>Power over time</button><button>Sorted values</button><button>Energy share</button></nav>
+<div class="legend">
+<b class="a">A · <span lang="en">constant acceleration</span><span lang="cs">stálé zrychlení</span></b>
+<b class="b">B · <span lang="en">symmetric ride</span><span lang="cs">symetrická jízda</span></b>
+</div>
+<canvas id="graph" role="img"></canvas>
+<label class="control"><span id="label">Time</span><input id="pos" type="range" min="0" max="100" step="1" value="50"><output id="mark" for="pos">50%</output></label>
+<div class="nums" aria-live="polite">
+<div class="a"><span lang="en">Ride A</span><span lang="cs">Jízda A</span><strong id="va"></strong></div>
+<div class="b"><span lang="en">Ride B</span><span lang="cs">Jízda B</span><strong id="vb"></strong></div>
+<div><span lang="en">Absolute gap</span><span lang="cs">Rozdíl</span><strong id="dif"></strong></div>
+</div>
+<p id="hint"></p></section>
+<p lang="en" class="sub">Compare all three views. In “Energy share”, set the slider to 50%. For each photon we can save just one bit. Did it arrive in the first half? We need many detections to tell the rides apart.</p>
+<p lang="cs" class="sub">Vyzkoušej všechny tři pohledy. V režimu „Podíl energie“ nastav 50 %. Pro každý zachycený foton stačí uchovat odpověď na otázku, zda přišel před tímto předělem. Jediný foton k rozlišení jízd nestačí.</p>
+<details><summary><span lang="en">How the model works</span><span lang="cs">Jak je model sestrojený</span></summary>
+<p lang="en">A sensor moves along one side of an equilateral triangle, always facing a point source at the opposite vertex. Let u be the fraction of travel time elapsed and y the fraction of the path covered. Power relative to the starting point is 1/(1 − y + y²).</p>
+<p lang="en">Ride A follows <code>y = u²</code>. For B set <code>z = 2u − 1</code> and <code>y = (1 + z√(2 − z²))/2</code>. Then y(1 − y) equals u²(1 − u²) for A and 4u²(1 − u)² for B. These have the same distribution at a uniformly sampled time. Their power quantiles coincide and both power curves integrate to C.</p>
+<p lang="en">This theoretical example combines analytic curves with numerical integration. We assume a steady spectrum and intensity, linear detection, no background and no time-dependent losses. A finite sample can give different histograms.</p>
+<p lang="cs">Zdroj je v protějším vrcholu rovnostranného trojúhelníku. Čidlo se stále natáčí ke zdroji. Čas u i poloha y jsou podíly z celkové doby a délky jízdy. Poměr výkonu vůči startu je 1/(1 − y + y²).</p>
+<p lang="cs">A má polohu <code>y = u²</code>. Pro B zaveď <code>z = 2u − 1</code> a zvol <code>y = (1 + z√(2 − z²))/2</code>. Pak je y(1 − y) rovno u²(1 − u²) pro A a 4u²(1 − u)² pro B. Pro rovnoměrný čas mají tyto výrazy stejné rozdělení. Při seřazení tedy vidíme stejnou kvantilovou funkci. Plocha pod oběma křivkami výkonu je C.</p>
+<p lang="cs">Jde o teoretický návrh po pátém kole. Graf používá analytické průběhy a numerickou integraci. Bodový zdroj má konstantní intenzitu a spektrum. Předpokládáme lineární detekci bez pozadí a bez ztrát závislých na čase. Histogram konečného vzorku se může lišit.</p></details>
+<p class="credit">The Universe Knowing Itself contributors · <a href="https://github.com/Softici-cz/the-universe-knowing-itself/blob/main/research/06-choosing-what-to-record.md">06 / Choosing What to Record</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+</main>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const canvas = byId('graph'), ctx = canvas.getContext('2d');
+const buttons = [...document.querySelectorAll('nav button')];
+const powerA = u => 1 / (1 - u**2 + u**4);
+const powerB = u => 1 / (1 - 4*u**2*(1-u)**2);
+// Invert the common CDF of the continuation probabilities in note 03.
+const quantile = p => 1 / (1 - (p*(2-p))**2/4);
+function energyShare(power) {
+  const n = 10000, area = [0];
+  for (let i=1; i<=n; i++) {
+    area.push(area[i-1] + (power((i-1)/n) + power(i/n))/(2*n));
+  }
+  return u => area[Math.round(n*u)]/area[n];
+}
+const curves = [
+  [powerA, powerB],
+  [quantile, quantile],
+  [energyShare(powerA), energyShare(powerB)]
+];
+let mode = 0, cs = location.hash === '#cs';
+function draw() {
+  const [f,g] = curves[mode];
+  const u = Number(byId('pos').value)/100;
+  const share = mode === 2;
+  const w = canvas.clientWidth, h = canvas.clientHeight, d = window.devicePixelRatio || 1;
+  canvas.width = Math.round(w*d);
+  canvas.height = Math.round(h*d);
+  ctx.scale(d,d);
+  const left=43, right=w-20, top=30, bottom=h-31;
+  const X = x => left+(right-left)*x;
+  const Y = y => bottom-(bottom-top)*(share ? y : (y-1)/.35);
+  function line(x,y,x1,y1,color) {
+    ctx.strokeStyle=color;
+    ctx.beginPath();
+    ctx.moveTo(x,y);
+    ctx.lineTo(x1,y1);
+    ctx.stroke();
+  }
+  const percent = cs ? ' %' : '%';
+  const local = value => cs ? String(value).replace('.',',') : String(value);
+  ctx.font='12px system-ui';
+  ctx.fillStyle='#455f65';
+  ctx.fillText(share ? (cs ? 'Přijatá energie z celku' : 'Energy collected so far') : 'P / P₀',left,16);
+  ctx.textAlign='right';
+  for (const v of (share ? [0,.25,.5,.75,1] : [1,1.1,1.2,1.3])) {
+    line(left,Y(v),right,Y(v),'#dce4df');
+    ctx.fillText(share ? v*100+percent : local(v),left-7,Y(v)+4);
+  }
+  ctx.textAlign='center';
+  for (const j of [0,25,50,75,100]) ctx.fillText(j+percent,X(j/100),bottom+20);
+  line(X(u),top,X(u),bottom,'#638484');
+  for (const [fn,color,dash] of [[f,'#006c67',[]],[g,'#c15e23',[7,5]]]) {
+    ctx.setLineDash(dash);
+    ctx.strokeStyle=color;
+    ctx.lineWidth=3;
+    ctx.beginPath();
+    ctx.moveTo(X(0),Y(fn(0)));
+    for (let j=1; j<=500; j++) ctx.lineTo(X(j/500),Y(fn(j/500)));
+    ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.beginPath();
+    ctx.arc(X(u),Y(fn(u)),4,0,Math.PI*2);
+    ctx.fillStyle=color;
+    ctx.fill();
+  }
+  function fmt(x, gap=false) {
+    if (!share) return local(x.toFixed(5));
+    return local((100*x).toFixed(3)) + (gap ? (cs ? ' p. b.' : ' pp') : percent);
+  }
+  byId('label').textContent = mode===1 ? (cs?'Percentil':'Percentile') : (cs?'Časový předěl':'Time');
+  byId('mark').textContent = Math.round(100*u)+percent;
+  byId('va').textContent = fmt(f(u));
+  byId('vb').textContent = fmt(g(u));
+  byId('dif').textContent = fmt(Math.abs(f(u)-g(u)),true);
+}
+function refresh() {
+  document.documentElement.lang = cs ? 'cs' : 'en';
+  document.title = cs ? 'Dvě jízdy, jeden bit' : 'Two Rides, One Bit';
+  byId('language').textContent = cs ? 'English' : 'Česky';
+  byId('views').setAttribute('aria-label',cs ? 'Zobrazená veličina' : 'Choose a view');
+  const names = cs ? ['Výkon v čase','Seřazené hodnoty','Podíl energie'] : ['Power over time','Sorted values','Energy share'];
+  buttons.forEach((b,i) => {
+    b.textContent = names[i];
+    b.setAttribute('aria-pressed',String(mode===i));
+  });
+  const hints = cs ? [
+    'Obě maxima mají stejnou výšku. Jízda B dosáhne maxima v polovině času, jízda A až po 70,71 % doby.',
+    'Seřazením podle velikosti zmizí informace o čase. Obě ideální křivky se přesně překrývají.',
+    'V první polovině přijme A asi 46,36 % energie a B přesně 50 %. Na konci jízdy rozdíl zmizí.'
+  ] : [
+    'Both peaks reach the same height. B peaks halfway through the ride. A peaks 70.71% of the way through.',
+    'Sorting by power discards the timing. The two ideal curves overlap exactly.',
+    'By halfway, A has collected 46.36% of its energy and B exactly 50%. The gap disappears at the end.'
+  ];
+  byId('hint').textContent = hints[mode];
+  canvas.setAttribute('aria-label',names[mode]+'. '+hints[mode]);
+  draw();
+}
+buttons.forEach((b,i) => b.onclick = () => {mode=i; refresh()});
+byId('language').onclick = () => {cs=!cs; refresh()};
+byId('pos').oninput = draw;
+window.addEventListener('resize',draw);
+refresh();
+</script></html>

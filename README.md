@@ -8,7 +8,13 @@ A civilization has never seen a circle. Could it still discover π? If its scien
 
 This journal follows a question from philosophy into experiments you can check. Start with a particle on a line, then ask what the same reasoning can tell us about the expansion of the universe.
 
-## Five research notes
+## Try the experiment
+
+**[Two Rides, One Bit](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-rides-one-bit.html)** · [View source](experiments/two-rides-one-bit.html) · English / Česky
+
+Two sensors collect the same total energy. Can you tell which one accelerated steadily? Open the downloaded HTML file in a browser. Switch from **Power over time** to **Sorted values**, then compare **Energy share** halfway through the ride. Both interactive experiments work offline.
+
+## Eight research notes
 
 | Read | What you can check |
 | --- | --- |
@@ -17,8 +23,11 @@ This journal follows a question from philosophy into experiments you can check. 
 | [03 · Two Universes, Identical Observations](research/03-two-universes-identical-observations.md) | Identical waiting-time distributions and a near match with tan x = 2x |
 | [04 · The Mathematics of the Missing Bit](research/04-the-mathematics-of-the-missing-bit.md) | One extra yes-or-no answer per trial distinguishes the two rules |
 | [05 · Does Humanity Already Have Enough Data?](research/05-does-humanity-already-have-enough-data.md) | Synthetic experiments and an interim study of cosmic expansion |
+| [06 · Choosing What to Record](research/06-choosing-what-to-record.md) | Can a program choose a useful bit without knowing the rules? |
+| [07 · A Near Miss and Infinitely Many Transcendental Waiting Times](research/07-a-near-miss-and-transcendental-waiting-times.md) | Why is the mean so close to a root of tan x = 2x? |
+| [08 · Which Measurement Would Separate the Models?](research/08-which-measurement-would-separate-the-models.md) | Which combination survives measurement noise? |
 
-**Try it yourself.** Download [Two Observers, One Stream](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-observers.html) as an HTML file and open it locally. You can also [run the Python checks](experiments/README.md) or [browse the evidence by type](research/README.md).
+**Another experiment.** Download [Two Observers, One Stream](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-observers.html) as an HTML file and open it locally. You can also [run the Python checks](experiments/README.md) or [browse the evidence by type](research/README.md).
 
 The first four notes give mathematical results under explicit assumptions. The cosmology study is exploratory. We have no evidence here of a new constant or law of nature.
 

@@ -1,0 +1,16 @@
+Family     K       Count+K  Bit      Baseline Primary  Rule-aware
+F1         0.49602 0.49895 0.50195 0.92490 0.98505 0.98885
+F1b        0.49590 0.49845 0.50210 0.91900 0.97515 0.99625
+F2         0.50285 0.85710 0.49825 0.90785 0.95040 0.99400
+F3         0.50345 0.50030 0.50165 0.88510 0.95715 0.99805
+F1 paired bootstrap, 95% interval: 0.04615 0.075351
+k <= 4: 105 profiles, 104 numerical means
+One log-uniform target: 0.227446%
+k <= 5: 2211 profiles, 2209 numerical means
+One log-uniform target: 3.911549%
+7/3  1.237371148  1.237372577  1.155
+8/1  1.486927560  1.486930142  1.737
+4/1  1.393249075  1.393243067  4.312
+2/1  1.165561185  1.165571162  8.559
+Ride A: energy 1.165571161548, first half 46.358807%
+Ride B: energy 1.165571161548, first half 50.000000%

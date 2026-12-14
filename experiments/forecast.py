@@ -22,6 +22,7 @@ def main():
     print("Individual separations before adding measurement error")
     for label, score in zip(dataset["order"], abs(d)/np.sqrt(c.diagonal())):
         print(f"{label}: {score:.6f}")
+    fixed = np.linalg.solve(c, d)
     for fraction in (0, 0.001, 0.005, 0.01):
         # Both competing predictive distributions include the same measurement noise.
         s = c + 2*np.diag((fraction*mu)**2)
@@ -30,6 +31,11 @@ def main():
         w /= w[0]
         if not np.isclose(abs(d @ w)/np.sqrt(w @ s @ w), separation):
             raise ArithmeticError("Projection check failed")
+        fixed_score = abs(fixed @ d) / np.sqrt(fixed @ s @ fixed)
+        best_single = max(abs(d) / np.sqrt(s.diagonal()))
+        if separation + 1e-10 < max(fixed_score, best_single):
+            raise ArithmeticError("Optimisation check failed")
+        print(f"Fixed {fixed_score:.6f}   best single {best_single:.6f}")
         print(f"Error {fraction:.1%}   separation {separation:.6f}   weights",
               " ".join(f"{weight:+.6f}" for weight in w))
 

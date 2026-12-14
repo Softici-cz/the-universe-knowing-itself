@@ -3,7 +3,11 @@ DH/rd at 0.51: 1.131221
 DM/rd at 0.51: 0.058785
 DH/rd at 2.33: 0.852232
 DM/rd at 2.33: 0.222195
+Fixed 2.054206   best single 1.131221
 Error 0.0%   separation 2.054206   weights +1.000000 -0.356264 +0.335609 -0.528171
+Fixed 1.594402   best single 1.084651
 Error 0.1%   separation 1.680205   weights +1.000000 -0.434885 +0.030703 -0.398015
+Fixed 0.491071   best single 0.726189
 Error 0.5%   separation 0.952419   weights +1.000000 -0.342842 -1.792588 -0.049368
+Fixed 0.250973   best single 0.538026
 Error 1.0%   separation 0.643096   weights +1.000000 -0.092845 -3.195729 -0.051550
