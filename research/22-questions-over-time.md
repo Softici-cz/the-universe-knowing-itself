@@ -11,9 +11,9 @@ A child can set an investigation in motion without knowing how to finish it. How
 Fix a set of questions. Write $A(q,t)$ if we have obtained a justified answer to $q$ by time $t$. The following implication fails even if every answer is retained forever.
 
 $$
-\bigl(\forall q\;\exists t\;A(q,t)\bigr)
+\bigl(\forall q\ \exists t\ A(q,t)\bigr)
 \quad\nRightarrow\quad
-\bigl(\exists t\;\forall q\;A(q,t)\bigr).
+\bigl(\exists t\ \forall q\ A(q,t)\bigr).
 $$
 
 **Counterexample.** Number sealed envelopes by the positive integers. Open envelope $q$ on day $q$. Its contents supply the answer to question $q$. Then $A(q,t)$ means $q\le t$. Every question is eventually answered. On any proposed last day $t$, envelope $t+1$ is still sealed.

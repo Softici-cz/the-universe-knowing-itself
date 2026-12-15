@@ -12,7 +12,7 @@ Call the answer $Z$. The notebook already tells us whether the trial continued b
 
 Recall that a 1 means below the reference. Rule A continues on 1100, 1110 or 1101. Rule B continues on 1100, 1010, 1001 or 0110. Only rule A can continue with three ones. Two patterns qualify.
 
-There are $5!=120$ equally likely relative orders of the reference and the first four observations. Each particular three-ones pattern admits $3!\,1!=6$ orders. The two qualifying patterns account for 12 of the 120.
+There are $5!=120$ equally likely relative orders of the reference and the first four observations. Each particular three-ones pattern admits $3!\cdot 1!=6$ orders. The two qualifying patterns account for 12 of the 120.
 
 | First block | A, continued | A, stopped | B, continued | B, stopped |
 | --- | ---: | ---: | ---: | ---: |

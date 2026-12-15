@@ -17,8 +17,8 @@ Choose a uniform direction in $d\ge2$ dimensions. Let $x$ be the absolute last c
 The density of $x$ is proportional to $(1-x^2)^{(d-3)/2}$ on the unit interval. This follows by normalising a vector of independent standard normals, with the squared coordinate a beta variable of parameters $1/2,(d-1)/2$. For $m=(d-1)/2$ write
 
 $$
-I_s=\int_0^1(1-x^2)^s\,dx,\quad
-J_s=\int_0^1\frac{(1-x^2)^s}{2-x^2}\,dx,\quad
+I_s=\int_0^1(1-x^2)^s\ \mathrm{d}x,\quad
+J_s=\int_0^1\frac{(1-x^2)^s}{2-x^2}\ \mathrm{d}x,\quad
 D_d=\frac{J_m}{I_{m-1}}.
 $$
 
@@ -61,6 +61,6 @@ The samples are nested. The last estimate is 1.59 standard errors high. The simu
 
 - **An integration check.** With 500,000 uniform directions in seven dimensions the simulated average was $0.456495\pm0.000082$ (one standard error). Doubling the last coordinate before normalising moved it to 0.390502. Taking the ratio after averaging would instead give $6/13$, too high by strict concavity.
 - **A square floor.** For a uniform point in a square of side $s$ the mean straight distance to the centre is $s(\sqrt2+\log(1+\sqrt2))/6$. In one of eight symmetric regions put the coordinates equal to $(x,tx)$, $0\le x\le s/2$, $0\le t\le1$. The Jacobian is $x$. Dividing the mean by the corner distance gives $(28-8D)/45\approx0.54107508$. For $s=100$ metres this is 38.26 metres. Axis-aligned paths with unrestricted turns average 50 metres. A warehouse with fixed aisles needs a routing model.
-- **An arc integral.** For $I=\int_0^1 t^6/\sqrt{1+t^2}\,dt$, integrating derivatives of $t^{m-1}\sqrt{1+t^2}$ for $m=2,4,6$ gives $48I=13\sqrt2-15\log(1+\sqrt2)$ and $D=6I/\sqrt2$. The weight and normalisation matter. A shared logarithm alone predicts no efficiency.
+- **An arc integral.** For $I=\int_0^1 t^6/\sqrt{1+t^2}\ \mathrm{d}t$, integrating derivatives of $t^{m-1}\sqrt{1+t^2}$ for $m=2,4,6$ gives $48I=13\sqrt2-15\log(1+\sqrt2)$ and $D=6I/\sqrt2$. The weight and normalisation matter. A shared logarithm alone predicts no efficiency.
 
 [Reproduce round 09](../experiments/README.md#round-09) · [Next · Four constants](18-four-constants.md) · [Index](README.md) · [CC BY-SA 4.0](../LICENSE)

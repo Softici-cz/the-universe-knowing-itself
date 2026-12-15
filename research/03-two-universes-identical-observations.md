@@ -42,10 +42,10 @@ If we could set the reference at the median, the two continuation probabilities 
 The reference percentile is uniform on the unit interval. Once it is fixed, blocks are independent. Reading more than $m$ blocks requires $m$ consecutive decisions to continue, so for integers $m\geq0$,
 
 $$
-\Pr(K>m)=\int_0^1 q(u)^m\,du.
+\Pr(K>m)=\int_0^1 q(u)^m\ \mathrm{d}u.
 $$
 
-The beta integral $B(a,b)=\int_0^1 t^{a-1}(1-t)^{b-1}\,dt$ lets us compare the two rules. For A, substitute $t=u^2$. For B, integrate the product of powers directly.
+The beta integral $B(a,b)=\int_0^1 t^{a-1}(1-t)^{b-1}\ \mathrm{d}t$ lets us compare the two rules. For A, substitute $t=u^2$. For B, integrate the product of powers directly.
 
 $$
 \Pr_A(K>m)=\tfrac12 B(m+\tfrac12,m+1),

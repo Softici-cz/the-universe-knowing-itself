@@ -60,9 +60,9 @@ Here $r_d$ is the sound horizon at the baryon drag epoch. Multiply $H_0$ by a po
 
 ### Could we predict the distant measurements?
 
-A check using all 13 BAO values and their covariance gave a flat ΛCDM best fit of $\Omega_m=0.29746$, $h r_d=101.540$ Mpc and $\chi^2=10.271$, where $h=H_0/(100\,\mathrm{km\,s^{-1}\,Mpc^{-1}})$. We neglected radiation for this low-redshift calculation. The [baseline script](../experiments/bao_fit.py) repeats the fit from the pinned public files.
+A check using all 13 BAO values and their covariance gave a flat ΛCDM best fit of $\Omega_m=0.29746$, $h r_d=101.540$ Mpc and $\chi^2=10.271$, where $h=H_0/(100\ \mathrm{km\ s^{-1}\ Mpc^{-1}})$. We neglected radiation for this low-redshift calculation. The [baseline script](../experiments/bao_fit.py) repeats the fit from the pinned public files.
 
-For a separate prediction test we set aside the two Lyman-alpha measurements at $z=2.33$ and fitted the other 11 BAO values. We repeated the procedure including 1,590 supernova entries with $z_{\rm HD}>0.01$. The score below is the difference in natural log predictive density for the two correlated measurements together, relative to flat ΛCDM. Higher is better.
+For a separate prediction test we set aside the two Lyman-alpha measurements at $z=2.33$ and fitted the other 11 BAO values. We repeated the procedure including 1,590 supernova entries with $z_{\mathrm{HD}}>0.01$. The score below is the difference in natural log predictive density for the two correlated measurements together, relative to flat ΛCDM. Higher is better.
 
 | Alternative | BAO training data | BAO and supernova training data |
 | --- | ---: | ---: |

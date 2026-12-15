@@ -8,10 +8,10 @@ $$
 G_Q(x)=\frac{1}{(1-x^2)^2+x^2/Q^2},\qquad Q>0.
 $$
 
-Two areas will matter. The first is $I(Q)=\int_0^1 G_Q(x)\,dx$. The second is the fraction $B(Q)$ of the total area that lies below 1. The substitution $x\mapsto 1/x$ gives the same integral for $G_Q$ and $x^2 G_Q$ on the positive half-line. Add the integrands and put $t=x-1/x$ to obtain
+Two areas will matter. The first is $I(Q)=\int_0^1 G_Q(x)\ \mathrm{d}x$. The second is the fraction $B(Q)$ of the total area that lies below 1. The substitution $x\mapsto 1/x$ gives the same integral for $G_Q$ and $x^2 G_Q$ on the positive half-line. Add the integrands and put $t=x-1/x$ to obtain
 
 $$
-2\int_0^\infty G_Q(x)\,dx=\int_{-\infty}^{\infty}\frac{dt}{t^2+Q^{-2}}=\pi Q,
+2\int_0^\infty G_Q(x)\ \mathrm{d}x=\int_{-\infty}^{\infty}\frac{dt}{t^2+Q^{-2}}=\pi Q,
 \qquad B(Q)=\frac{2I(Q)}{\pi Q}.
 $$
 
@@ -39,7 +39,7 @@ $$
 
 Counting the final block gives a conditional mean $1/(1-p(x))=G_Q(x)$ and an unconditional mean $I(Q)$. This rule needs $Q\ge1$. Any game counting at least one block faces the same restriction for an exact match of the curve, since $G_Q(1)=Q^2$. A match of the mean alone only requires $I(Q)\ge1$ as a necessary condition.
 
-With comparisons alone and a **fixed finite block length** chosen for the rule, the exact game is possible precisely for rational $Q^2\ge1$. The polynomial for a finite set of allowed relative orders has rational coefficients. Conversely a rational coin probability can be realised by ranking a sufficiently large extra group of independent draws and accepting a specified fraction of its permutations. For this particular game at $Q=1$, refreshing the reference every block changes the mean to $1/(1-\int_0^1 p(x)\,dx)=15/13$.
+With comparisons alone and a **fixed finite block length** chosen for the rule, the exact game is possible precisely for rational $Q^2\ge1$. The polynomial for a finite set of allowed relative orders has rational coefficients. Conversely a rational coin probability can be realised by ranking a sufficiently large extra group of independent draws and accepting a specified fraction of its permutations. For this particular game at $Q=1$, refreshing the reference every block changes the mean to $1/(1-\int_0^1 p(x)\ \mathrm{d}x)=15/13$.
 
 ## Where the arithmetic changes
 
@@ -62,7 +62,7 @@ B(Q)=\frac12+
 \end{cases}
 $$
 
-The middle value gives $I(1/2)=\pi/8+1/4$. The formulas join continuously. $I$ increases strictly with $Q$ by its integrand. $B$ decreases strictly, as seen from $\psi/\sin\psi$ below the boundary and $v/\sinh v$ with $v=\operatorname{arcosh}(2Q)$ above it.
+The middle value gives $I(1/2)=\pi/8+1/4$. The formulas join continuously. $I$ increases strictly with $Q$ by its integrand. $B$ decreases strictly, as seen from $\psi/\sin\psi$ below the boundary and $v/\sinh v$ with $v=\mathrm{arcosh}(2Q)$ above it.
 
 ### Why the area and the share have different exceptions
 

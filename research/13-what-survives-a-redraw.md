@@ -24,11 +24,11 @@ $$
 
 Keep only runs with $K\ge2$. Ask whether the first two settings fall on opposite sides of the same threshold $t$. Machine A never crosses. Every distinct pair of roots straddles $t=1/\sqrt2$ except on a null set. Every other threshold in $[0,1]$ misses a positive mass of distinct pairs. This optimum assumes an ideal sensor.
 
-At fixed $p$ the chance that two independent branch draws differ is $2ab/(a+b)^2$. Reaching the second block has probability $\mu=\int_0^1p(u)\,du=2/15$. The first setting in this sample has density $p(u)/\mu$. To integrate over the two branches put $a=\sin x$, $b=\cos x$ for $0\le x\le\pi/4$. The combined length element is $(a+b)\,dx$, and $p=a^2b^2$. Substitute $y=b-a$ so $|dy|=(a+b)\,dx$, $2ab=1-y^2$ and $(a+b)^2=2-y^2$. A threshold separates the roots when $y\ge |t-\sqrt{1-t^2}|$, up to endpoints. Hence in B
+At fixed $p$ the chance that two independent branch draws differ is $2ab/(a+b)^2$. Reaching the second block has probability $\mu=\int_0^1p(u)\ \mathrm{d}u=2/15$. The first setting in this sample has density $p(u)/\mu$. To integrate over the two branches put $a=\sin x$, $b=\cos x$ for $0\le x\le\pi/4$. The combined length element is $(a+b)\ \mathrm{d}x$, and $p=a^2b^2$. Substitute $y=b-a$ so $|dy|=(a+b)\ \mathrm{d}x$, $2ab=1-y^2$ and $(a+b)^2=2-y^2$. A threshold separates the roots when $y\ge |t-\sqrt{1-t^2}|$, up to endpoints. Hence in B
 
 $$
 P(\text{cross at }t\mid K\ge2)
-=\frac{15}{8}\int_{|t-\sqrt{1-t^2}|}^1\frac{(1-y^2)^3}{2-y^2}\,dy.
+=\frac{15}{8}\int_{|t-\sqrt{1-t^2}|}^1\frac{(1-y^2)^3}{2-y^2}\ \mathrm{d}y.
 $$
 
 At the best threshold the lower limit is zero. Divide the integrand into $1-y^2+y^4-1/(2-y^2)$. We call this conditional probability the [Branch Switching Constant σ](constants/D.md) and retain the original symbol $D$ in the calculations.
@@ -38,7 +38,7 @@ $$
 =0.456452674737\ldots}
 $$
 
-With equal priors, choose B if at least one of four **independent qualifying runs** crosses, otherwise A. Accuracy is $1-(1-D)^4/2=95.64\%$. Four qualifying runs cost an average of $4/\mu=30$ starts. Counting only the four saved bits hides most of the cost.
+With equal priors, choose B if at least one of four **independent qualifying runs** crosses, otherwise A. Accuracy is $1-(1-D)^4/2=95.64$%. Four qualifying runs cost an average of $4/\mu=30$ starts. Counting only the four saved bits hides most of the cost.
 
 ## Is D just another expression for C?
 
@@ -61,7 +61,7 @@ A complete reset and a branch redraw rate $H/D$ at $q=0$ give the same $Z$. Meas
 
 ## A machine with a secret archive
 
-An opponent can save the original setting forever while making its display follow B exactly. Another display always goes from $b$ to $a$ and switches from $a$ to $b$ with probability $a/b$. The two probability flows balance, preserving each single reading. Its crossing rate is $2-7/(4\sqrt2)\approx76.26\%$ in qualifying runs. This saturates the bound of twice the smaller conditional branch mass, averaged over selected runs.
+An opponent can save the original setting forever while making its display follow B exactly. Another display always goes from $b$ to $a$ and switches from $a$ to $b$ with probability $a/b$. The two probability flows balance, preserving each single reading. Its crossing rate is $2-7/(4\sqrt2)\approx76.26$% in qualifying runs. This saturates the bound of twice the smaller conditional branch mass, averaged over selected runs.
 
 Observations constrain how a system uses a record. A perfectly preserved archive can be invisible if nobody ever consults it.
 

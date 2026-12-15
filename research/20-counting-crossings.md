@@ -17,7 +17,7 @@ $$
 The cascade multiplies them. Retain the band $0\le x\le1$ in a one-sided spectrum. We chose the stages with the [known integrals](09-one-curve-in-three-worlds.md) in mind. The single-stage areas are
 
 $$
-\int_0^1 A\,dx=C,\qquad J=\int_0^1 F\,dx
+\int_0^1 A\ \mathrm{d}x=C,\qquad J=\int_0^1 F\ \mathrm{d}x
 =\frac{\pi}{4\sqrt2}+\frac{13-8D}{30}.
 $$
 
@@ -26,18 +26,18 @@ For the second formula, the areas of $F$ before and after 1 sum to $\pi/(2\sqrt2
 Now $x^2 AF=A-F$ and $AF=(1-x^2)A+x^2F$. Inversion gives the second moments of the individual filters on the retained band as their complementary areas. Hence
 
 $$
-V=\int_0^1 AF\,dx=2C-\frac{\pi}{2}+\frac{\pi}{2\sqrt2}-J,\qquad
-M=\int_0^1 x^2 AF\,dx=C-J.
+V=\int_0^1 AF\ \mathrm{d}x=2C-\frac{\pi}{2}+\frac{\pi}{2\sqrt2}-J,\qquad
+M=\int_0^1 x^2 AF\ \mathrm{d}x=C-J.
 $$
 
-For the full band the same calculation using inversion gives $V_{\rm all}=\pi/(2\sqrt2)$ and $M_{\rm all}/V_{\rm all}=\sqrt2-1$.
+For the full band the same calculation using inversion gives $V_{\mathrm{all}}=\pi/(2\sqrt2)$ and $M_{\mathrm{all}}/V_{\mathrm{all}}=\sqrt2-1$.
 
 ## A measurable prediction
 
 For a differentiable stationary Gaussian process, [Rice's upcrossing formula, equation (18)](https://arxiv.org/pdf/physics/0512081#page=6) gives a rate of $f_0\sqrt{M/V}\exp(-h^2/2)$ at $h$ output standard deviations above the mean. The factors of $2\pi$ cancel when converting spectral frequency and derivative variance. At one standard deviation,
 
 $$
-\boxed{\nu_1=f_0\sqrt{\frac{C-J}{e\,\bigl(2C-\pi/2+\pi/(2\sqrt2)-J\bigr)}}.}
+\boxed{\nu_1=f_0\sqrt{\frac{C-J}{e\bigl(2C-\pi/2+\pi/(2\sqrt2)-J\bigr)}}.}
 $$
 
 The Gaussian threshold dependence supplies $e$. The expression for $D$ rewrites an area. There is no assertion that nature requires this notation or that the four numbers are fundamental couplings.

@@ -41,7 +41,7 @@ Keep only games that reach a second block. Under independent branch redraws, the
 In the redraw game, keep the block count $K$ and one bit $Z$. Set $Z=1$ if the first two settings differ, and zero otherwise, including games that end immediately. Then
 
 $$
-\pi=6\tau-\frac{58}{15}+\frac{8\sigma}{15}-3\,\mathbb E[(K-1)Z].
+\pi=6\tau-\frac{58}{15}+\frac{8\sigma}{15}-3\mathbb{E}[(K-1)Z].
 $$
 
 The last term measures how a switch and the duration occur together. The same records give [a limit for e](research/18-four-constants.md#where-e-enters), although the long games needed for a precise estimate are very rare.
@@ -53,9 +53,9 @@ Imagine opening one numbered envelope each day, forever. Each contains a hidden 
 Let $A(q,t)$ mean that question $q$ has been answered by time $t$. The order of the quantifiers matters.
 
 $$
-\bigl(\forall q\;\exists t\; A(q,t)\bigr)
+\bigl(\forall q\ \exists t\ A(q,t)\bigr)
 \quad\nRightarrow\quad
-\bigl(\exists t\;\forall q\; A(q,t)\bigr).
+\bigl(\exists t\ \forall q\ A(q,t)\bigr).
 $$
 
 Let $O_t$ contain the open questions we recognize and $P_t$ the questions we have yet to recognize. Clearing our list of open questions cannot tell us whether we missed any.

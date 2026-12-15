@@ -13,7 +13,7 @@ Start with $y$ uniform on $[0,1]$ and $p(y)=(1-y^2)^2/4$ as in [note 17](17-why-
 Let $g_n$ be the density of $y$ at the start of the block following $n$ successes. Let $q_n$ be the chance of the next success in that group. Conditioning and applying the redraw give
 
 $$
-g_0=1,\quad q_n=\int_0^1p g_n\,dy,\qquad
+g_0=1,\quad q_n=\int_0^1p g_n\ \mathrm{d}y,\qquad
 g_{n+1}=1-r+\frac{r p g_n}{q_n}.
 $$
 
@@ -21,7 +21,7 @@ For $0<r<1$ the unique limiting density and success probability are
 
 $$
 g_*(y)=\frac{(1-r)\lambda}{\lambda-rp(y)},\qquad
-1=(1-r)\int_0^1\frac{p(y)}{\lambda-rp(y)}\,dy,\qquad r/4<\lambda<1/4.
+1=(1-r)\int_0^1\frac{p(y)}{\lambda-rp(y)}\ \mathrm{d}y,\qquad r/4<\lambda<1/4.
 $$
 
 The integral on the right decreases continuously from infinity to a value below one. Integrating the fixed point equation gives normalisation. To see convergence, use the unnormalised update $Tu=rp u+(1-r)\int p u$. Divide $T^n 1$ by $\lambda^n g_*$. Each ratio at the next step is a mixture of the current ratio at that point, with weight $rp(y)/\lambda$, and the same average across all points with density $p g_*/\lambda$. Its range shrinks by a factor at most $r/(4\lambda)<1$ per step. Initial ratios have a positive lower bound. Normalisation therefore gives uniform convergence.
@@ -33,10 +33,10 @@ At $r=0$ the density stays uniform. At $r=1$ the surviving mass concentrates nea
 Observe the full-retention world at a random block in a long sequence of independent games, counting the last failed block too. Since the expected duration at $y$ is $1/(1-p(y))$, the density sampled this way is
 
 $$
-g_{\rm time}(y)=\frac{1}{C(1-p(y))},\qquad C=\int_0^1\frac{dy}{1-p(y)}.
+g_{\mathrm{time}}(y)=\frac{1}{C(1-p(y))},\qquad C=\int_0^1\frac{dy}{1-p(y)}.
 $$
 
-Now observe a late block among survivors in the second world. Set $r=r_*=1-1/C$. Substituting $\lambda=r_*$ in the fixed point equation works because $\int p/(1-p)=C-1$. It gives $g_*=g_{\rm time}$ pointwise. This choice was derived to make the snapshots match.
+Now observe a late block among survivors in the second world. Set $r=r_*=1-1/C$. Substituting $\lambda=r_*$ in the fixed point equation works because $\int p/(1-p)=C-1$. It gives $g_*=g_{\mathrm{time}}$ pointwise. This choice was derived to make the snapshots match.
 
 | Future within the selected game | Random block, full retention | Late survivors, retention $r_*$ |
 | --- | ---: | ---: |

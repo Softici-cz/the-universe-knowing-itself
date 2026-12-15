@@ -31,7 +31,7 @@ Let $Z_d$ count active nodes at depth $d$. Both offspring laws have mean $3/2$ a
 
 $$
 \mathbb E Z_d=(3/2)^d,\qquad
-\operatorname{Var} Z_d=(3/2)^d\big[(3/2)^d-1\big].
+\mathrm{Var} Z_d=(3/2)^d\big[(3/2)^d-1\big].
 $$
 
 Write $q_d=\Pr(Z_d=0)$ with $q_0=0$. Each child subtree is independent of the others conditional on the parental triple. The even recursion is $q_{d+1}=(1+3q_d^2)/4$. The sequence increases and stays below $1/3$. Its limit must solve $3q^2-4q+1=0$, so it is $1/3$. The odd recursion is $(3q_d+q_d^3)/4$, and it stays at zero. These limits describe eventual extinction because empty generations are absorbing. The other fixed point 1 of the even recursion is not reached by iterating from zero.
@@ -42,7 +42,7 @@ A census of the entire generation gives one decisive bit. In the even regime eve
 
 With 100,000 histories of each kind, at depth 12 the even law produced 33,284 extinct histories, compared with a prediction of 33,330.14. The discrepancy is approximately −0.31 sampling standard errors. The odd law produced none. The predicted mean in either regime is 129.746. The observed means were 129.547 and 130.182. Depths within each run are correlated. No infinite tree was simulated.
 
-[tree.py](../experiments/round-12/tree/tree.py) enumerates all $4^4$ assignments to the first two levels per regime, including immaterial draws under inactive nodes. All nine singleton and 36 pair distributions match. The even family has an empty second generation in 76/256 assignments. [frontiers.csv](../experiments/round-12/tree/frontiers.csv) lists all 512 possible occupancy strings and both multiplicities. For larger depths the number of active children conditional on $z$ active parents is distributed as $2\operatorname{Bin}(z,3/4)$ or $z+2\operatorname{Bin}(z,1/4)$, respectively. Using these counts is exact for the simulated observable.
+[tree.py](../experiments/round-12/tree/tree.py) enumerates all $4^4$ assignments to the first two levels per regime, including immaterial draws under inactive nodes. All nine singleton and 36 pair distributions match. The even family has an empty second generation in 76/256 assignments. [frontiers.csv](../experiments/round-12/tree/frontiers.csv) lists all 512 possible occupancy strings and both multiplicities. For larger depths the number of active children conditional on $z$ active parents is distributed as $2\mathrm{Bin}(z,3/4)$ or $z+2\mathrm{Bin}(z,1/4)$, respectively. Using these counts is exact for the simulated observable.
 
 ## Where the error occurs matters
 

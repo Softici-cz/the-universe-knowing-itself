@@ -12,7 +12,7 @@ Let r be the first positive root of $\tan x = 2x$, which is also the first maxim
 
 - $C\neq r$. Two certified methods, interval arithmetic and exact rational bounds, give agreeing digits beyond 100 decimal places:
   $C-r = 9.976340710176547\ldots\times10^{-6}$.
-- **C is transcendental.** Write $C=\frac{1}{4i}\,\mathrm{Log}(-1)+\frac{1}{2\sqrt3}\log(2+\sqrt3)$. The two logarithms are linearly independent over the rationals, because one is purely imaginary and the other real. By Baker's theorem (as stated in [Masser et al., §4, (4.1)](https://doi.org/10.1112/blms.12553)), the numbers $1$, $i\pi$ and $\log(2+\sqrt3)$ are linearly independent over the algebraic numbers.
+- **C is transcendental.** Write $C=\frac{1}{4i}\mathrm{Log}(-1)+\frac{1}{2\sqrt3}\log(2+\sqrt3)$. The two logarithms are linearly independent over the rationals, because one is purely imaginary and the other real. By Baker's theorem (as stated in [Masser et al., §4, (4.1)](https://doi.org/10.1112/blms.12553)), the numbers $1$, $i\pi$ and $\log(2+\sqrt3)$ are linearly independent over the algebraic numbers.
 - **r is transcendental.** From $\tan r=2r$ we get $e^{2ir}=(1+2ir)/(1-2ir)$. If r were algebraic, the left side would be transcendental by the Hermite–Lindemann theorem, while the right side would be algebraic.
 - r is not a rational multiple of π. At most one of $C-r$ and $C/r$ can be algebraic.
 ## Conditional result

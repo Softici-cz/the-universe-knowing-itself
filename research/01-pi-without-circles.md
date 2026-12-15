@@ -110,7 +110,7 @@ $$
 We can now connect this integral to the walk without using any angles. Define, for integers $m\geq0$,
 
 $$
-I_m=\int_0^\infty (1+x^2)^{-1-m/2}\,dx.
+I_m=\int_0^\infty (1+x^2)^{-1-m/2}\ \mathrm{d}x.
 $$
 
 Substituting $x=1/t$ on the part above 1 gives $I_0=B/2$. Integrating the derivative of $x/\sqrt{1+x^2}$ gives $I_1=1$.

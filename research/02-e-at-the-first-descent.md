@@ -42,7 +42,7 @@ We recognize the last series from the power series for the exponential function.
 For a numerical guarantee, let $S_m$ include the terms from $n=0$ through $n=m-1$ with $m\geq1$. The first omitted term is $1/m!$. Each subsequent term is at most $1/(m+1)$ times its predecessor. Summing that geometric bound gives
 
 $$
-S_m < \mathbb E[N]\leq S_m+\frac{m+1}{m\,m!}.
+S_m < \mathbb E[N]\leq S_m+\frac{m+1}{m\cdot m!}.
 $$
 
 With 40 terms the interval, rounded outwards, is $2.7182818284590 < \mathbb E[N] < 2.7182818284591$.

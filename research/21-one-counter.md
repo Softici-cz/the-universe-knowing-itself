@@ -51,7 +51,7 @@ H_\sigma &=5/2-7t/4-15(1-t^2)/(8Y)\\
 \end{aligned}
 $$
 
-The logarithmic derivatives cancel after integration. At zero all five polynomials are 1. At one, $U,V,Y$ are 2 and $W,X$ are 1. The integral of $1/U$ is $\pi/4$. The other two integrals follow by differentiating $\operatorname{artanh}(a t/U)/a$ with $a=\sqrt{3}$ for $X$ and $a=\sqrt{2}$ for $Y$. This gives exactly the [two logarithms in the definitions](constants/D.md#the-shared-structure-of-c-and-d). The [rational check](../experiments/round-11/counter.py) verifies the three integrand identities.
+The logarithmic derivatives cancel after integration. At zero all five polynomials are 1. At one, $U,V,Y$ are 2 and $W,X$ are 1. The integral of $1/U$ is $\pi/4$. The other two integrals follow by differentiating $\mathrm{artanh}(a t/U)/a$ with $a=\sqrt{3}$ for $X$ and $a=\sqrt{2}$ for $Y$. This gives exactly the [two logarithms in the definitions](constants/D.md#the-shared-structure-of-c-and-d). The [rational check](../experiments/round-11/counter.py) verifies the three integrand identities.
 
 ## One question for each prime
 
@@ -75,13 +75,13 @@ $$
 Let $\zeta_m=\exp(2\pi i/m)$ and $\widehat g(a)=m^{-1}\sum_{n=0}^{m-1}g(n)\zeta_m^{-an}$. The zero coefficient vanishes. Fourier inversion and the logarithmic series, first inside the unit disc and then by Abel's limit, turn the sum into
 
 $$
--\sum_{a=1}^{m-1}\widehat g(a)\operatorname{Log}(1-\zeta_m^a).
+-\sum_{a=1}^{m-1}\widehat g(a)\mathrm{Log}(1-\zeta_m^a).
 $$
 
 For any proposed finite relation choose a number field $F$ containing the arguments of all logarithms involved. For each prime $\ell$ assign a logarithm the value
 
 $$
-V_\ell(\operatorname{Log} x)=
+V_\ell(\mathrm{Log} x)=
 \frac{v_\ell(\lvert N_{F/\mathbb Q}(x)\rvert)}{[F:\mathbb Q]}.
 $$
 

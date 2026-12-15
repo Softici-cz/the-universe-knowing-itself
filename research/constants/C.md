@@ -27,9 +27,9 @@ On 9 December 2014, Aditya Hase posted an [answer to Mathematics Stack Exchange 
 
 $$
 \begin{aligned}
-C&=\int_0^1\frac{1+x^2}{1+x^6}\,dx\\
+C&=\int_0^1\frac{1+x^2}{1+x^6}\ \mathrm{d}x\\
 &=\underbrace{\frac{\pi+\sqrt3\log(2+\sqrt3)}{6}}_{\displaystyle\int_0^1 dx/(1+x^6)}
-+\underbrace{\frac{\pi}{12}}_{\displaystyle\int_0^1 x^2\,dx/(1+x^6)}.
++\underbrace{\frac{\pi}{12}}_{\displaystyle\int_0^1 x^2\ \mathrm{d}x/(1+x^6)}.
 \end{aligned}
 $$
 
@@ -48,11 +48,11 @@ With those conventions $C=L(1,\chi_{-4})+\tfrac12 L(1,\chi_{12})$. The correspon
 
 ### What the parameterized family adds
 
-In the [optical and noise models](../09-one-curve-in-three-worlds.md), put $G_Q(x)=1/[(1-x^2)^2+x^2/Q^2]$ and $I(Q)=\int_0^1 G_Q(x)\,dx$ for $Q>0$. Distinguish the following precedents.
+In the [optical and noise models](../09-one-curve-in-three-worlds.md), put $G_Q(x)=1/[(1-x^2)^2+x^2/Q^2]$ and $I(Q)=\int_0^1 G_Q(x)\ \mathrm{d}x$ for $Q>0$. Distinguish the following precedents.
 
 | Source | What agrees | Boundary of the comparison |
 | --- | --- | --- |
-| [Amdeberhan and Moll, equation (1.1)](https://arxiv.org/pdf/0707.2118#page=1) | Their quartic at $m=0$ and $a=1/(2Q^2)-1$ gives $\int_0^\infty G_Q(x)\,dx=\pi Q/2$. | Our upper limit is 1. Replacing it by infinity gives a different number. |
+| [Amdeberhan and Moll, equation (1.1)](https://arxiv.org/pdf/0707.2118#page=1) | Their quartic at $m=0$ and $a=1/(2Q^2)-1$ gives $\int_0^\infty G_Q(x)\ \mathrm{d}x=\pi Q/2$. | Our upper limit is 1. Replacing it by infinity gives a different number. |
 | [Pottier and Bellon, equation (6)](https://arxiv.org/pdf/1703.02811#page=1) | The oscillator's displacement spectrum includes exactly $G_Q$ times a prefactor. | A separate noise floor appears in the measured spectrum. Scaling and background subtraction matter. |
 | [Hiroshima University, 2016, problem (6)](https://home.hiroshima-u.ac.jp/mukaida/test/20160715.pdf) | The plus sign in $1+x^2+x^4$ gives $I(1/\sqrt3)=\log(3)/4+\pi/(4\sqrt3)$. | This is a second example in the same family. |
 | [OEIS A181048](https://github.com/oeis/oeisdata/blob/main/seq/A181/A181048.seq) | $I(1/\sqrt2)=\int_0^1 dx/(1+x^4)$ is the alternating sum $\sum_{k\ge0}(-1)^k/(4k+1)$. | This member appears alongside $C$ in the [two-filter calculation](../20-counting-crossings.md). |
@@ -77,7 +77,7 @@ $$
 
 We also checked a broader question. Could $C$ be an exact root after replacing 2 by another small rational slope?
 
-**If $\tan C=(p/q)C$ for positive integers $p,q$, then $q\ge 4\,830\,424\,031\,951\,299$.** This finite bound carries no claim of historical priority. It establishes neither the irrationality of $\tan C/C$ nor a probability that the proximity is coincidental.
+**If $\tan C=(p/q)C$ for positive integers $p,q$, then $q\ge 4{,}830{,}424{,}031{,}951{,}299$.** This finite bound carries no claim of historical priority. It establishes neither the irrationality of $\tan C/C$ nor a probability that the proximity is coincidental.
 
 Let $s(x)=\tan x/x$. It is strictly increasing on $(0,\pi/2)$ because $x-\sin x\cos x$ has derivative $2\sin^2 x$ and vanishes at zero. The following rational bounds imply the claim.
 
@@ -98,7 +98,7 @@ Use $\pi/4=\arctan(1/2)+\arctan(1/3)$ and
 
 $$
 \frac{\log(2+\sqrt3)}{2\sqrt3}
-=\frac{\operatorname{artanh}(1/\sqrt3)}{\sqrt3}
+=\frac{\mathrm{artanh}(1/\sqrt3)}{\sqrt3}
 =\sum_{j=0}^\infty\frac{1}{(2j+1)3^{j+1}}.
 $$
 

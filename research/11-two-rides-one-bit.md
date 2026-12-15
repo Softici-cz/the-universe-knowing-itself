@@ -59,11 +59,11 @@ Can a new calculation rescue the old bits? We held each original question fixed 
 - **19 pairs retained information.** For each one, the following probability differed between worlds. Write $h(v)$ for the number of ones in pattern $v$. Integrating the probability of two specific patterns over the uniform reference gives
 
 $$
-P_W(b=1,K\ge3)=\sum_{v\in M_W,\,b(v)=1}\sum_{w\in R}
+P_W(b=1,K\ge3)=\sum_{v\in M_W, b(v)=1}\sum_{w\in R}
 \frac{1}{11\binom{10}{h(v)+h(w)}}.
 $$
 
-Even perfect decisions on those 19 would cap **expected** balanced accuracy on the equally weighted archive at $(131/2+19)/150=56.33\ldots\%$. This assumes no other evidence. If the original patterns still exist, we can ask a new question of them. If only the selected bit and the duration survived, part of the evidence is gone.
+Even perfect decisions on those 19 would cap **expected** balanced accuracy on the equally weighted archive at $(131/2+19)/150=56.33\ldots$%. This assumes no other evidence. If the original patterns still exist, we can ask a new question of them. If only the selected bit and the duration survived, part of the evidence is gone.
 
 [Reproduce the model values and the archive count](../experiments/README.md#two-rides-one-bit). The distinction between an unused signal and a lost one is the next question for this project.
 

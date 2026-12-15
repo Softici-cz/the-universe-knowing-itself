@@ -7,7 +7,7 @@ Open [Four Constants](https://github.com/Softici-cz/the-universe-knowing-itself/
 In [machine B](13-what-survives-a-redraw.md) we record the duration $K$, including the first failed block, and a bit $Z$ saying whether the first two branches differ. With just one reading set $Z=0$. From [note 17](17-why-seven.md), $y$ starts uniform on the unit interval, the chance of continuing is $p=(1-y^2)^2/4$ and the chance of a switch given a transition is $f=(1-y^2)/(2-y^2)$. The entire input for our four formulas is
 
 $$
-a_n=\Pr(Z=1,\ K\ge n+1)=\int_0^1 f p^n\,dy,\qquad n\ge1.
+a_n=\Pr(Z=1,\ K\ge n+1)=\int_0^1 f p^n\ \mathrm{d}y,\qquad n\ge1.
 $$
 
 Every denominator counts **all starts**. A game of length five with a switch contributes to the first four counts. In particular these estimates are correlated.
@@ -73,8 +73,8 @@ Try **One extra bit**. Among 50,629 runs that reached the third reading, ask if 
 
 | Mechanism | Prediction | Observed |
 | --- | ---: | ---: |
-| Fresh branch | $D_{11}=47.4094\%$ | 24,221 (47.8402%) |
-| Copy with probability 1/2 | $D_{11}/2=23.7047\%$ | 12,078 (23.8559%) |
+| Fresh branch | $D_{11}=47.4094$% | 24,221 (47.8402%) |
+| Copy with probability 1/2 | $D_{11}/2=23.7047$% | 12,078 (23.8559%) |
 
 Copying forces agreement on exactly the trials where it is used. The paired difference was 23.98 percentage points, with an approximate 95% interval of 23.60 to 24.36. Better precision on any of the original counts would have missed it.
 
