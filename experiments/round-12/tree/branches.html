@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devět míst · Nine places</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(960px,94%);background:#faf9f4;color:#142e3a;font:16px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{padding:15px 0 38px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font-weight:700;color:#12695e;font-size:.73rem;letter-spacing:.13em;border-bottom:1px solid #c2cec9;padding:16px 0}h1,h2{font-family:Georgia,serif;letter-spacing:-.03em;line-height:1.13;font-weight:450}h1{font-size:clamp(2rem,4.7vw,3rem);margin:7px 0 10px}h2{font-size:1.65rem;margin:14px 0}p{margin:.5em 0;max-width:83ch}
+button{color:#142e3a;font:600 .94rem system-ui;cursor:pointer;background:white;border-radius:8px;border:1px solid #aebfbe;padding:9px 13px}button:hover{background:#e8f4ec}button:focus-visible,summary:focus-visible{outline:3px solid #c2571b;outline-offset:3px}button[aria-pressed=true]{color:white;background:#026a5d;border-color:#026a5d}
+.branch{border-radius:16px;border:1px solid #c5d2cb;background:white;margin-top:17px;padding:2.8%}
+#tree{width:100%;height:auto;display:block;margin:auto}#leaves{display:grid;grid-template-columns:repeat(3,1fr);margin:0 auto;gap:0}#leaves>div{display:grid;grid-template-columns:repeat(3,1fr)}#leaves button{justify-self:center;width:75%;min-height:43px;padding:5px 0;border-radius:10px;font-size:1.04rem}#leaves button[aria-pressed=true]::after{content:" ✓";font-size:.77rem}
+.hint{font-size:.9rem;color:#495f66;margin:.9em 0}.tools{display:flex;flex-wrap:wrap;gap:7px}
+.scores{background:#13313d;color:white;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-radius:13px;margin:17px 0 10px;overflow:hidden}.metric{padding:18px 15px}.metric b{display:block;color:#ffca89;font:normal clamp(1.55rem,4vw,2.4rem) Georgia,serif;margin:4px 0}.metric small{font-size:.9rem}.metric:last-child{background:#006557}.metric:last-child b{color:#fff}.caption{font-size:.9rem}.note{margin:17px 0;padding:16px 20px;background:#e4efea;border-left:3px solid #006557;border-radius:0 10px 10px 0}
+details{border-top:1px solid #cbd6d2;padding:14px 0}summary{cursor:pointer;font-weight:700}.columns{display:grid;grid-template-columns:1fr 1fr;gap:20px}strong{font-weight:680}
+code{display:block;font:normal 1rem/1.65 monospace;margin:7px 0;color:#142e3a}.muted{color:#4d6268;font-size:.86rem}ol{margin:12px 0;padding-left:22px}li{margin:6px 0}
+@media(max-width:630px){body{font-size:.95rem}header{gap:4px}#leaves button{width:88%;min-height:36px;font-size:.89rem}#leaves button[aria-pressed=true]::after{content:""}.metric{padding:9px}.metric small{font-size:.78rem;line-height:1.18;display:block;min-height:3.3em}.metric b{font-size:clamp(.97rem,4.8vw,1.4rem)}.columns{grid-template-columns:1fr;gap:2px}.tools button{padding:8px;font-size:.83rem}header{font-size:.62rem}.note{padding:12px 13px}}
+</style></head>
+<body>
+<header><span>THE UNIVERSE KNOWING ITSELF &nbsp; / &nbsp; 12</span><button id="lang" type="button">English</button></header>
+<main>
+<h1 data-en="Which worlds would you observe?">Které světy bys pozoroval?</h1>
+<p data-en="Two laws can produce this tree. Choose places in the second generation to inspect. The question is whether each place is occupied. How often could you identify the right law?">Tento strom může vzniknout podle dvou zákonů. Vyber místa ve druhé generaci. Na každém se smíš zeptat, zda tam vznikl svět. Jak často bys správně určil zákon?</p>
+<div class="branch">
+<svg id="tree" viewBox="0 0 900 133" aria-hidden="true"></svg>
+<div id="leaves"></div>
+<div class="row hint"><span id="selected" aria-live="polite"></span><span data-en="Green means you will observe this slot.">Zelená znamená vybrané měření.</span></div>
+<div class="tools">
+<button data-pick="3" data-en="Two neighbours">Dvě sousední</button>
+<button data-pick="7" data-en="Three siblings">Tři sourozenci</button>
+<button data-pick="79" data-en="Five fixed">Pět pevných</button>
+<button id="best" data-en="Best fixed choice">Nejlepší pevná volba</button>
+<button data-pick="511" data-en="All nine">Všech devět</button>
+<button data-pick="0" data-en="Clear">Zrušit výběr</button>
+</div></div>
+<div class="scores" aria-live="polite">
+<div class="metric"><small data-en="Your fixed choice">Tvůj pevný výběr</small><b id="score"></b></div>
+<div class="metric"><small data-en="Best fixed choice">Nejlepší pevný výběr</small><b id="fixed"></b></div>
+<div class="metric"><small data-en="Next probe chosen after answers">Další volba podle odpovědí</small><b id="adaptive"></b></div>
+</div>
+<p class="caption" id="explain"></p>
+<div class="note"><strong data-en="Try five questions.">Zkus pět otázek.</strong>
+<p data-en="First read A, D and G. If any is occupied, finish its group. If none is occupied, finish ABC. Guess even or odd from that group's count. This gives 87.5% accuracy. With five addresses fixed beforehand the best possible result is 78.125%.">Nejdřív se podívej na A, D a G. Pokud je některé obsazené, prozkoumej obě zbývající místa v jeho skupině. Jinak dokonči ABC. Podle sudosti počtu v dokončené skupině uhodneš zákon v 87,5 % případů. Při pěti místech vybraných předem je strop 78,125 %.</p></div>
+<details open><summary data-en="How are the two worlds generated?">Jak dvojice zákonů funguje?</summary>
+<p data-en="A live parent picks one of four equally likely triples. Each 1 opens a child, each 0 leaves a place empty. Empty places have no children. Different parents draw independently. The whole tree uses one law, with equal prior odds for the two laws.">Každý aktivní rodič nezávisle losuje jednu ze čtyř stejně pravděpodobných trojic. Jednička otevírá další svět, nula nechá místo prázdné. Prázdné místo nemá potomky. Pro celý strom platí stejný zákon. Oba zákony mají na začátku stejnou šanci.</p>
+<div class="columns"><div><strong data-en="Even rule">Sudé pravidlo</strong><code>000 &nbsp; 011 &nbsp; 101 &nbsp; 110</code></div><div><strong data-en="Odd rule">Liché pravidlo</strong><code>111 &nbsp; 100 &nbsp; 010 &nbsp; 001</code></div></div>
+<p data-en="In either row, each pair of positions in a triple gives all four outcomes equally often. All nine positions taken together distinguish the rules exactly. An even number of children always adds up to an even total. Under the odd law an odd number of parents produces an odd total.">Kterékoli dva bity v trojici mají v obou řádcích stejné rozdělení. Při znalosti všech devíti míst stačí zjistit, zda je celkový počet světů sudý. Podle sudého pravidla je vždy sudý. Podle lichého má lichý počet rodičů dohromady lichý počet potomků.</p>
+</details>
+<details><summary data-en="How is accuracy calculated?">Jak se počítá úspěšnost?</summary>
+<p data-en="Each law has 256 equally likely assignments, including unused choices under empty slots. For each visible result we choose the more frequent law. Summing these successes over both laws and dividing by 512 gives exact accuracy. No random data are used.">Každý zákon dává 256 stejně pravděpodobných možností včetně nevyužitých losů pod prázdnými místy. U každého pozorovaného výsledku vybereme častější zákon. Součet úspěchů z obou zákonů vydělíme 512. Výsledek je přesný výčet bez losování.</p>
+<p data-en="The best fixed score considers all subsets of the selected size. Adaptive scoring recursively tries every unread position and adds the best scores for both possible outcomes. Measurements have no errors. We never query a parent directly.">Nejlepší pevný výběr vyzkouší všechny podmnožiny dané velikosti. U přizpůsobivé volby se pro každé nepřečtené místo sečtou nejlepší dosažitelné počty úspěchů po obou možných odpovědích. Měření jsou bezchybná. Na rodiče se nesmíme zeptat přímo.</p></details>
+<p class="muted" data-en="Interactive figure · A mathematical model of partial observations. This experiment supplies no evidence that our universe is simulated.">Interaktivní obrázek · Matematický model omezeného pozorování. Tento pokus neposkytuje důkaz, že je náš vesmír simulovaný.</p>
+</main>
+<script>
+'use strict';
+const names='ABCDEFGHI',get=id=>document.getElementById(id);
+function size(k){let s=0;for(;k;k&=k-1)s++;return s;}
+function solve(){
+ const counts=[new Int32Array(512),new Int32Array(512)];
+ for(let parity=0;parity<2;parity++){
+  const group=Array.from({length:8},(_,i)=>i).filter(v=>size(v)%2===parity);
+  for(const a of group)for(const l of group)for(const m of group)for(const r of group){
+    const leaves=(a&1?l:0)|(a&2?m<<3:0)|(a&4?r<<6:0);
+    counts[parity][leaves]++;
+  }
+ }
+ const score=[],best=Array(10).fill(-1),pick=Array(10),memo=new Map();
+ for(let mask=0;mask<512;mask++){
+  const sum=[new Int32Array(512),new Int32Array(512)];
+  for(let a=0;a<512;a++)for(let row=0;row<2;row++)sum[row][a&mask]+=counts[row][a];
+  let s=0;
+  for(let a=0;a<512;a++)if((a&mask)===a){
+    const v=Math.max(sum[0][a],sum[1][a]);
+    memo.set(mask*512+a,v);s+=v;
+  }
+  score[mask]=s;
+  const k=size(mask);if(best[k]<s){best[k]=s;pick[k]=mask;}
+ }
+ function search(mask,a,n){
+  const key=(n*512+mask)*512+a;
+  if(memo.has(key))return memo.get(key);
+  let mx=0;
+  for(let bit=1;bit<512;bit<<=1)if(!(mask&bit)){
+    mx=Math.max(mx,search(mask|bit,a,n-1)+search(mask|bit,a|bit,n-1));
+  }
+  memo.set(key,mx);return mx;
+ }
+ const adaptive=Array.from({length:10},(_,i)=>search(0,0,i));
+ return {score,best,pick,adaptive};
+}
+const stats=solve();
+let en=false,mask=79;
+const labels=[...document.querySelectorAll('[data-en]')].map(e=>[e,e.textContent]);
+function tr(cs,english){return en?english:cs;}
+const letters=[];
+for(let i=0;i<9;i++){
+ if(i%3===0)get('leaves').append(document.createElement('div'));
+ const b=document.createElement('button');letters.push(b);b.textContent=names[i];b.onclick=()=>{mask^=1<<i;render();};
+ get('leaves').lastElementChild.append(b);
+}
+function segment(x,y,z,w,l){return '<line x1="'+x+'" y1="'+y+'" x2="'+z+'" y2="'+w+'" stroke="'+(l?'#008174':'#c6d1d1')+'" stroke-width="'+(l?4:2)+'"/>';}
+function point(x,y,b){return '<circle cx="'+x+'" cy="'+y+'" r="10" fill="'+(b?'#006a5d':'#b7c8c9')+'" stroke="#fff" stroke-width="2"/>';}
+function render(){
+ let svg='';
+ for(let i=0;i<3;i++){
+   const x=150+300*i,lit=mask&(7<<(i*3));
+   svg+=segment(450,15,x,65,lit);
+   for(let j=0;j<3;j++){
+     const n=3*i+j,b=mask&(1<<n);
+     letters[n].setAttribute('aria-pressed',String(!!b));
+     svg+=segment(x,65,50+100*n,131,b);
+   }
+   svg+=point(x,65,lit);
+ }
+ get('tree').innerHTML=svg+point(450,15,true);
+ const k=size(mask),fmt=v=>(100*v/512).toLocaleString(en?'en-US':'cs-CZ',{maximumFractionDigits:4})+' %';
+ get('lang').textContent=en?'Česky':'English';
+ get('selected').textContent=tr('Vybráno ','Selected ')+k+' / 9';
+ get('score').textContent=fmt(stats.score[mask]);get('fixed').textContent=fmt(stats.best[k]);get('adaptive').textContent=fmt(stats.adaptive[k]);
+ get('explain').textContent=tr('Nejlepší odhad pro tvůj výběr je správný v '+stats.score[mask]+' z 512 stejně vážených případů.','The best guess given your selection is correct in '+stats.score[mask]+' of 512 equally weighted cases.');
+}
+get('lang').onclick=()=>{en=!en;document.documentElement.lang=en?'en':'cs';labels.forEach(([e,t])=>e.textContent=en?e.dataset.en:t);render();};
+document.querySelectorAll('[data-pick]').forEach(e=>e.onclick=()=>{mask=Number(e.dataset.pick);render();});
+get('best').onclick=()=>{mask=stats.pick[size(mask)];render();};get('lang').onclick();
+</script></body></html>

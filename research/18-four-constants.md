@@ -12,6 +12,8 @@ $$
 
 Every denominator counts **all starts**. A game of length five with a switch contributes to the first four counts. In particular these estimates are correlated.
 
+In the journal's current notation, $C$ is the [Mean Waiting Constant τ](constants/C.md) and $D$ the [Branch Switching Constant σ](constants/D.md). We retain $C,D$ in these formulas to match the original experiment. [Note 21](21-one-counter.md) obtains the same two means as scores in a different game.
+
 ## Four readings of one sequence
 
 Put $L=13/15-4a_1=\log(1+\sqrt2)/\sqrt2$. Then

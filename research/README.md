@@ -1,8 +1,17 @@
 # Research notes
 
-*The Universe Knowing Itself · 14 December 2026*
+*The Universe Knowing Itself · 15 December 2026*
 
 What could we learn by asking a different question of the same observations?
+
+## Two constants
+
+- [τ · Mean Waiting Constant](constants/C.md) is the mean number of blocks including the first failure. The original notation is $C=I(1)$. [Note 03](03-two-universes-identical-observations.md) derives it from two different rules.
+- [σ · Branch Switching Constant](constants/D.md) is the probability of a change between the first two settings under independent branch redraws, given a second block. The original notation is $D=D_7$. [Note 13](13-what-survives-a-redraw.md) derives it.
+
+These are project names. Both guides include earlier analytic formulas and precise statements of what is being counted. [Note 18](18-four-constants.md) connects both constants with π and e.
+
+## All notes
 
 | Note | Question | Evidence |
 | --- | --- | --- |
@@ -26,9 +35,13 @@ What could we learn by asking a different question of the same observations?
 | [18 · Four Constants from One Game](18-four-constants.md) | What can a duration and one bit tell us about π, e, C and D? | Identities, limits, a counterexample and certified finite searches |
 | [19 · Two Different Histories, One Snapshot](19-matching-snapshots.md) | When can a frequently redrawn property look perfectly preserved? | Convergence proof and a two-step test |
 | [20 · Counting Crossings in Filtered Noise](20-counting-crossings.md) | How many upward crossings disappear under a bandwidth cutoff? | Gaussian prediction and two synthetic checks |
+| [21 · One Counter, Three Constants and Infinitely Many Questions](21-one-counter.md) | Why do 24 states suffice, and what can prime divisors reveal? | Exact scoring identities, a minimum-state proof and linear independence |
+| [22 · Can We Ever Run Out of Questions?](22-questions-over-time.md) | What changes when the set of questions grows with time? | Quantifiers, a counterexample and a rare-event limit |
+| [23 · Two Branching Worlds, One View from Inside](23-branching-worlds.md) | Can every pair of lineages agree while survival differs? | Proof, exhaustive enumeration and an interactive figure |
+| [24 · What Can a World Learn from Its Descendants?](24-learning-from-descendants.md) | What can a creator learn from a source it cannot trust? | Controlled comparisons, verification costs and observational equivalence |
 
 ## Reading the evidence
 
-The first four notes concern mathematical models. Their conclusions depend on what each observer may measure and retain. A simulation illustrates a theorem, while a proof supplies the assumptions and the guarantee. Notes 05 and 08 distinguish a retrospective analysis from a future comparison. Note 06 reports synthetic trials and [an interactive follow-up](../experiments/two-rides-one-bit.html). Note 07 separates the proof of transcendence from a search for numerical matches. Notes 09–11 trace a single curve from a proof to two simulated measurement problems. Round 07 is recorded in note 12. Round 08 spans notes 13–15. Note 15 includes an offline experiment and a discussion of what an observer could learn about an infinite past. Round 09 spans notes 16–17 on transmission and the geometry of selection. Round 10 spans notes 18–20 on four constants, survival and noise. The two new experiments are available in English and Czech. No result here establishes a new law of physics.
+The first four notes concern mathematical models. Their conclusions depend on what each observer may measure and retain. A simulation illustrates a theorem, while a proof supplies the assumptions and the guarantee. Notes 05 and 08 distinguish a retrospective analysis from a future comparison. Note 06 reports synthetic trials and [an interactive follow-up](../experiments/two-rides-one-bit.html). Note 07 separates the proof of transcendence from a search for numerical matches. Notes 09–11 trace a single curve from a proof to two simulated measurement problems. Round 07 is recorded in note 12. Round 08 spans notes 13–15. Note 15 includes an offline experiment and a discussion of what an observer could learn about an infinite past. Round 09 spans notes 16–17 on transmission and the geometry of selection. Round 10 spans notes 18–20 on four constants, survival and noise. Notes 21–22 develop the counting game and the question of what can be learned over time. Notes 23–24 study branching, adaptive observation and the cost of checking a message. The [Nine Places experiment](../experiments/README.md#round-12) is available in English and Czech. No result here establishes a new law of physics.
 
 [Try the experiments](../experiments/README.md) · [Opening essay](../README.md) · [Credit and reuse](../README.md#credit-and-reuse)

@@ -65,7 +65,7 @@ $$
 | At least three blocks | 8/315 | 8/315 |
 | At least four blocks | 16/3003 | 16/3003 |
 
-Subtracting successive tail probabilities gives the probability of each individual length. The entire distribution agrees. The mean is about 1.165571 blocks under either rule.
+Subtracting successive tail probabilities gives the probability of each individual length. The entire distribution agrees. Both rules have the same [Mean Waiting Constant τ](constants/C.md), about 1.165571 blocks. We write $\tau=C$ and keep the original $C$ in the derivation below.
 
 Every sequence of independent notebook entries therefore has the same likelihood under A and B. With equal prior probabilities, any decision based only on the lengths succeeds **50% of the time on average**. With unequal priors the lengths leave the original odds unchanged.
 

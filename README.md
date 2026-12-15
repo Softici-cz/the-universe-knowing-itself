@@ -1,14 +1,93 @@
 # The Universe Knowing Itself
 
-*An open research journal on mathematics, observation, and intelligence · Updated 14 December 2026*
+*An open research journal on mathematics, observation and intelligence · 15 December 2026*
 
 > What if humanity already has the information needed to discover a fundamental law of nature, but has yet to build an intelligence capable of putting it together?
 
-A civilization has never seen a circle. Could it still discover π? If its scientists knew the number only as the average length of a wait, how would we recognize that we were talking about the same thing?
+Could a civilization that has never seen a circle discover π? Give two observers the same sequence of independent readings from one continuous distribution. One [counts pairs that straddle a reference value](research/01-pi-without-circles.md), including the final pair that fails. The mean count, excluding the reference, is **π**. The other [counts through the first drop](research/02-e-at-the-first-descent.md). The mean is **e**.
 
-This journal follows a question from philosophy into experiments you can check. Start with a particle on a line, then ask what the same reasoning can tell us about the expansion of the universe.
+[τ and σ](#two-constants-from-one-game) · [Questions over time](#can-every-question-have-its-day) · [Main results](#what-can-an-observer-discover) · [Experiments](#try-the-experiments) · [All 24 notes](#research-notes) · [Origins](#where-the-question-came-from)
+
+## Two constants from one game
+
+A machine draws a setting $u$ uniformly between 0 and 1. After each block it continues with probability $u^2(1-u^2)$. Almost every setting has a partner with exactly the same chance of continuing. After a success, the machine either keeps its setting or resamples from the two possibilities with their conditional weights. **The entire distribution of waiting times stays the same. One extra comparison can reveal the difference.**
+
+### [τ · Mean Waiting Constant](research/constants/C.md)
+
+$$
+\tau=C=\frac{\pi}{4}+\frac{\ln(2+\sqrt{3})}{2\sqrt{3}}
+=1.165571161547921\ldots
+$$
+
+Count all blocks, including the first failure. Their mean is $\tau$ under either rule. The same value occurs in a filter with quality factor $Q=1$ and in a light experiment at an angle of 60°.
+
+[Waiting-time proof](research/03-two-universes-identical-observations.md) · [Light and filters](research/09-one-curve-in-three-worlds.md) · [How close is the root of tan x = 2x?](research/constants/C.md#the-tangent-near-miss)
+
+### [σ · Branch Switching Constant](research/constants/D.md)
+
+$$
+\sigma=D=\frac{13}{8}-\frac{15\ln(1+\sqrt{2})}{8\sqrt{2}}
+=0.456452674737067\ldots
+$$
+
+Keep only games that reach a second block. Under independent branch redraws, the first two settings differ in about **45.65%** of those games. With a fixed setting they never differ.
+
+[Switching proof](research/13-what-survives-a-redraw.md) · [Why D₇ appears](research/17-why-seven.md) · [What connects τ and σ?](research/constants/D.md#the-shared-structure-of-c-and-d)
+
+**About the names.** We use $\tau$ and $\sigma$ locally, alongside the original $C=I(1)$ and $D=D_7$. Both numbers are transcendental. The linked notes document earlier formulas. We make no claim of historical priority or of new constants of nature.
+
+### [Four constants from one record](research/18-four-constants.md)
+
+In the redraw game, keep the block count $K$ and one bit $Z$. Set $Z=1$ if the first two settings differ, and zero otherwise, including games that end immediately. Then
+
+$$
+\pi=6\tau-\frac{58}{15}+\frac{8\sigma}{15}-3\,\mathbb E[(K-1)Z].
+$$
+
+The last term measures how a switch and the duration occur together. The same records give [a limit for e](research/18-four-constants.md#where-e-enters), although the long games needed for a precise estimate are very rare.
+
+## Can every question have its day?
+
+Imagine opening one numbered envelope each day, forever. Each contains a hidden answer. **Every envelope has an opening day. There is no day by which they have all been opened.**
+
+Let $A(q,t)$ mean that question $q$ has been answered by time $t$. The order of the quantifiers matters.
+
+$$
+\bigl(\forall q\;\exists t\; A(q,t)\bigr)
+\quad\nRightarrow\quad
+\bigl(\exists t\;\forall q\; A(q,t)\bigr).
+$$
+
+Let $O_t$ contain the open questions we recognize and $P_t$ the questions we have yet to recognize. Clearing our list of open questions cannot tell us whether we missed any.
+
+$$
+O_t=\varnothing\quad\nRightarrow\quad P_t=\varnothing.
+$$
+
+[The full model](research/22-questions-over-time.md) also accounts for concrete cases that arise later ($F_{t,T}$).
+
+## What can an observer discover?
+
+| Question | Result under the linked assumptions |
+| --- | --- |
+| [How independent are the constants?](research/18-four-constants.md#what-kind-of-relation-have-we-established) | The numbers 1, π, τ and σ are linearly independent over the algebraic numbers. In particular, τ/σ is transcendental. |
+| [How much memory is enough?](research/21-one-counter.md) | In a different game a deterministic length counter with algebraic scores needs **24 states** to recover τ and σ as mean scores. The same states also give π. |
+| [Can a single question generate infinitely many constants?](research/21-one-counter.md#one-question-for-each-prime) | Ask whether a prime $p$ divides the duration. The probabilities $A_p$ extend the linearly independent family $1,\pi,\tau,\sigma$. |
+| [Can two histories look identical?](research/16-memory-or-a-common-source.md) | A transmitted memory and a shared origin can agree on every triple of readings. A fourth reading can separate the models. |
+| [Can more worlds keep up with harder questions?](research/22-questions-over-time.md#when-many-searches-help) | In a model of rare powers, the probability of a hit among $8^m$ independent attempts tends to $1-e^{-4}$. Exact copies add no independent evidence. |
+| [Can we tell whether a family of worlds will survive?](research/23-branching-worlds.md) | Two branching rules agree along any two specified lineages. Eventual extinction has probability **⅓** under one rule and **0** under the other. |
+| [When does inherited advice help?](research/24-learning-from-descendants.md#what-to-pass-down) | After a failed guess, ignoring advice that was right only 25% of the time raised success from **22.44% to 32.62%**. Checking it against five prior cases gave **39.23%**. |
+| [Can a descendant help its creator?](research/24-learning-from-descendants.md) | In the nine-place model a useful hint cuts the verifier's mean cost from **5.35 to 3.89** readings. Even a bad hint can be checked. The sender's work is additional. |
+
+**[Can a world identify its creator?](research/24-learning-from-descendants.md#could-a-response-identify-the-creator)** If two mechanisms give the same conditional responses to every available action, even a learner that adapts its questions cannot distinguish them. A new intervention can change the answer.
+
+These are mathematical models and controlled experiments. Our [study of cosmic expansion](research/05-does-humanity-already-have-enough-data.md) leaves the nature of dark energy open.
 
 ## Try the experiments
+
+**[Nine Places](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-12/tree/branches.html)** · [View source](experiments/round-12/tree/branches.html) · [Read the proof](experiments/round-12/tree/panels.md) · English / Česky
+
+Open the downloaded file locally. Choose **A, B, C**, then **A, B, D**. The first group gives 75% accuracy. The second gives 50%. With five readings, letting early answers guide the next questions raises the best accuracy from 78.125% to 87.5%.
 
 **[Four Constants](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/four-constants.html)** · [Česky](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-10/Ctyri-konstanty-10.html) · [View source](experiments/four-constants.html) · [Read the proof](research/18-four-constants.md)
 
@@ -24,9 +103,9 @@ The sky flashes four times every twelve ticks. Every pair of readings has exactl
 
 **[Two Rides, One Bit](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-rides-one-bit.html)** · [View source](experiments/two-rides-one-bit.html) · English / Česky
 
-Two sensors collect the same total energy. Can you tell which one accelerated steadily? Open the downloaded HTML file in a browser. Switch from **Power over time** to **Sorted values**, then compare **Energy share** halfway through the ride. Compare two timing rules on simulated photons. Add bit errors and see which rule holds up. All five interactive experiments work offline.
+Two sensors collect the same total energy. Can you tell which one accelerated steadily? Open the downloaded HTML file in a browser. Switch from **Power over time** to **Sorted values**, then compare **Energy share** halfway through the ride. Compare two timing rules on simulated photons. Add bit errors and see which rule holds up. All the interactive experiments work offline.
 
-## Twenty research notes
+## Research notes
 
 | Read | What you can check |
 | --- | --- |
@@ -50,10 +129,12 @@ Two sensors collect the same total energy. Can you tell which one accelerated st
 | [18 · Four Constants from One Game](research/18-four-constants.md) | What can a duration and one bit tell us about π, e, C and D? |
 | [19 · Two Different Histories, One Snapshot](research/19-matching-snapshots.md) | When can a frequently redrawn property look perfectly preserved? |
 | [20 · Counting Crossings in Filtered Noise](research/20-counting-crossings.md) | How many upward crossings disappear under a bandwidth cutoff? |
+| [21 · One Counter, Three Constants and Infinitely Many Questions](research/21-one-counter.md) | Why do 24 states suffice, and what can prime divisors reveal? |
+| [22 · Can We Ever Run Out of Questions?](research/22-questions-over-time.md) | What changes when the set of questions grows with time? |
+| [23 · Two Branching Worlds, One View from Inside](research/23-branching-worlds.md) | Can every pair of lineages agree while survival differs? |
+| [24 · What Can a World Learn from Its Descendants?](research/24-learning-from-descendants.md) | What can a creator learn from a source it cannot trust? |
 
 **Another experiment.** Download [Two Observers, One Stream](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-observers.html) as an HTML file and open it locally. You can also [run the Python checks](experiments/README.md) or [browse the evidence by type](research/README.md).
-
-The first four notes give mathematical results under explicit assumptions. The cosmology study is exploratory. We have no evidence here of a new constant or law of nature.
 
 ## Where the question came from
 
@@ -118,7 +199,7 @@ A useful discovery might be a number, a symmetry, or a way of comparing quantiti
 
 Once we know the outcome, it will be tempting to tell a story in which we knew where we were going all along. We want to preserve the moment when we mistook an unfamiliar world for an empty one. That mistake might save someone else a detour.
 
-The [original entry](https://github.com/Softici-cz/the-universe-knowing-itself/blob/e47784086dfc27a477c43fe73cd9ba2368e3b0c3/README.md) records our questions before the fourth round was evaluated. The notes above include results from that round, failed approaches and follow-up calculations.
+The [original entry](https://github.com/Softici-cz/the-universe-knowing-itself/blob/e47784086dfc27a477c43fe73cd9ba2368e3b0c3/README.md) records our questions before the fourth round was evaluated. The notes above include later proofs, failed approaches and follow-up calculations. The [constant guides](research/README.md#two-constants) document our naming choices and earlier mathematical work.
 
 **When did you last understand something new without acquiring a single new observation?** If you have an example, [open an issue](https://github.com/Softici-cz/the-universe-knowing-itself/issues/new) describing what was already recorded, the question you wanted to answer, and the step that made the connection visible. Counterexamples are especially welcome.
 

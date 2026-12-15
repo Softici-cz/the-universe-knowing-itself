@@ -13,10 +13,10 @@ Start with $U$ uniform on $[0,1]$. At each block, continue with probability $p(U
 
 The weights are $b/(a+b)$ for $a$ and $a/(a+b)$ for $b$. They follow from the inverse slopes $1/|p'(u)|$ at the roots. Equal weights would describe a different process.
 
-Conditional on $p$, both machines give $P(K\ge k\mid p)=p^{k-1}$. The continuation decisions are independent of branch at fixed $p$. A single setting from any specified reached block has the same law even jointly with $K$. Both machines have the mean from [note 03](03-two-universes-identical-observations.md),
+Conditional on $p$, both machines give $P(K\ge k\mid p)=p^{k-1}$. The continuation decisions are independent of branch at fixed $p$. A single setting from any specified reached block has the same law even jointly with $K$. Both machines have the [Mean Waiting Constant τ](constants/C.md) from [note 03](03-two-universes-identical-observations.md),
 
 $$
-C=\int_0^1\frac{du}{1-u^2+u^4}
+\tau=C=\int_0^1\frac{du}{1-u^2+u^4}
 =\frac{\pi}{4}+\frac{\log(2+\sqrt3)}{2\sqrt3}.
 $$
 
@@ -31,10 +31,10 @@ P(\text{cross at }t\mid K\ge2)
 =\frac{15}{8}\int_{|t-\sqrt{1-t^2}|}^1\frac{(1-y^2)^3}{2-y^2}\,dy.
 $$
 
-At the best threshold the lower limit is zero. Divide the integrand into $1-y^2+y^4-1/(2-y^2)$. Our notation for the resulting probability is
+At the best threshold the lower limit is zero. Divide the integrand into $1-y^2+y^4-1/(2-y^2)$. We call this conditional probability the [Branch Switching Constant σ](constants/D.md) and retain the original symbol $D$ in the calculations.
 
 $$
-\boxed{D=\frac{13}{8}-\frac{15\log(1+\sqrt2)}{8\sqrt2}
+\boxed{\sigma=D=\frac{13}{8}-\frac{15\log(1+\sqrt2)}{8\sqrt2}
 =0.456452674737\ldots}
 $$
 
@@ -44,7 +44,7 @@ With equal priors, choose B if at least one of four **independent qualifying run
 
 The numbers $1,C,D$ are linearly independent over the algebraic numbers. Take the logarithms $i\pi,\log(2+\sqrt3),\log(1+\sqrt2)$. In a rational relation the imaginary part forces the first coefficient to vanish. Clear the denominators and exponentiate. In $\mathbb Q(\sqrt2,\sqrt3)$ change the sign of $\sqrt3$ while fixing $\sqrt2$. This inverts the first positive base and preserves the second. Divide the two identities. Both integer exponents must be zero.
 
-[Baker's theorem, as stated by Masser in `4, equation (28)](https://arxiv.org/pdf/2010.10256#page=11), gives linear independence of these logarithms together with 1 over the algebraic numbers. Substitute the displayed forms of $C,D$. In particular $D$ is transcendental. The argument leaves nonlinear relations open. We claim neither historical priority nor a physical constant.
+[Baker's theorem, as stated by Masser in section 4, equation (28)](https://arxiv.org/pdf/2010.10256#page=11), gives linear independence of these logarithms together with 1 over the algebraic numbers. Substitute the displayed forms of $C,D$. In particular $D$ is transcendental. The argument leaves nonlinear relations open. We claim neither historical priority nor a physical constant.
 
 ## Two measurements for two kinds of change
 

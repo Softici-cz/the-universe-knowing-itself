@@ -2,6 +2,47 @@
 
 Run the commands below from the repository root with Python 3.10 or later. The new round scripts regenerate their own output files. Earlier checks have saved examples below. The curve, ordered-event and missing-bit checks use only the standard library.
 
+## Round 11
+
+[One counter](../research/21-one-counter.md) gives three scores with periods 4, 12 and 8. The [rational check](round-11/counter.py) uses only the Python standard library. Clearing denominators leaves a polynomial of degree at most 26 in each case. Testing 27 distinct rational inputs proves its coefficients vanish. The proof of the minimum number of states is in the note.
+
+~~~sh
+python3 -B experiments/round-11/counter.py
+~~~
+
+## Round 12
+
+[Download Nine Places](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-12/tree/branches.html) and open it locally in English or Czech. [Source](round-12/tree/branches.html) · [Branching proof](../research/23-branching-worlds.md) · [Choosing questions](round-12/tree/panels.md) · [Verifying a hint](round-12/tree/verify-hint.md)
+
+Run in a fresh checkout. We used Python 3.12.16 with the pinned dependencies and Node.js 24.24.0. The Python scripts rewrite their corresponding CSV files in place. The Node.js check exercises the arithmetic, both languages and the controls with a simulated document interface. It does not check the visual layout.
+
+~~~sh
+python3 -m pip install -r experiments/round-12/requirements.txt
+(
+  set -e
+  cd experiments/round-12
+  python3 -B checks/c-bound.py
+  python3 -B checks/d-bound.py
+  python3 -B checks/crosscheck.py
+  python3 -B context/experiment.py
+  python3 -B context/sensitivity.py
+  python3 -B tree/tree.py
+  python3 -B tree/independent.py
+  python3 -B tree/panels.py
+  python3 -B tree/verify-hint.py
+  node tree/check-figure.cjs
+)
+~~~
+
+| Check | Expected result |
+| --- | --- |
+| [τ](../research/constants/C.md) and [σ](../research/constants/D.md) | The two rational checks give a minimum possible denominator of 4,830,424,031,951,299 for a rational tangent slope and 110 verified decimal places of σ. |
+| [Numerical identities](round-12/checks/crosscheck.py) | Independent quadrature for both constants and the three score tables, plus [rare-power probabilities](round-12/checks/power-hits.csv) from [note 22](../research/22-questions-over-time.md). |
+| [Inherited advice](round-12/context/README.md) | [Exact conditional scores](round-12/context/scores.csv) and [sensitivity to earlier experience](round-12/context/sensitivity.csv). |
+| [Branching](round-12/tree/tree.py) | [All depth-two patterns](round-12/tree/frontiers.csv) and [100,000 histories per rule](round-12/tree/tree.csv). The [separate integer calculation](round-12/tree/independent.py) checks moments and a noisy count test. |
+| [Adaptive choices](round-12/tree/panels.py) | [Five readings](round-12/tree/panels.csv) give 400 correct assignments out of 512 for the best fixed choice and 448 for adaptive choice. |
+| [Helpful messages](round-12/tree/verify-hint.py) | The verifier's mean number of readings for certainty falls from 1369/256 to 249/64 with a helpful pointer. |
+
 ## Round 09
 
 Open **Memory of Cycles** locally in [English](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/memory-of-cycles.html) or [Czech](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-09/Pamet-cyklu-09.html). Source files are [here](memory-of-cycles.html) and [here](round-09/Pamet-cyklu-09.html). The slider panels compare synthetic histories. The lower panel selects games from a separate experiment.
