@@ -22,6 +22,7 @@ python release.py
 python transfer.py
 python matched.py lift_both_pair
 python confirm.py
+python unbound.py
 python boundary.py
 python validate.py merge
 EDE_WORKERS=1 python validate.py hold

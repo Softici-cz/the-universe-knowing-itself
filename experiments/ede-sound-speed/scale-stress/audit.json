@@ -1,0 +1,19 @@
+{
+  "n_main": 512,
+  "n_valid": 511,
+  "n_targeted": 256,
+  "n_profiles": 16,
+  "n_candidates": 38,
+  "n_gravity": 30,
+  "max_repeat_D": 2.8887825465062633e-10,
+  "max_weyl_rel_L2": 0.0007277859373398,
+  "max_abs_D_corrected_vs_fine": 0.06791745990437903,
+  "max_abs_S8_1_vs_fine": 3.263260123376188e-05,
+  "max_abs_S8_6500_vs_fine": 2.725456971430784e-05,
+  "max_abs_S8_from_integral": 1.3237611476979438e-06,
+  "max_abs_F_proposed": 1.1340989994335082e-08,
+  "max_abs_theta_proposed": 5.125329998190153e-07,
+  "split_logZ_spread": 0.308827173609302,
+  "max_weight": 0.05791484095758,
+  "ESS": 102.09435708588248
+}
