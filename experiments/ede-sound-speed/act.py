@@ -103,10 +103,14 @@ if __name__ == "__main__":
         if len(sys.argv) > 1 and a.model not in sys.argv[1:]:
             continue
         x = a[
-            labels + (["s2", "ratio", "m"] if a.model.startswith("v") else [])
+            labels + (["s2", "ratio", "m"] if a.model.startswith(("v_", "w_")) else [])
         ].to_numpy(dtype=float)
         path = Path("validation_" + a.model + ".csv")
-        if path.exists() and pd.read_csv(path).run[0] == a.run:
+        if (
+            path.exists()
+            and pd.read_csv(path).run[0] == a.run
+            and not a.model.startswith("w_")
+        ):
             continue
         jobs.append((a.model, x))
     with ProcessPoolExecutor(min(nw, 3)) as pool:

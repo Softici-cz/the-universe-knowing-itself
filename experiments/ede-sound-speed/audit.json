@@ -1,0 +1,15 @@
+{
+  "n_main": 1152,
+  "n_focused": 384,
+  "n_box_hits": 38,
+  "n_profiles": 13,
+  "n_candidates": 23,
+  "max_abs_f_error": 8.339355400677206e-09,
+  "max_abs_theta100_error": 5.185851694733401e-07,
+  "max_abs_S8_error": 2.4766669788789386e-05,
+  "max_abs_S8_error_ACT": 3.972058423462599e-05,
+  "max_abs_score_shift": 0.1499527853170548,
+  "max_abs_score_shift_variable": 0.0598482133663083,
+  "Z_variable_over_constant": 1.0839010738161166,
+  "Z_LCDM_over_variable": 5.980563127858658
+}

@@ -87,7 +87,7 @@ heading(1, "01    /    VÝSLEDEK", "Vysoké H₀ a nízké S₈ současně?")
 par(
     119,
     168,
-    f"V modelu s časově proměnnou rychlostí zvuku lze nastavit H₀ = 73,50 km/s/Mpc i S₈ = 0,790. Při volném výběru parametrů vychází nejlepší nalezený bod na {fmt(v.h0, 2)} a {fmt(v.S8, 3)}. Vynucení obou cílů zhorší skóre o {fmt(t.D - v.D, 1)} bodu.",
+    f"Model rané temné energie X s proměnnou rychlostí zvuku umožňuje dosáhnout H₀ = 73,50 km/s/Mpc i S₈ = 0,790. Při volném výběru parametrů vyšla nejlepší shoda pro hodnoty {fmt(v.h0, 2)} a {fmt(v.S8, 3)}. Vynucení obou cílů zhorší skóre o {fmt(t.D - v.D, 2)} bodu.",
     11.6,
     16.3,
 )
@@ -95,7 +95,7 @@ pic("joint", 174, 4.0)
 small(
     444,
     473,
-    "Každý zelený bod je výpočet s proměnnou rychlostí. Větší značky mají vyšší statistickou váhu. Oranžový obdélník vymezuje H₀ od 72,69 do 74,31 a S₈ od 0,778 do 0,802. Oba cíle jsou mimo hlavní fit.",
+    "Každý zelený bod je výpočet s proměnnou rychlostí. Větší značky mají vyšší statistickou váhu. Oranžový obdélník vymezuje H₀ od 72,69 do 74,31 a S₈ od 0,778 do 0,802. Tyto cíle do hlavního fitu nevstupují.",
 )
 sub(503, "Nejlepší nalezené hodnoty při různých podmínkách")
 table(
@@ -120,7 +120,7 @@ small(
 )
 takeaway(
     735,
-    f"Samotné vysoké H₀ stojí {fmt(h.D - v.D, 1)} bodu. Trvat zároveň na S₈ = 0,790 přidá dalších {fmt(t.D - h.D, 1)} bodu. I nejlepší bod v povoleném pásmu zůstává o {fmt(b.D - v.D, 1)} bodu horší než volné řešení.",
+    f"Pevné H₀ = 73,50 zhorší skóre o {fmt(h.D - v.D, 2)} bodu. Požadavek S₈ = 0,790 přidá dalších {fmt(t.D - h.D, 2)} bodu. Proměnná rychlost zlepší shodu u přesné dvojice oproti stálé rychlosti o {fmt(P.loc['c_pair'].D - t.D, 2)} bodu.",
 )
 cv.showPage()
 heading(2, "02    /    FYZIKA", "Co rychlost zvuku mění")
@@ -142,7 +142,7 @@ equation(
 par(
     291,
     337,
-    "V první rovnici je E = H/H₀. Druhá určuje tlakovou odezvu X v její klidové soustavě. Složka X ovlivňuje růst fluktuací a gravitační potenciály. Při stejném pozadí změna s(a) zachovává rychlost zvuku ve fotonovém plazmatu i délku akustického měřítka.",
+    "V první rovnici je E = H/H₀. Druhá určuje tlakovou odezvu X v její klidové soustavě. Složka X ovlivňuje růst fluktuací a gravitační potenciály. Při stejném pozadí změna s(a) zachovává rychlost zvuku v plazmatu fotonů a baryonů i délku akustického měřítka.",
     10.9,
     14.8,
 )
@@ -163,8 +163,8 @@ table(
             f"{u.zc:,.0f}".replace(",", " "),
             fmt(u.cs2, 3),
             fmt(u.s2, 3),
-            fmt(u.ratio, 2),
-            fmt(u.m, 2),
+            fmt(u.ratio, 2) if u.cs2 != u.s2 else "-",
+            fmt(u.m, 2) if u.cs2 != u.s2 else "-",
             fmt(100 * u.fmax, 2),
         ]
         for lab, u in [("Volný", v), ("Vysoké H₀", h), ("Přesná dvojice", t)]
@@ -177,11 +177,11 @@ table(
 small(
     687,
     723,
-    "Parametr p určuje pozdní ředění, q šířku změny hustoty a z_c = 1/a_c − 1. Poměr r posouvá změnu rychlosti vůči změně hustoty, m určuje její strmost a F je nejvyšší podíl X na celkové hustotě.",
+    "Parametr p určuje pozdní ředění, q šířku změny hustoty a z_c = 1/a_c − 1. F je maximální podíl X. Poměr r určuje čas změny rychlosti a m její strmost. Při shodných s₁ a s₂ nemají r ani m vliv.",
 )
 takeaway(
     735,
-    f"Pro přesný cíl vychází rychlost od {fmt(np.sqrt(t.cs2), 2)} c do {fmt(np.sqrt(t.s2), 2)} c. Největší podíl X je {fmt(t.fmax * 100, 1)} % při z přibližně {round(t.zmax)}. To je jeden z nalezených průběhů, jeho parametry nejsou jednoznačně určeny.",
+    f"Při přesném cíli klesá rychlost z {fmt(np.sqrt(t.cs2), 2)} c na {fmt(np.sqrt(t.s2), 2)} c. Složka X dosahuje maxima {fmt(t.fmax * 100, 1)} % při z přibližně {round(t.zmax)}. Parametry q a z_c zde narážejí na meze hledání.",
 )
 cv.showPage()
 heading(3, "03    /    POZOROVÁNÍ", "Která data rozhodují")
@@ -211,14 +211,14 @@ table(
 par(
     367,
     417,
-    f"Při přechodu z volného řešení na přesný cíl klesá σ₈ z {fmt(v.sig8, 3)} na {fmt(t.sig8, 3)} a podíl hmoty Ωₘ z {fmt(v.Om, 3)} na {fmt(t.Om, 3)}. Oba posuny snižují S₈. Samotné měření růstu struktur se přitom mírně zlepší. Převáží zhoršení shody se spektrem Plancku a vzdálenostmi z BAO.",
+    f"Při přechodu z volného řešení na přesný cíl klesá σ₈ z {fmt(v.sig8, 3)} na {fmt(t.sig8, 3)} a podíl hmoty Ω_m z {fmt(v.Om, 3)} na {fmt(t.Om, 3)}. Oba posuny snižují S₈. Samotné měření růstu struktur se přitom mírně zlepší. Převáží zhoršení shody se spektrem Plancku a vzdálenostmi z BAO.",
     10.9,
     14.7,
 )
 sub(449, "Kontroly se samostatnými daty")
 table(
     466,
-    ["Proměnná rychlost", "ACT, skóre", "Rozdíl ACT", "Rozdíl D s EE", "Ωₘ"],
+    ["Proměnná rychlost", "ACT, skóre", "Rozdíl ACT", "Rozdíl D s EE", "Ω_m"],
     [
         [
             lab,
@@ -247,7 +247,7 @@ des = pd.read_csv("des_moments.csv").set_index("quantity")
 par(
     670,
     716,
-    f"V publikovaném rozboru DES Y6 v rámci ΛCDM vyšlo S₈ = 0,789 ± 0,012. V samostatné řadě s pevnou hmotností neutrin vycházejí průměry {fmt(des.loc['S8', 'mean'], 3)} a Ωₘ = {fmt(des.loc['Om', 'mean'], 3)}. Dosažení samotného S₈ proto ještě nezaručuje stejnou shodu s rozložením galaxií a čočkováním.",
+    f"V publikovaném rozboru DES Y6 v rámci ΛCDM vyšlo S₈ = 0,789 ± 0,012. V samostatné řadě s pevnou hmotností neutrin vycházejí průměry {fmt(des.loc['S8', 'mean'], 3)} a Ω_m = {fmt(des.loc['Om', 'mean'], 3)}. Dosažení samotného S₈ proto ještě nezaručuje stejnou shodu s rozložením galaxií a čočkováním.",
     10.7,
     14.6,
 )
@@ -310,7 +310,7 @@ par(
 )
 takeaway(
     735,
-    f"Při volné rychlosti vychází medián maximálního podílu X na {q50('fmax', n=1, r=100)} % a 68% interval {p68('fmax', n=1, r=100)} %. Přesná dvojice potřebuje v našem nejlepším nalezeném bodě {fmt(100 * t.fmax, 1)} %.",
+    f"Medián maximálního podílu X je {q50('fmax', n=1, r=100)} % při 68% intervalu {p68('fmax', n=1, r=100)} %. Pro nejlepší nalezenou shodu při přesné dvojici vychází maximum {fmt(100 * t.fmax, 1)} %.",
 )
 cv.showPage()
 heading(5, "05    /    MEZE VÝSLEDKU", "Co je v závěru spolehlivé")
@@ -354,11 +354,11 @@ par(
     10.7,
     14.8,
 )
-sub(475, "Co by vyžadovalo další test")
+sub(475, "Proč neuvádím přesnou pravděpodobnost")
 par(
     498,
     564,
-    "Byly použity komprimované věrohodnosti a některá měření růstu. Zbývá nový výpočet celého signálu DES Y6 v rozšířeném modelu, včetně nelineární fyziky. Hledání nemuselo nalézt globální minimum. Rozdíl skóre proto nepřevádím na počet směrodatných odchylek. Závěr platí pro hladký přechod bez anizotropního napětí složky X.",
+    "V cílené sérii leželo v pásmu 38 ze 128 návrhů. Po převážení odpovídají jen 6,4 stejně váženého vzorku, takže přesná pravděpodobnost není spolehlivá. Hledání nemuselo najít globální minimum. Výsledek platí pro hladký přechod bez anizotropního napětí. Rozdíl skóre nepřevádím na počet směrodatných odchylek.",
     10.7,
     14.7,
 )
