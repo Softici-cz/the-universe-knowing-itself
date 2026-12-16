@@ -1,0 +1,986 @@
+{
+  "order": {
+    "later_skylab": {
+      "orders": 40320,
+      "observed_gain": -0.012168057609440277,
+      "mean_gain": 0.0025387695232342105,
+      "median_gain": 0.003048636281909675,
+      "gain_at_least_observed": 39624
+    },
+    "iss_rna": {
+      "orders": 24,
+      "observed_gain": -0.015381452296066439,
+      "mean_gain": -0.05310759387503383,
+      "median_gain": -0.0572804756690657,
+      "gain_at_least_observed": 9
+    },
+    "iss_bone": {
+      "orders": 120,
+      "observed_gain": -0.0014081063276429632,
+      "mean_gain": 0.01022015121678651,
+      "median_gain": 0.010575281164124421,
+      "gain_at_least_observed": 104
+    },
+    "iss_cytokines": {
+      "orders": 120,
+      "observed_gain": -0.024232707922021927,
+      "mean_gain": -0.007453584359302304,
+      "median_gain": -0.00774248452897122,
+      "gain_at_least_observed": 108
+    },
+    "iss_iron": {
+      "orders": 120,
+      "observed_gain": 0.010107723469903232,
+      "mean_gain": -0.0028253167280883106,
+      "median_gain": -0.0030455033231031065,
+      "gain_at_least_observed": 2
+    }
+  },
+  "RNA_calendar": {
+    "runs": 27,
+    "improved": 0,
+    "range_of_gain": [
+      -0.015789293717472046,
+      -0.01240292669815283
+    ]
+  },
+  "return": {
+    "series": {
+      "cases": {
+        "0": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            2.0044490411614984,
+            -2.661163559410819,
+            4.82090617893722
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.012110460625850666,
+            "iss_rna": -0.015280977997989331,
+            "iss_bone": -0.0014140780138877374,
+            "iss_cytokines": -0.02405106506437682,
+            "iss_iron": 0.009905742420545344
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "1": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            2.0437865087017224,
+            -2.2921910243344796,
+            4.876713144014191
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.012014766429433943,
+            "iss_rna": -0.014453343461557633,
+            "iss_bone": 0.0002134689754005048,
+            "iss_cytokines": -0.02193556371265154,
+            "iss_iron": 0.009892464109235083
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "2": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            2.002397174602564,
+            -2.740204708453314,
+            4.843831549359041
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.012198729597170388,
+            "iss_rna": -0.015383880632157343,
+            "iss_bone": -0.0015501154915182058,
+            "iss_cytokines": -0.02444107311072974,
+            "iss_iron": 0.01012079697320864
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "3": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            1.9455071279983591,
+            -2.6052934087419692,
+            4.730466497237113
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.012077707876280042,
+            "iss_rna": -0.015951672765645353,
+            "iss_bone": -0.0008955758067014097,
+            "iss_cytokines": -0.023028131640684013,
+            "iss_iron": 0.009720229435050881
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "4": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            1.90909805817577,
+            -2.926598958550008,
+            4.660242632728781
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.012249784837855132,
+            "iss_rna": -0.016773134356601882,
+            "iss_bone": -0.0026492202427668143,
+            "iss_cytokines": -0.025026789650464842,
+            "iss_iron": 0.00939169531468026
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "5": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            2.017930551520899,
+            -2.6970035706353523,
+            4.864668301329389
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.012190747578136568,
+            "iss_rna": -0.015169673095979441,
+            "iss_bone": -0.0014913462010083811,
+            "iss_cytokines": -0.024364738923241647,
+            "iss_iron": 0.010009124335631892
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "6": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            2.0200280620717135,
+            -2.2745075690653604,
+            4.832140777682231
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.011953019168828988,
+            "iss_rna": -0.01469840008567963,
+            "iss_bone": 0.000333076395723636,
+            "iss_cytokines": -0.02161058438254565,
+            "iss_iron": 0.00986049775042716
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "7": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            1.860661488400152,
+            -2.181848428693562,
+            4.534401367460771
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.011717466653295733,
+            "iss_rna": -0.016664715939067654,
+            "iss_bone": 0.001464144033803516,
+            "iss_cytokines": -0.019016817417221,
+            "iss_iron": 0.009463749261412135
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "8": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            1.9091155044457835,
+            -2.9300493792643065,
+            4.783232094157471
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.012564298462336698,
+            "iss_rna": -0.016935594723605285,
+            "iss_bone": 0.00027892505614934837,
+            "iss_cytokines": -0.022774112221358778,
+            "iss_iron": 0.011322121135467988
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "9": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            2.690619277799694,
+            -3.116058917768215,
+            6.230811455072822
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.01179829943363117,
+            "iss_rna": -0.00951454664688034,
+            "iss_bone": -0.01238218895534815,
+            "iss_cytokines": -0.04168969585221288,
+            "iss_iron": 0.011387447610004986
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "10": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            1.9201976755916759,
+            -2.43016564919757,
+            4.499226952638527
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.011845345209142016,
+            "iss_rna": -0.01662873344473137,
+            "iss_bone": -0.0011220606036773106,
+            "iss_cytokines": -0.022475311071640858,
+            "iss_iron": 0.008954653040700838
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "11": {
+          "tau_days": 1.0,
+          "raw_slopes": [
+            2.487512019134433,
+            -6.303691355846324,
+            2.7792738261499244
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.013182636318835345,
+            "iss_rna": -0.014399264625772346,
+            "iss_bone": -0.01124914351961706,
+            "iss_cytokines": -0.04122055113337697,
+            "iss_iron": 0.015563226255090878
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "12": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            2.0527451185322896,
+            -2.313131416411936,
+            4.698169933745658
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.011467364958323817,
+            "iss_rna": -0.01437026450801604,
+            "iss_bone": -0.0023096923570879724,
+            "iss_cytokines": -0.023778362559935207,
+            "iss_iron": 0.008238727519872896
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "13": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            2.0052207501459813,
+            -2.259734731716152,
+            4.903261903336537
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.011702482851744217,
+            "iss_rna": -0.014178219638773693,
+            "iss_bone": -0.0009235820499342851,
+            "iss_cytokines": -0.0224632749745024,
+            "iss_iron": 0.008756275005684738
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "14": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            1.8626334214958364,
+            -2.2495951800185323,
+            4.46293794449342
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.011698814709100391,
+            "iss_rna": -0.01693071747084962,
+            "iss_bone": 0.0011146338964697078,
+            "iss_cytokines": -0.019411917141074042,
+            "iss_iron": 0.009439435506068072
+          },
+          "beats_subsets": [],
+          "beats_two_visit_mean": []
+        }
+      },
+      "positive_slopes": [
+        15,
+        0,
+        15
+      ],
+      "tau_counts": {
+        "0.5": 14,
+        "1.0": 1
+      },
+      "wins_over_subsets": {
+        "later_skylab": 0,
+        "iss_rna": 0,
+        "iss_bone": 0,
+        "iss_cytokines": 0,
+        "iss_iron": 14
+      },
+      "wins_over_M": {
+        "later_skylab": 0,
+        "iss_rna": 0,
+        "iss_bone": 5,
+        "iss_cytokines": 0,
+        "iss_iron": 15
+      }
+    },
+    "day": {
+      "cases": {
+        "13.5": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            2.1701554326147536,
+            -11.945903011266006,
+            4.621901808206147
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.01750075217466618,
+            "iss_rna": -0.02120191042062458,
+            "iss_bone": -0.0188840004404075,
+            "iss_cytokines": -0.045742452040124115,
+            "iss_iron": 0.012917225085378348
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "20.5": {
+          "tau_days": 2.0,
+          "raw_slopes": [
+            2.209111998797198,
+            -0.09101323902345688,
+            1.1518100052779794
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.010000484410812582,
+            "iss_rna": -0.018815785551328068,
+            "iss_bone": 0.007073026360206486,
+            "iss_cytokines": -0.0054129206185261625,
+            "iss_iron": 0.002401620399440918
+          },
+          "beats_subsets": [
+            "iss_bone"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "28.5": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            2.983415604812571,
+            -4.0621966590212795,
+            6.468943005575982
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.008892924022246007,
+            "iss_rna": -0.005336381106228083,
+            "iss_bone": -0.02002890426311421,
+            "iss_cytokines": -0.04258395507976326,
+            "iss_iron": 0.006674847815703877
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "38.0": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            1.853396244041866,
+            -1.7099346663781994,
+            4.69723587096713
+          ],
+          "gain_over_M": {
+            "later_skylab": -0.012039975613478304,
+            "iss_rna": -0.01681096134494331,
+            "iss_bone": 0.0008272216176387348,
+            "iss_cytokines": -0.020167082701948114,
+            "iss_iron": 0.008419124404840245
+          },
+          "beats_subsets": [
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        }
+      },
+      "positive_slopes": [
+        4,
+        0,
+        4
+      ],
+      "tau_counts": {
+        "0.5": 3,
+        "2.0": 1
+      },
+      "wins_over_subsets": {
+        "later_skylab": 0,
+        "iss_rna": 0,
+        "iss_bone": 1,
+        "iss_cytokines": 0,
+        "iss_iron": 3
+      },
+      "wins_over_M": {
+        "later_skylab": 0,
+        "iss_rna": 0,
+        "iss_bone": 2,
+        "iss_cytokines": 0,
+        "iss_iron": 4
+      }
+    },
+    "penalty": {
+      "0.005": {
+        "tau_days": 1.0,
+        "raw_slopes": [
+          3.6557118857127735,
+          -12.083601628535119,
+          6.544418303527037
+        ],
+        "gain_over_M": {
+          "later_skylab": -0.0064492643206592315,
+          "iss_rna": -0.0013041453656362223,
+          "iss_bone": -0.04682540245645633,
+          "iss_cytokines": -0.07003028463448496,
+          "iss_iron": 0.013567539359476771
+        },
+        "beats_subsets": [],
+        "beats_two_visit_mean": []
+      },
+      "0.5": {
+        "tau_days": 0.5,
+        "raw_slopes": [
+          0.706574806633568,
+          0.28737759954581976,
+          1.5570422354426445
+        ],
+        "gain_over_M": {
+          "later_skylab": 0.0004302766359692012,
+          "iss_rna": -0.015669947215106617,
+          "iss_bone": 0.00795017515631094,
+          "iss_cytokines": -0.0047651103455642885,
+          "iss_iron": 0.005161001562357798
+        },
+        "beats_subsets": [],
+        "beats_two_visit_mean": []
+      }
+    }
+  },
+  "size": {
+    "series": {
+      "cases": {
+        "0": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.344894841205641,
+            0.09356696807657758,
+            0.12697576803745309
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.0167446130058444,
+            "iss_rna": 1.0450803971646685,
+            "iss_bone": 0.018050436335296904,
+            "iss_cytokines": 0.3610134523978029,
+            "iss_iron": 0.029873411920964932
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone",
+            "iss_cytokines",
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "1": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.3446165687743866,
+            0.0819407069852295,
+            0.12819575868133895
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.015497920836303192,
+            "iss_rna": 1.0419331499416864,
+            "iss_bone": 0.01632212426451321,
+            "iss_cytokines": 0.358356047071558,
+            "iss_iron": 0.026861599772630113
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone",
+            "iss_cytokines",
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "2": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.3441395748480496,
+            0.09388800438883303,
+            0.1271469251405132
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.01690076548193603,
+            "iss_rna": 1.0450273135357104,
+            "iss_bone": 0.018195263990543636,
+            "iss_cytokines": 0.3608717728484736,
+            "iss_iron": 0.029794848003581648
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone",
+            "iss_cytokines",
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "3": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.34603237521984614,
+            0.10434389625088061,
+            0.1272189364103638
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.0164437391382444,
+            "iss_rna": 1.0448598268506193,
+            "iss_bone": 0.018103983537678836,
+            "iss_cytokines": 0.36023873043459415,
+            "iss_iron": 0.0295072847030787
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone",
+            "iss_cytokines",
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "4": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.3473977678331925,
+            0.1124404289513214,
+            0.1267729704204299
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.01759341220768082,
+            "iss_rna": 1.048983676722524,
+            "iss_bone": 0.019440646615596524,
+            "iss_cytokines": 0.3626588638347346,
+            "iss_iron": 0.03161472452513622
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone",
+            "iss_cytokines",
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "5": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.3454988230221623,
+            0.0963735204629729,
+            0.126525944634502
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.017346712199662134,
+            "iss_rna": 1.0473074513497316,
+            "iss_bone": 0.01874327938384651,
+            "iss_cytokines": 0.362597917705474,
+            "iss_iron": 0.031183007079195135
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone",
+            "iss_cytokines",
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "6": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.3423796760084424,
+            0.08428880690370258,
+            0.12819041075834464
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.015379867015281073,
+            "iss_rna": 1.0402029180299952,
+            "iss_bone": 0.01644727120140796,
+            "iss_cytokines": 0.357646759561376,
+            "iss_iron": 0.026540201167197214
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone",
+            "iss_cytokines",
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "7": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.33972337542225567,
+            0.09492078723427443,
+            0.12907623324137174
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.014543684950522912,
+            "iss_rna": 1.0359926130288228,
+            "iss_bone": 0.01652005699302292,
+            "iss_cytokines": 0.3546230629995015,
+            "iss_iron": 0.024468305594168682
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone",
+            "iss_cytokines",
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "8": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.3486017932216984,
+            0.0834386935132986,
+            0.13092495873989504
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.013966147770309328,
+            "iss_rna": 1.0397574383943828,
+            "iss_bone": 0.014875128169109936,
+            "iss_cytokines": 0.3539932639056886,
+            "iss_iron": 0.02260300190962286
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone",
+            "iss_cytokines",
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "9": {
+          "tau_days": 5.0,
+          "raw_slopes": [
+            -0.5178905458392952,
+            -0.424786582839623,
+            0.27668545851787446
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.0033862276667606106,
+            "iss_rna": 0.8715266299880647,
+            "iss_bone": 0.017358759749839858,
+            "iss_cytokines": 0.3628262377638266,
+            "iss_iron": 0.025294907627043617
+          },
+          "beats_subsets": [
+            "iss_cytokines"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "10": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.35056408102026715,
+            0.13767361568309025,
+            0.13234383135926073
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.01918549875485162,
+            "iss_rna": 1.0629014502335525,
+            "iss_bone": 0.027861024990620292,
+            "iss_cytokines": 0.36289647109194956,
+            "iss_iron": 0.028159478681773903
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "11": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.21334185593836272,
+            0.5304884703200943,
+            0.09771259012045291
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.0111006292467552,
+            "iss_rna": 0.9257141325275846,
+            "iss_bone": 0.03522372611231196,
+            "iss_cytokines": 0.2791123474865942,
+            "iss_iron": 0.04361883375389744
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone"
+          ],
+          "beats_two_visit_mean": [
+            "iss_bone"
+          ]
+        },
+        "12": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.3342631771037297,
+            0.1972237816108716,
+            0.12440978673392886
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.016410158477971615,
+            "iss_rna": 1.0493851536461956,
+            "iss_bone": 0.034106129563369045,
+            "iss_cytokines": 0.3603624578122051,
+            "iss_iron": 0.03413774584958576
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_cytokines"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "13": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.3528522466385599,
+            0.2905273212993411,
+            0.1272911115322707
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.016131863475257052,
+            "iss_rna": 1.0435349528995888,
+            "iss_bone": 0.03161001414503861,
+            "iss_cytokines": 0.35353004350895906,
+            "iss_iron": 0.03215064397623088
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone"
+          ],
+          "beats_two_visit_mean": []
+        },
+        "14": {
+          "tau_days": 10.0,
+          "raw_slopes": [
+            -0.34400284956301164,
+            0.11686988799153908,
+            0.1305230846565199
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.017618047509948803,
+            "iss_rna": 1.0476768851296683,
+            "iss_bone": 0.021459071714367978,
+            "iss_cytokines": 0.35834523403829427,
+            "iss_iron": 0.027134661933007453
+          },
+          "beats_subsets": [
+            "iss_rna",
+            "iss_bone",
+            "iss_cytokines",
+            "iss_iron"
+          ],
+          "beats_two_visit_mean": []
+        }
+      },
+      "positive_slopes": [
+        0,
+        14,
+        15
+      ],
+      "tau_counts": {
+        "10.0": 14,
+        "5.0": 1
+      },
+      "wins_over_subsets": {
+        "later_skylab": 0,
+        "iss_rna": 14,
+        "iss_bone": 13,
+        "iss_cytokines": 12,
+        "iss_iron": 10
+      },
+      "wins_over_M": {
+        "later_skylab": 15,
+        "iss_rna": 15,
+        "iss_bone": 15,
+        "iss_cytokines": 15,
+        "iss_iron": 15
+      }
+    },
+    "day": {
+      "cases": {
+        "13.5": {
+          "tau_days": 2.0,
+          "raw_slopes": [
+            -0.5635880962521992,
+            4.0484524418893555,
+            0.09045406723034342
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.0023660461959637835,
+            "iss_rna": -0.2527265912704728,
+            "iss_bone": -0.035594554867655864,
+            "iss_cytokines": -0.1508173928004677,
+            "iss_iron": -0.013412768464674513
+          },
+          "beats_subsets": [],
+          "beats_two_visit_mean": []
+        },
+        "20.5": {
+          "tau_days": 1.0,
+          "raw_slopes": [
+            0.10385263927433261,
+            0.6998797935484888,
+            -0.1452266064065256
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.0031307710468589933,
+            "iss_rna": -0.1544301814897837,
+            "iss_bone": -0.01207916089411526,
+            "iss_cytokines": -0.09287483742813263,
+            "iss_iron": -0.013033454551637513
+          },
+          "beats_subsets": [],
+          "beats_two_visit_mean": []
+        },
+        "28.5": {
+          "tau_days": 5.0,
+          "raw_slopes": [
+            -0.40049408088544736,
+            -0.08731588309236532,
+            0.22019710925065616
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.01412302907917995,
+            "iss_rna": 0.8243744116522026,
+            "iss_bone": 0.030937144038405362,
+            "iss_cytokines": 0.2949465348279893,
+            "iss_iron": 0.05619591639630106
+          },
+          "beats_subsets": [],
+          "beats_two_visit_mean": []
+        },
+        "38.0": {
+          "tau_days": 0.5,
+          "raw_slopes": [
+            0.045737619689029306,
+            0.12677287716474633,
+            0.05598019792680302
+          ],
+          "gain_over_M": {
+            "later_skylab": 0.0008262943134425271,
+            "iss_rna": -0.020060915406592494,
+            "iss_bone": -0.001736653888861378,
+            "iss_cytokines": -0.013599664666654299,
+            "iss_iron": -0.00015730879445816082
+          },
+          "beats_subsets": [],
+          "beats_two_visit_mean": []
+        }
+      },
+      "positive_slopes": [
+        2,
+        3,
+        3
+      ],
+      "tau_counts": {
+        "2.0": 1,
+        "1.0": 1,
+        "5.0": 1,
+        "0.5": 1
+      },
+      "wins_over_subsets": {
+        "later_skylab": 0,
+        "iss_rna": 0,
+        "iss_bone": 0,
+        "iss_cytokines": 0,
+        "iss_iron": 0
+      },
+      "wins_over_M": {
+        "later_skylab": 4,
+        "iss_rna": 1,
+        "iss_bone": 1,
+        "iss_cytokines": 1,
+        "iss_iron": 1
+      }
+    },
+    "penalty": {
+      "0.005": {
+        "tau_days": 5.0,
+        "raw_slopes": [
+          -0.4856525953322851,
+          -0.007508960968250537,
+          0.2409221656673674
+        ],
+        "gain_over_M": {
+          "later_skylab": 0.010341599808433216,
+          "iss_rna": 0.8507120020497682,
+          "iss_bone": 0.028872027537497902,
+          "iss_cytokines": 0.3018969683753435,
+          "iss_iron": 0.05159316445087961
+        },
+        "beats_subsets": [
+          "iss_rna",
+          "iss_cytokines"
+        ],
+        "beats_two_visit_mean": []
+      },
+      "0.5": {
+        "tau_days": 20.0,
+        "raw_slopes": [
+          -0.10216804533057146,
+          0.1905295062535373,
+          0.04885053376091176
+        ],
+        "gain_over_M": {
+          "later_skylab": 0.020799536008890757,
+          "iss_rna": 1.1202477551755217,
+          "iss_bone": 0.02542879339471807,
+          "iss_cytokines": 0.33093641938355267,
+          "iss_iron": 0.04180087426615539
+        },
+        "beats_subsets": [
+          "iss_rna"
+        ],
+        "beats_two_visit_mean": []
+      }
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "calibration_M_H_correlation": 0.992428638386917,
+  "rank_grid": {
+    "candidates": 11540,
+    "above_half_everywhere": 392,
+    "all_seen": {
+      "tau_days": 5.0,
+      "weights": [
+        2,
+        1,
+        -1
+      ],
+      "concordance": {
+        "early": 0.8806818181818182,
+        "later_skylab": 0.6698113207547169,
+        "iss_rna": 1.0,
+        "iss_bone": 0.7752808988764045,
+        "iss_cytokines": 0.6811594202898551,
+        "iss_iron": 0.7106017191977078
+      }
+    },
+    "excluded": {
+      "later_skylab": {
+        "tau_days": 5.0,
+        "weights": [
+          2,
+          1,
+          -1
+        ],
+        "concordance": {
+          "early": 0.8806818181818182,
+          "later_skylab": 0.6698113207547169,
+          "iss_rna": 1.0,
+          "iss_bone": 0.7752808988764045,
+          "iss_cytokines": 0.6811594202898551,
+          "iss_iron": 0.7106017191977078
+        }
+      },
+      "iss_rna": {
+        "tau_days": 5.0,
+        "weights": [
+          2,
+          1,
+          -1
+        ],
+        "concordance": {
+          "early": 0.8806818181818182,
+          "later_skylab": 0.6698113207547169,
+          "iss_rna": 1.0,
+          "iss_bone": 0.7752808988764045,
+          "iss_cytokines": 0.6811594202898551,
+          "iss_iron": 0.7106017191977078
+        }
+      },
+      "iss_bone": {
+        "tau_days": 5.0,
+        "weights": [
+          2,
+          1,
+          -1
+        ],
+        "concordance": {
+          "early": 0.8806818181818182,
+          "later_skylab": 0.6698113207547169,
+          "iss_rna": 1.0,
+          "iss_bone": 0.7752808988764045,
+          "iss_cytokines": 0.6811594202898551,
+          "iss_iron": 0.7106017191977078
+        }
+      },
+      "iss_cytokines": {
+        "tau_days": 10.0,
+        "weights": [
+          4,
+          -2,
+          -1
+        ],
+        "concordance": {
+          "early": 0.875,
+          "later_skylab": 0.7358490566037735,
+          "iss_rna": 1.0,
+          "iss_bone": 0.7752808988764045,
+          "iss_cytokines": 0.6521739130434783,
+          "iss_iron": 0.7478510028653295
+        }
+      },
+      "iss_iron": {
+        "tau_days": 20.0,
+        "weights": [
+          3,
+          -1,
+          -1
+        ],
+        "concordance": {
+          "early": 0.8579545454545454,
+          "later_skylab": 0.7547169811320755,
+          "iss_rna": 1.0,
+          "iss_bone": 0.7191011235955056,
+          "iss_cytokines": 0.7246376811594203,
+          "iss_iron": 0.6475644699140402
+        }
+      }
+    }
+  },
+  "redundancy": {
+    "later_skylab": {
+      "Brier": {
+        "duplicate_M": 0.24891969122461732,
+        "duplicate_M_with_V": 0.25082175112890226,
+        "replace_H_by_tau_M": 0.2527129973589204
+      },
+      "max_probability_change_tau_M": 0.03957792751085454,
+      "probability_change_bound": 2.4149769247986253e-08,
+      "latest_gap_decay": 4.139937718785167e-08
+    },
+    "iss_rna": {
+      "Brier": {
+        "duplicate_M": 0.32473748799213087,
+        "duplicate_M_with_V": 0.32578120370124536,
+        "replace_H_by_tau_M": 0.32768271317394837
+      },
+      "max_probability_change_tau_M": 0.0013946273875913295,
+      "probability_change_bound": 2.652680906301193e-26,
+      "latest_gap_decay": 8.75651076269652e-27
+    },
+    "iss_bone": {
+      "Brier": {
+        "duplicate_M": 0.1895865103900357,
+        "duplicate_M_with_V": 0.19186414908941793,
+        "replace_H_by_tau_M": 0.19319137988593008
+      },
+      "max_probability_change_tau_M": 0.00568313642507301,
+      "probability_change_bound": 2.5064635892127926e-14,
+      "latest_gap_decay": 9.357622968840175e-14
+    },
+    "iss_cytokines": {
+      "Brier": {
+        "duplicate_M": 0.26962037811164824,
+        "duplicate_M_with_V": 0.2786595919079026,
+        "replace_H_by_tau_M": 0.2846455738095141
+      },
+      "max_probability_change_tau_M": 0.013115057619060844,
+      "probability_change_bound": 1.679920311382911e-13,
+      "latest_gap_decay": 9.357622968840175e-14
+    },
+    "iss_iron": {
+      "Brier": {
+        "duplicate_M": 0.23345406027205085,
+        "duplicate_M_with_V": 0.2274510197608559,
+        "replace_H_by_tau_M": 0.2252729634928672
+      },
+      "max_probability_change_tau_M": 0.023818159185852616,
+      "probability_change_bound": 9.362895951805065e-14,
+      "latest_gap_decay": 9.357622968840175e-14
+    }
+  },
+  "iron_sensitivity": {
+    "group": {
+      "women": {
+        "n": 33,
+        "gain_over_M": 0.005942535663228693,
+        "gain_over_split": 0.03711922268973791,
+        "beats_subsets": true
+      },
+      "men": {
+        "n": 33,
+        "gain_over_M": 0.014272911276577732,
+        "gain_over_split": -0.031432396078741376,
+        "beats_subsets": false
+      }
+    },
+    "day": {
+      "60.0": {
+        "n": 22,
+        "gain_over_M": 0.01299976082694243,
+        "gain_over_split": 0.015514560850963421,
+        "beats_subsets": true
+      },
+      "120.0": {
+        "n": 22,
+        "gain_over_M": 0.01638515077469005,
+        "gain_over_split": -0.007418346601528958,
+        "beats_subsets": false
+      },
+      "180.0": {
+        "n": 22,
+        "gain_over_M": 0.0009382588080771859,
+        "gain_over_split": 0.00043402566706035595,
+        "beats_subsets": true
+      }
+    },
+    "omit_marker": {
+      "ferritin": {
+        "n": 60,
+        "gain_over_M": 0.006848195526132722,
+        "gain_over_split": -0.0028614861469219155,
+        "beats_subsets": false
+      },
+      "transferrin": {
+        "n": 60,
+        "gain_over_M": 0.008158321311095229,
+        "gain_over_split": -0.00020426219510566446,
+        "beats_subsets": false
+      },
+      "sTfR": {
+        "n": 60,
+        "gain_over_M": 0.004962556644809657,
+        "gain_over_split": 0.01044082164740856,
+        "beats_subsets": true
+      },
+      "heme": {
+        "n": 60,
+        "gain_over_M": 0.009492609027460103,
+        "gain_over_split": 0.010551027110050765,
+        "beats_subsets": true
+      },
+      "hepcidin": {
+        "n": 60,
+        "gain_over_M": 0.012247654227129728,
+        "gain_over_split": -0.008874294701659402,
+        "beats_subsets": false
+      },
+      "iron": {
+        "n": 60,
+        "gain_over_M": 0.010847129936980948,
+        "gain_over_split": 0.0019986664721172998,
+        "beats_subsets": true
+      },
+      "body_iron": {
+        "n": 60,
+        "gain_over_M": 0.009341418493385517,
+        "gain_over_split": -0.003960933043595377,
+        "beats_subsets": false
+      },
+      "Tf_index": {
+        "n": 60,
+        "gain_over_M": 0.008314913245617672,
+        "gain_over_split": 0.0077478680930574695,
+        "beats_subsets": true
+      },
+      "CRP": {
+        "n": 60,
+        "gain_over_M": 0.018981819188960358,
+        "gain_over_split": 0.011606121654874568,
+        "beats_subsets": true
+      },
+      "ceruloplasmin": {
+        "n": 60,
+        "gain_over_M": 0.011374854238775128,
+        "gain_over_split": 0.0035212611596870114,
+        "beats_subsets": true
+      },
+      "prealbumin": {
+        "n": 60,
+        "gain_over_M": 0.010615486328588802,
+        "gain_over_split": 0.0013127563105675977,
+        "beats_subsets": true
+      }
+    },
+    "omit_calculated": {
+      "n": 54,
+      "gain_over_M": 0.007264262135677241,
+      "gain_over_split": 0.0007324226815710877,
+      "beats_subsets": true
+    }
+  },
+  "RNA_dominance": [
+    {
+      "pointwise": true,
+      "trailing": true,
+      "current_strict": true,
+      "speed_strict": true
+    },
+    {
+      "pointwise": true,
+      "trailing": true,
+      "current_strict": true,
+      "speed_strict": true
+    }
+  ],
+  "RNA_both_pairs_by_calendar": {
+    "pointwise": 27,
+    "trailing": 27,
+    "current_strict": 27,
+    "speed_strict": 27
+  }
+}
