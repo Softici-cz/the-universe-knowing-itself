@@ -9,6 +9,8 @@ def polish(pool, key):
         y = linear(kind, mode, int(seed[1:]))
     elif seed == "more":
         y = np.load("done_v_pair_a.npy")
+    elif seed == "edge":
+        y = np.load("done_v_pair_more.npy")
     elif seed == "wide":
         y = np.load("done_v_pair_more.npy")
         lower[1] = np.log(0.3 / 0.6) / np.log(25 / 0.6)

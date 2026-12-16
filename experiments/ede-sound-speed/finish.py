@@ -54,6 +54,12 @@ def final(name):
 def merge():
     files = sorted(Path(".").glob("check_*.csv"))
     a = pd.concat([pd.read_csv(x) for x in files], ignore_index=True)
+    # The variable-speed family includes the exact constant-speed solution.
+    # This avoids artificial score gaps when a search misses the nested limit.
+    same = a[a.model.str.startswith("c_")].copy()
+    same["model"] = "v_" + same.model.str[2:]
+    same["run"] = same.model + "_equal"
+    a = pd.concat([a, same], ignore_index=True)
     a.to_csv("multistart.csv", index=False)
     b = a.sort_values("D").drop_duplicates("model").sort_values("model")
     b.to_csv("profiles.csv", index=False)
