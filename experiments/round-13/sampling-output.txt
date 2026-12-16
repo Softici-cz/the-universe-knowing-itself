@@ -1,0 +1,27 @@
+Equilibrium source. Reverse input 0.500000, reverse stored tape 0.900000.
+12 random positive kernels, their reversible controls and state splits passed.
+Driven ring. Continuous path KL per unit time = 0.549306144
+One frame per jump, 12 jumps. Accuracy and KL per jump.
+  0.960805893   0.508504677
+Lower bound on full KL from this accuracy: 2.948462818 nats in 12 jumps.
+Clock sampling. All rates per unit time. Last column is for 12 intervals.
+   dt    all sites    binary ceiling    rotating KL    rotating accuracy
+ 0.01   0.535821264       0.529498483    0.446674613          0.524672066
+ 0.10   0.428587716       0.383332338    0.270034360          0.635946260
+ 0.25   0.295569842       0.234702106    0.139330937          0.667888474
+ 0.50   0.158726823       0.111955205    0.060855713          0.659673775
+ 1.00   0.044591120       0.028829013    0.015696035          0.617486128
+ 2.00   0.002977192       0.001881590    0.001097531          0.544997275
+dt=1. Optimal adaptive KL vs upper bound, total nats for n steps.
+  0   0.000000000   0.000000000
+  1   0.014775474   0.044591120
+  2   0.033039484   0.057658026
+  3   0.051101871   0.102249147
+  4   0.069321381   0.115316053
+First blind sampling period 7.255197457. Sampled KL = 0.
+Planar diffusion. lambda = D = 1, omega = 2. Continuous KL rate = 8.
+  dt     sampled KL/time    xy accuracy   simulation   standard error
+ 0.100      7.130806016    0.557533230     0.555020       0.0009934
+ 0.500      3.296657890    0.670494490     0.668724       0.0009401
+ 1.571      0.000000000    0.500000000     0.500200       0.0010000
+Two qubits. Energy or one subsystem 0.500000, XY parity 0.900000, optimum 0.900000.

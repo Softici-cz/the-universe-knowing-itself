@@ -4,7 +4,7 @@ Run from the repository root. Earlier rounds use Python 3.10 or later unless oth
 
 ## Round 13
 
-[Research note 25](../research/25-arrow-of-time.md) · [Expansion and BAO](../research/arrow-of-time-cosmology.md) · [Download One Bit and the Arrow of Time](https://github.com/Softici-cz/the-universe-knowing-itself/raw/c89ac9f4f7e4bb6a4fa39b6f9ef2f221b875639f/experiments/round-13/arrow-of-time.html) · [HTML source](round-13/arrow-of-time.html)
+[Research note 25](../research/25-arrow-of-time.md) · [Expansion and BAO](../research/arrow-of-time-cosmology.md) · [Physical scope and experimental rates](../research/arrow-of-time-physics.md) · [Download One Bit and the Arrow of Time](https://github.com/Softici-cz/the-universe-knowing-itself/raw/c89ac9f4f7e4bb6a4fa39b6f9ef2f221b875639f/experiments/round-13/arrow-of-time.html) · [HTML source](round-13/arrow-of-time.html)
 
 Open the downloaded HTML file in a browser. It works offline in English and Czech. Use the same film to compare a fixed probe with a moving one. Switch the reversal from the original film to the saved bits. The probability for the displayed record and the best accuracy over all records answer different questions.
 
@@ -16,6 +16,8 @@ python3 -B experiments/round-13/heat.py
 python3 -B experiments/round-13/phase.py
 python3 -B experiments/round-13/ring.py
 python3 -B experiments/round-13/policies.py
+python3 -B experiments/round-13/sampling.py
+python3 -B experiments/round-13/double_dot.py
 node experiments/round-13/check-demo.cjs
 ~~~
 
@@ -25,8 +27,12 @@ node experiments/round-13/check-demo.cjs
 | [Reversible mixer](round-13/phase.py) · [Output](round-13/phase-output.txt) | Exact 95% thresholds of 23 pairs for one cross term, 9 for the combined sign and 5 for full records. Includes 300,000 simulated pairs and a read-error check. |
 | [Film](round-13/ring.py) · [Output](round-13/ring-output.txt) | At twelve steps 50% vs 96.08%. Checks all fixed binary questions, both reversals, two error models and endpoint decoding. A second integer method extends the calculation to 96 steps. |
 | [Choosing questions](round-13/policies.py) · [Output](round-13/policies-output.txt) | At nine steps a preassigned sequence reaches at most 94.03% and an adaptive one at most 94.39%. At ten steps simple rotation already reaches 95.11%. Checks the optimal decisions on every path of both lengths. |
+| [Physical checks](round-13/sampling.py) · [Output](round-13/sampling-output.txt) | Compare a jump clock with periodic observations, check the bound for adaptive questions, test continuous diffusion and perform a two-qubit calculation. |
+| [Double dot](round-13/double_dot.py) · [Experimental rates](round-13/singh-rates.csv) · [Output](round-13/double-dot-output.txt) | Reconstruct jump frequencies at five biases. At +90 µV a left-charge question followed by parity gives 52.60% accuracy for a single jump. Includes sensitivity to rate rounding and finite records. |
 | [HTML logic](round-13/check-demo.cjs) | Both languages and the controls on a simulated document. Compares every word of thirteen bits in four settings against independent movie counts. This check does not render the layout. |
 | [Cosmological backgrounds](round-13/background.py) · [Output](round-13/background-output.txt) | Retrospective minimum chi-squared values of 10.2710, 96.9655 and 10.1014 with the full covariance. The best bouncing fit cannot reach standard last scattering. |
+
+The double-dot script reads the included CSV and imports functions from the sampling script. The numbers are from Tables I and II of [Singh et al. (2019)](https://doi.org/10.1103/PhysRevB.99.115422). They describe observed transition rates and consistency checks. No raw current traces are included. The [physical follow-up](../research/arrow-of-time-physics.md#one-jump-in-an-electronic-double-dot) distinguishes the two-frame count result from the predictions that assume a stationary Markov chain.
 
 For the last check, put the two unmodified files from [Fit the public BAO data](#fit-the-public-bao-data) in `bao-inputs`. The script reuses the SHA-256 checks from note 05. The scripts print results without changing tracked files. Small differences in the last digits can occur across numerical libraries.
 

@@ -6,7 +6,7 @@ A particle moves around three sites on a ring. You are given a film that may hav
 
 There is a catch. Run the second observer's saved bits backwards and even that observer cannot detect the reversal. It matters whether we reverse the film **before or after** choosing what to record.
 
-[Try the offline experiment](https://github.com/Softici-cz/the-universe-knowing-itself/raw/c89ac9f4f7e4bb6a4fa39b6f9ef2f221b875639f/experiments/round-13/arrow-of-time.html) · [English / Česky source](../experiments/round-13/arrow-of-time.html) · [Reproduce the results](../experiments/README.md#round-13) · [Expansion and BAO](arrow-of-time-cosmology.md)
+[Try the offline experiment](https://github.com/Softici-cz/the-universe-knowing-itself/raw/c89ac9f4f7e4bb6a4fa39b6f9ef2f221b875639f/experiments/round-13/arrow-of-time.html) · [English / Česky source](../experiments/round-13/arrow-of-time.html) · [Reproduce the results](../experiments/README.md#round-13) · [Expansion and BAO](arrow-of-time-cosmology.md) · [Physical scope and measured rates](arrow-of-time-physics.md)
 
 Here a bit means a yes-or-no answer. We count how often we ask, what reference we need and what we save. A single final decision can conceal considerable work.
 
@@ -14,7 +14,9 @@ Here a bit means a yes-or-no answer. We count how often we ask, what reference w
 | --- | --- | --- |
 | Can it infer an increase of entropy without measuring an absolute temperature? | Comparisons from two probes and the relative expansion | An exact entropy identity, an unbiased estimator and a failure case |
 | How little must it keep to distinguish opposite histories? | Two oscillator outputs with a common phase reference | All energy readings give 50%. One suitably chosen bit per pair gives 95.11% after nine pairs. |
-| Can the visible arrow depend on which information survives? | One state question per frame of a random walk | A fixed question loses every trace of direction. A rotating question preserves the full long-run rate of directional evidence. |
+| Can the visible arrow depend on which information survives? | One state question per frame of a random walk | A fixed question loses every trace of direction. A rotating question preserves the full long-run rate of directional evidence if every jump is observed in this model. |
+
+In this film the camera captures **every jump**. The [physical follow-up](arrow-of-time-physics.md) shows why regular clock sampling changes the conclusion. With the same mean interval between pictures, accuracy falls from 96.08% to 61.75% in a continuous-time version. A separate calculation uses published charge transitions in an electronic double dot.
 
 For the film we also find the shortest observation time. Even an observer that redesigns its question after every answer needs **ten steps** to reach 95% accuracy.
 
@@ -204,7 +206,7 @@ $$
 0\le D(F\Vert R)-D(F_b\Vert R_b)\le 8\ln3.
 $$
 
-Dividing by $n$ proves that the rotating one-bit probe preserves the **full asymptotic evidence per step**. Its finite-record loss need not vanish. This statement concerns an ideal noiseless schedule. A single missed hit can merge two excursions.
+Dividing by $n$ proves that the rotating one-bit probe preserves the **full asymptotic evidence per step**. Its finite-record loss need not vanish. This statement concerns an ideal noiseless schedule synchronized to the jumps. A single missed hit can merge two excursions. The [bound for clock sampling](arrow-of-time-physics.md#what-changes-when-a-clock-takes-the-pictures) shows that in an irreversible stationary finite Markov chain with all transition probabilities strictly positive, even an adaptive binary state probe must lose a positive amount of evidence per step in the long run.
 
 | Steps | Fixed probe accuracy | Rotating probe accuracy | Full path accuracy | Rotating nats per step |
 | ---: | ---: | ---: | ---: | ---: |
