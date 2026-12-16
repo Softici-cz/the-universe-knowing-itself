@@ -1,12 +1,12 @@
 # The Universe Knowing Itself
 
-*An open research journal on mathematics, observation and intelligence · 15 December 2026*
+*An open research journal on mathematics, observation and intelligence · 16 December 2026*
 
 > What if humanity already has the information needed to discover a fundamental law of nature, but has yet to build an intelligence capable of putting it together?
 
 Could a civilization that has never seen a circle discover π? Give two observers the same sequence of independent readings from one continuous distribution. One [counts pairs that straddle a reference value](research/01-pi-without-circles.md), including the final pair that fails. The mean count, excluding the reference, is **π**. The other [counts through the first drop](research/02-e-at-the-first-descent.md). The mean is **e**.
 
-[τ and σ](#two-constants-from-one-game) · [Questions over time](#can-every-question-have-its-day) · [Main results](#what-can-an-observer-discover) · [Experiments](#try-the-experiments) · [All 24 notes](#research-notes) · [Origins](#where-the-question-came-from)
+[τ and σ](#two-constants-from-one-game) · [Questions over time](#can-every-question-have-its-day) · [Main results](#what-can-an-observer-discover) · [Experiments](#try-the-experiments) · [All 25 notes](#research-notes) · [Origins](#where-the-question-came-from)
 
 ## Two constants from one game
 
@@ -78,12 +78,17 @@ $$
 | [Can we tell whether a family of worlds will survive?](research/23-branching-worlds.md) | Two branching rules agree along any two specified lineages. Eventual extinction has probability **⅓** under one rule and **0** under the other. |
 | [When does inherited advice help?](research/24-learning-from-descendants.md#what-to-pass-down) | After a failed guess, ignoring advice that was right only 25% of the time raised success from **22.44% to 32.62%**. Checking it against five prior cases gave **39.23%**. |
 | [Can a descendant help its creator?](research/24-learning-from-descendants.md) | In the nine-place model a useful hint cuts the verifier's mean cost from **5.35 to 3.89** readings. Even a bad hint can be checked. The sender's work is additional. |
+| [Can one bit reveal the direction of a film?](research/25-arrow-of-time.md) | On a three-site ring, watching one site gives **50%** accuracy. Watching the sites in turn gives **96.08%** after twelve steps. Both observers save one bit per frame. |
 
 **[Can a world identify its creator?](research/24-learning-from-descendants.md#could-a-response-identify-the-creator)** If two mechanisms give the same conditional responses to every available action, even a learner that adapts its questions cannot distinguish them. A new intervention can change the answer.
 
 These are mathematical models and controlled experiments. Our [study of cosmic expansion](research/05-does-humanity-already-have-enough-data.md) leaves the nature of dark energy open.
 
 ## Try the experiments
+
+**[One Bit and the Arrow of Time](https://github.com/Softici-cz/the-universe-knowing-itself/raw/c89ac9f4f7e4bb6a4fa39b6f9ef2f221b875639f/experiments/round-13/arrow-of-time.html)** · [View source](experiments/round-13/arrow-of-time.html) · [Read note 25](research/25-arrow-of-time.md) · English / Česky
+
+Open the downloaded file locally. Keep the same film and switch between watching one site and following a moving probe. Then let the coin reverse the saved bits instead of the film. The other two panels explore heat exchange and reversible mixing.
 
 **[Nine Places](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-12/tree/branches.html)** · [View source](experiments/round-12/tree/branches.html) · [Read the proof](experiments/round-12/tree/panels.md) · English / Česky
 
@@ -133,6 +138,7 @@ Two sensors collect the same total energy. Can you tell which one accelerated st
 | [22 · Can We Ever Run Out of Questions?](research/22-questions-over-time.md) | What changes when the set of questions grows with time? |
 | [23 · Two Branching Worlds, One View from Inside](research/23-branching-worlds.md) | Can every pair of lineages agree while survival differs? |
 | [24 · What Can a World Learn from Its Descendants?](research/24-learning-from-descendants.md) | What can a creator learn from a source it cannot trust? |
+| [25 · Can an Observer Discover the Arrow of Time with One Bit?](research/25-arrow-of-time.md) | Which comparisons, correlations and references make a direction visible? |
 
 **Another experiment.** Download [Two Observers, One Stream](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-observers.html) as an HTML file and open it locally. You can also [run the Python checks](experiments/README.md) or [browse the evidence by type](research/README.md).
 
