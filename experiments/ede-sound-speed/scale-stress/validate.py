@@ -138,7 +138,8 @@ def holdout(x):
 def held():
     actdata()
     simall.table()
-    d = pd.read_csv("best.csv").drop_duplicates("tag")
+    base = pd.read_csv("best.csv")
+    d = base.drop_duplicates("tag")
     oldact = pd.read_csv("../act.csv").set_index("model")
     tags = []
     for _, t in d.iterrows():
@@ -179,9 +180,9 @@ def held():
                 "hold_" + tag + ".csv", index=False
             )
             print("ACT", tag, out["chiACT"], flush=True)
-    base = pd.read_csv("best.csv")
     hold = pd.concat([pd.read_csv("hold_" + k + ".csv") for k in d.tag])
     m = base.merge(hold, on="tag", validate="many_to_one")
+    assert len(m) == len(base)
     m["DwithEE"] = m.D - m.Dtau + m.DlowE
     m.to_csv("profiles.csv", index=False)
 

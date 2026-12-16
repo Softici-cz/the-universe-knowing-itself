@@ -18,6 +18,7 @@ python refine.py "${modes[@]}"
 python validate.py watch "${modes[@]}"
 python first_pass.py
 python alternate.py pair:lift pair:polish free:other free:polish pair:opposite high:polish box:polish
+python release.py
 python matched.py lift_both_pair
 python boundary.py
 python validate.py merge
