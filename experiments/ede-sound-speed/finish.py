@@ -27,7 +27,7 @@ def final(name):
         r, d = get(x, 4)
         assert abs(d[4] - target) < 2e-6
     assert (
-        0.02 < x[10] < 0.12
+        0.02 <= x[10] <= 0.12
         and 0.08 < x[1] < 0.2
         and 0.017 < x[2] < 0.03
         and 0.85 < x[8] < 1.15

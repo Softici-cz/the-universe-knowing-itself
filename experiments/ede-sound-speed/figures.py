@@ -124,9 +124,9 @@ def history(P):
         ax.set_xlabel("rudý posuv z", fontsize=9.2)
         ax.tick_params(labelsize=8.6)
     for k, col, lab, ls in [
-        ("v_free", green, "volný fit"),
-        ("v_high", navy, "vysoké H₀"),
-        ("v_pair", red, "přesná dvojice"),
+        ("v_free", green, "volný fit", "--"),
+        ("v_high", navy, "vysoké H₀", "-."),
+        ("v_pair", red, "přesná dvojice", "-"),
     ]:
         x = P.loc[k]
         ac = 1 / (1 + x.zc)

@@ -18,7 +18,7 @@ python baseline.py
 python optim.py "${primary[@]}"
 python polish.py "${additional[@]}"
 python finish.py l_free c_free c_high l_pair_a l_high_a l_box_warm "${primary[@]}" "${additional[@]}"
-python focal.py local_532_128 box_785_128
+python focal.py local_532_128 local_741_128 box_785_128
 python summarize.py final
 python descheck.py
 python act.py

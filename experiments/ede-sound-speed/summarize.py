@@ -210,11 +210,22 @@ def main(final):
         ref = out.loc[
             (out.model == "v") & (out.case == "primary"), "logZ_relative_constant"
         ].iloc[0]
-        if len(list(Path(".").glob("focal_*_128.npz"))) == 2:
+        if Path("focal_box_785_128.npz").exists():
             for name in ["focal_local_532_128", "focal_box_785_128"]:
                 d = unpack(name)
                 assert len(d) == 128
                 if "local" in name:
+                    more = Path("focal_local_741_128.npz")
+                    if more.exists() and len(np.load(more)["v"]) == 128:
+                        d = pd.concat([d, unpack(more.stem)], ignore_index=True)
+                    for nm, subset in d.groupby("batch"):
+                        add("v", nm + "_local", subset, -0.5 * subset.Dlocal)
+                        add(
+                            "v",
+                            nm + "_both",
+                            subset,
+                            -0.5 * (subset.Dlocal + subset.Ddes),
+                        )
                     d["w_local"] = add("v", "targeted_local", d, -0.5 * d.Dlocal)
                     d["w_both"] = add(
                         "v", "targeted_both", d, -0.5 * (d.Dlocal + d.Ddes)
