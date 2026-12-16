@@ -6,7 +6,7 @@ A particle moves around three sites on a ring. You are given a film that may hav
 
 There is a catch. Run the second observer's saved bits backwards and even that observer cannot detect the reversal. It matters whether we reverse the film **before or after** choosing what to record.
 
-[Try the offline experiment](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-13/arrow-of-time.html) · [English / Česky source](../experiments/round-13/arrow-of-time.html) · [Reproduce the results](../experiments/README.md#round-13) · [Expansion and BAO](arrow-of-time-cosmology.md) · [Physical scope and measured rates](arrow-of-time-physics.md)
+[Try the offline experiment](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-13/arrow-of-time.html) · [English / Česky source](../experiments/round-13/arrow-of-time.html) · [Reproduce the results](../experiments/README.md#round-13) · [Expansion and BAO](arrow-of-time-cosmology.md) · [Physical scope and measured rates](arrow-of-time-physics.md) · [Memory and the second law](arrow-of-time-memory.md)
 
 Here a bit means a yes-or-no answer. We count how often we ask, what reference we need and what we save. A single final decision can conceal considerable work.
 
@@ -17,6 +17,8 @@ Here a bit means a yes-or-no answer. We count how often we ask, what reference w
 | Can the visible arrow depend on which information survives? | One state question per frame of a random walk | A fixed question loses every trace of direction. A rotating question preserves the full long-run rate of directional evidence if every jump is observed in this model. |
 
 In this film the camera captures **every jump**. The [physical follow-up](arrow-of-time-physics.md) shows why regular clock sampling changes the conclusion. With the same mean interval between pictures, accuracy falls from 96.08% to 61.75% in a continuous-time version. A separate calculation uses published charge transitions in an electronic double dot.
+
+How much memory must the observer carry between observations? In a [separate heat exchange experiment](arrow-of-time-memory.md) it must stop on its own and choose between equal odds and either direction favoured by at least three to one. For independent equal-sized transfers, the minimum at 95% reliability in each case is **four bits with fresh randomness or five bits without it**, including the final verdict. The sensor identifies the hotter side. Resolving arbitrarily weak currents requires unbounded memory under these rules. The [comparison with earlier work](arrow-of-time-memory.md#related-work-and-scope-of-the-proof) explains the connection to three-hypothesis tests studied in 1978.
 
 For the film we also find the shortest observation time. Even an observer that redesigns its question after every answer needs **ten steps** to reach 95% accuracy.
 

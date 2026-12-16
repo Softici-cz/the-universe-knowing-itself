@@ -4,11 +4,11 @@ Run from the repository root. Earlier rounds use Python 3.10 or later unless oth
 
 ## Round 13
 
-[Research note 26](../research/26-arrow-of-time.md) · [Expansion and BAO](../research/arrow-of-time-cosmology.md) · [Physical scope and experimental rates](../research/arrow-of-time-physics.md) · [Download One Bit and the Arrow of Time](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-13/arrow-of-time.html) · [HTML source](round-13/arrow-of-time.html)
+[Research note 26](../research/26-arrow-of-time.md) · [Expansion and BAO](../research/arrow-of-time-cosmology.md) · [Physical scope and experimental rates](../research/arrow-of-time-physics.md) · [Memory and the second law](../research/arrow-of-time-memory.md) · [Download One Bit and the Arrow of Time](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-13/arrow-of-time.html) · [HTML source](round-13/arrow-of-time.html)
 
 Open the downloaded HTML file in a browser. It works offline in English and Czech. Use the same film to compare a fixed probe with a moving one. Switch the reversal from the original film to the saved bits. The probability for the displayed record and the best accuracy over all records answer different questions.
 
-Run from the repository root with assertions enabled. We used Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0 and Node.js 24.24.0. The ring enumeration uses only the Python standard library. The other scripts use the packages below. The optional Node.js check has no dependencies.
+Run from the repository root with assertions enabled. We used Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0 and Node.js 24.24.0. The ring enumeration and heat memory bounds use only the Python standard library. The other scripts use the packages below. The optional Node.js check has no dependencies.
 
 ~~~sh
 python3 -m pip install numpy==2.3.5 scipy==1.17.0
@@ -18,6 +18,8 @@ python3 -B experiments/round-13/ring.py
 python3 -B experiments/round-13/policies.py
 python3 -B experiments/round-13/sampling.py
 python3 -B experiments/round-13/double_dot.py
+python3 -B experiments/round-13/heat_memory.py
+python3 -B experiments/round-13/memory_trials.py
 node experiments/round-13/check-demo.cjs
 ~~~
 
@@ -29,6 +31,8 @@ node experiments/round-13/check-demo.cjs
 | [Choosing questions](round-13/policies.py) · [Output](round-13/policies-output.txt) | At nine steps a preassigned sequence reaches at most 94.03% and an adaptive one at most 94.39%. At ten steps simple rotation already reaches 95.11%. Checks the optimal decisions on every path of both lengths. |
 | [Physical checks](round-13/sampling.py) · [Output](round-13/sampling-output.txt) | Compare a jump clock with periodic observations, check the bound for adaptive questions, test continuous diffusion and perform a two-qubit calculation. |
 | [Double dot](round-13/double_dot.py) · [Experimental rates](round-13/singh-rates.csv) · [Output](round-13/double-dot-output.txt) | Reconstruct jump frequencies at five biases. At +90 µV a left-charge question followed by parity gives 52.60% accuracy for a single jump. Includes sensitivity to rate rounding and finite records. |
+| [Memory bounds](round-13/heat_memory.py) · [Output](round-13/heat-memory-output.txt) | Three decisions at 95% reliability with independent transfers favouring either direction by at least three to one, or equal odds. Four bits with fresh randomness, five without it. Includes the two-decision problem, exact absorption probabilities and mean durations. |
+| [Memory trials](round-13/memory_trials.py) · [Output](round-13/memory-trials-output.txt) | 1.3 million simulated decisions, one million bounded heat samples, correlated inputs, hidden temperature labels and forecasts from published spin and electronic measurements. Uses the local double-dot code and CSV above. |
 | [HTML logic](round-13/check-demo.cjs) | Both languages and the controls on a simulated document. Compares every word of thirteen bits in four settings against independent movie counts. This check does not render the layout. |
 | [Cosmological backgrounds](round-13/background.py) · [Output](round-13/background-output.txt) | Retrospective minimum chi-squared values of 10.2710, 96.9655 and 10.1014 with the full covariance. The best bouncing fit cannot reach standard last scattering. |
 
