@@ -1,6 +1,6 @@
 # Research notes
 
-*The Universe Knowing Itself · 15 December 2026*
+*The Universe Knowing Itself · 16 December 2026*
 
 What could we learn by asking a different question of the same observations?
 
@@ -10,6 +10,8 @@ What could we learn by asking a different question of the same observations?
 - [σ · Branch Switching Constant](constants/D.md) is the probability of a change between the first two settings under independent branch redraws, given a second block. The original notation is $D=D_7$. [Note 13](13-what-survives-a-redraw.md) derives it.
 
 These are project names. Both guides include earlier analytic formulas and precise statements of what is being counted. [Note 18](18-four-constants.md) connects both constants with π and e.
+
+The [two ages in a flat cosmological model](05-does-humanity-already-have-enough-data.md#two-times-in-the-flat-model) contain the same logarithms. [Seven oscillator examples](oscillator-examples.md) show how the choice of measured quantity affects noise power.
 
 ## All notes
 

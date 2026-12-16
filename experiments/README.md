@@ -144,6 +144,16 @@ The release starts from the [frozen optical fit](round-07/optika/par.json) and t
 
 The original working files used local checksums to lock the submissions before evaluation. These public scripts contain the evaluation seeds directly. They reproduce computations from fixed programs. They do not authenticate the time at which those programs were chosen.
 
+## Physical examples
+
+Run the [numerical checks](physical_examples.py) with the Python standard library.
+
+~~~sh
+python3 -B experiments/physical_examples.py
+~~~
+
+Compare the [saved output](physical-examples-output.txt) with the [seven oscillator examples](../research/oscillator-examples.md). The script integrates the spectra on both sides of critical damping, checks the [light formula](../research/09-one-curve-in-three-worlds.md#how-much-light-does-the-sensor-collect) including the 180° limit and computes the [two cosmic ages](../research/05-does-humanity-already-have-enough-data.md#two-times-in-the-flat-model) from the expansion equation. It uses no observational data. The separate [BAO fit](#fit-the-public-bao-data) requires the two public files listed below.
+
 ## Two rides, one bit
 
 [Download the bilingual HTML file](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-rides-one-bit.html) or [read its source](two-rides-one-bit.html). Open the downloaded file locally. It works offline. The language switch preserves the selected view and slider position.

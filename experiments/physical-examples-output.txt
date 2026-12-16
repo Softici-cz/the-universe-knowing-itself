@@ -1,0 +1,24 @@
+Q=0.25  I=0.34749949  B=0.88490018
+Q=0.4999  I=0.64258721  B=0.81833111
+Q=0.5  I=0.64269908  B=0.81830989
+Q=0.5001  I=0.64281095  B=0.81828867
+Q=0.7071068  I=0.86697299  B=0.78054993
+Q=1  I=1.16557116  B=0.74202565
+Q=10  I=8.77719985  B=0.55877390
+Q=1 below peak 51.4734%, below f0 74.2026%
+Q=10 large-Q estimate 0.558710
+Light at 30 degrees  I=2.04205150
+Light at 60 degrees  I=1.16557116
+Light at 90 degrees  I=0.86697299
+Light at 150 degrees  I=0.66236997
+Light at 180 degrees  I=0.64269908
+Vibration  Miles 8.683 g RMS, full 8.727 g RMS
+Capacitor  4.1419e-09 V², 64.358 µV RMS
+Low-pass  1110.72 Hz, 666.55 nV RMS
+Band-pass  785.40 Hz, half-power width 500 Hz
+Loop  22.214 Hz
+Control  variance 0.100, SD 0.3162
+Peak  f/f0=0.93541, gain 2.06559 (6.301 dB)
+Cantilever  3.1416e-20 m², 0.1772 nm RMS, 0.1318 N/m
+Flat model  H_Lambda*t_acc=0.4389859656, H_Lambda*t_eq=0.5875823913
+Age ratio  t_acc/t_eq=0.7471053798

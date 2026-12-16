@@ -1,6 +1,6 @@
 # One Curve in Three Worlds
 
-*The Universe Knowing Itself · Research note 09 · 14 December 2026*
+*The Universe Knowing Itself · Research note 09 · 14 December 2026 · Updated 16 December 2026*
 
 What does a light sensor passing a lamp have in common with a noisy spring and the [waiting game in note 03](03-two-universes-identical-observations.md)? Under the assumptions below, the same function describes received power, a noise spectrum and a conditional mean. Each system gives the variable a different meaning.
 
@@ -23,7 +23,7 @@ $$
 Q=\frac{1}{2\sin(\theta/2)},\qquad 0<\theta\le\pi.
 $$
 
-Here $I$ is the energy relative to staying at the start for the same time. A 60° angle gives $Q=1$ and the constant from [note 07](07-a-near-miss-and-transcendental-waiting-times.md),
+This geometry covers exactly $Q\ge1/2$. The lower endpoint occurs when the sensor moves directly away from the source. Here $I$ is the energy relative to staying at the start for the same time. A 60° angle gives $Q=1$ and the constant from [note 07](07-a-near-miss-and-transcendental-waiting-times.md),
 
 $$
 I(1)=C=\frac{\pi}{4}+\frac{\log(2+\sqrt 3)}{2\sqrt 3}=1.1655711615\ldots
@@ -37,13 +37,13 @@ $$
 p(x)=x^2(1-1/Q^2)+(1-x^2)x^2.
 $$
 
-Counting the final block gives a conditional mean $1/(1-p(x))=G_Q(x)$ and an unconditional mean $I(Q)$. This rule needs $Q\ge1$. Any game counting at least one block faces the same restriction for an exact match of the curve, since $G_Q(1)=Q^2$. A match of the mean alone only requires $I(Q)\ge1$ as a necessary condition.
+Counting the final block gives a conditional mean $1/(1-p(x))=G_Q(x)$ and an unconditional mean $I(Q)$. This rule needs $Q\ge1$. Any game counting at least one block faces the same restriction for an exact match of the curve, since $G_Q(1)=Q^2$.
 
-With comparisons alone and a **fixed finite block length** chosen for the rule, the exact game is possible precisely for rational $Q^2\ge1$. The polynomial for a finite set of allowed relative orders has rational coefficients. Conversely a rational coin probability can be realised by ranking a sufficiently large extra group of independent draws and accepting a specified fraction of its permutations. For this particular game at $Q=1$, refreshing the reference every block changes the mean to $1/(1-\int_0^1 p(x)\ \mathrm{d}x)=15/13$.
+Matching the **mean alone** requires $I(Q)\ge1$. If we can choose any coin bias, that condition also suffices. Stop independently at each block with probability $1/I(Q)$. The resulting geometric count has mean $I(Q)$, including the case $I(Q)=1$ where the game always ends at the first block.
 
-## Where the arithmetic changes
+With comparisons alone and a **fixed finite block length** chosen for the rule, matching the **whole curve** is possible precisely for rational $Q^2\ge1$. The polynomial for a finite set of allowed relative orders has rational coefficients. Conversely a rational coin probability can be realised by ranking a sufficiently large extra group of independent draws and accepting a specified fraction of its permutations. For this particular game at $Q=1$, refreshing the reference every block changes the mean to $1/(1-\int_0^1 p(x)\ \mathrm{d}x)=15/13$.
 
-An **algebraic number** is a root of a nonzero polynomial with integer coefficients. A number outside this class is transcendental. The distinction concerns the exact value. An irregular string of decimal digits cannot establish transcendence.
+## Evaluating the two areas
 
 To evaluate the integral, write $2G_Q=(1+x^2)G_Q+(1-x^2)G_Q$. In the first integral use $x-1/x$ and in the second use $x+1/x$. This yields
 
@@ -63,6 +63,41 @@ B(Q)=\frac12+
 $$
 
 The middle value gives $I(1/2)=\pi/8+1/4$. The formulas join continuously. $I$ increases strictly with $Q$ by its integrand. $B$ decreases strictly, as seen from $\psi/\sin\psi$ below the boundary and $v/\sinh v$ with $v=\mathrm{arcosh}(2Q)$ above it.
+
+### How much noise lies below the natural frequency?
+
+The dividing frequency in $B(Q)$ is the undamped natural frequency $f_0$. The displacement spectrum [peaks at a lower frequency](oscillator-examples.md#5-control-and-resonance) when $Q>1/\sqrt2$. For $0<Q\le1/\sqrt2$ its maximum is at zero.
+
+For $Q>1/2$ put $c=\sqrt{1-1/(4Q^2)}$. Since $d=2Qc$ and $\mathrm{artanh}(c)=\ln(2Q+d)$, the fraction follows without numerical integration.
+
+$$
+B(Q)=\frac12+\frac{\mathrm{artanh}(c)}{2\pi Qc}
+=\frac12+\frac{\ln(4Q)}{2\pi Q}
++O\left(\frac{\ln Q}{Q^3}\right)
+\quad (Q\to\infty).
+$$
+
+At $Q=10$ the exact formula gives $0.558774$ to six places and the large-$Q$ estimate gives $0.558710$. Both round to **55.9%**.
+
+In the overdamped case $0<Q<1/2$, write $c=ir$ with $r=\sqrt{1/(4Q^2)-1}$. Then $\mathrm{artanh}(ir)=i\arctan r$, so the real correction to $1/2$ is $\arctan(r)/(2\pi Qr)$. Both quotients $\mathrm{artanh}(c)/c$ and $\arctan(r)/r$ tend to 1 at critical damping.
+
+[Seven worked examples](oscillator-examples.md) use the same integrals for vibration, thermal noise, filters, control and a cantilever measurement.
+
+### How much light does the sensor collect?
+
+In the optical geometry $c=\cos(\theta/2)$. The half-angle identity gives $\mathrm{artanh}(c)=\ln\cot(\theta/4)$. Substituting into $I=\pi QB/2$ gives, for $0<\theta<\pi$,
+
+$$
+I\left(\frac{1}{2\sin(\theta/2)}\right)
+=\frac{\pi}{8\sin(\theta/2)}
++\frac{\ln\cot(\theta/4)}{4\cos(\theta/2)}.
+$$
+
+At $60^\circ$, $\cot(15^\circ)=2+\sqrt3$ recovers $C$. At $180^\circ$ the second term has limit $1/4$, so the total is $\pi/8+1/4$. The [numerical check](../experiments/physical_examples.py) integrates the inverse squared distance directly.
+
+## Where the arithmetic changes
+
+An **algebraic number** is a root of a nonzero polynomial with integer coefficients. A number outside this class is transcendental. The distinction concerns the exact value. An irregular string of decimal digits cannot establish transcendence.
 
 ### Why the area and the share have different exceptions
 
