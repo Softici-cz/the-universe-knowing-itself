@@ -133,7 +133,13 @@ def main(final):
             d["wLocal"] = add(d, "targeted_local", -0.5 * d.Dlocal)
             d["wJoint"] = add(d, "targeted_joint", -0.5 * (d.Dlocal + d.Ddes))
         else:
-            d["wCheck"] = add(d, "targeted_box", -0.5 * (d.Dlocal + d.Ddes))
+            d["wCheck"] = add(d, "joint_from_box_proposal", -0.5 * (d.Dlocal + d.Ddes))
+            if d.in_box.sum() >= 2:
+                d["wBox"] = add(d, "targeted_box", np.where(d.in_box, 0.0, -np.inf))
+                ref = next(r for r in rec if r["case"] == "primary")
+                rec[-1]["mass_vs_primary"] = np.exp(
+                    rec[-1]["logZ_relative_constant"] - ref["logZ_relative_constant"]
+                )
         focused.append(d)
     a = pd.DataFrame(rec)
     print(
