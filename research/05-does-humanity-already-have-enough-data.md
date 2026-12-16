@@ -109,6 +109,41 @@ For a prospective test, choose the survey and its measurement covariance in adva
 
 **Follow-up.** [Note 08](08-which-measurement-would-separate-the-models.md) compares the original weights with weights chosen for each noise level and records a decision rule for new data.
 
+## Two times in the flat model
+
+*Analytic follow-up · 16 December 2026*
+
+Does expansion start accelerating when matter and dark energy have equal densities? In the flat model used for the baseline fit, **acceleration starts earlier**, while the density of matter is still twice the vacuum density.
+
+Assume pressureless matter and a positive cosmological constant, neglecting radiation. Set $a=1$ today and $t=0$ at the Big Bang. The present density parameters are positive and satisfy $\Omega_m+\Omega_\Lambda=1$. Write $H_\Lambda=H_0\sqrt{\Omega_\Lambda}$. The expanding solution of $H^2=(\dot a/a)^2=H_0^2(\Omega_m a^{-3}+\Omega_\Lambda)$ is
+
+$$
+a(t)=\left(\frac{\Omega_m}{\Omega_\Lambda}\right)^{1/3}
+\sinh^{2/3}\left(\frac{3H_\Lambda t}{2}\right).
+$$
+
+Put $u=3H_\Lambda t/2$. Then $\rho_m/\rho_\Lambda=\Omega_m/(\Omega_\Lambda a^3)=1/\sinh^2 u$. Differentiating the expansion equation gives $\ddot a/a=H_\Lambda^2(1-\rho_m/(2\rho_\Lambda))$. Hence $\ddot a=0$ at $\sinh^2 u=1/2$, and the densities become equal at $\sinh u=1$. See [Adler and Overduin, equations (4)–(6)](https://arxiv.org/pdf/gr-qc/0501061#page=4).
+
+$$
+\begin{aligned}
+t_{\mathrm{acc}} &=\frac{2}{3H_\Lambda}\mathrm{arsinh}(1/\sqrt2)
+=\frac{\ln(2+\sqrt3)}{3H_\Lambda},\\
+t_{\mathrm{eq}} &=\frac{2}{3H_\Lambda}\mathrm{arsinh}(1)
+=\frac{2\ln(1+\sqrt2)}{3H_\Lambda}.
+\end{aligned}
+$$
+
+The first line uses $((1+\sqrt3)/\sqrt2)^2=2+\sqrt3$. Taking the ratio cancels the time scale, giving $t_{\mathrm{acc}}/t_{\mathrm{eq}}\approx0.74710538$. Both times are ages measured from the Big Bang.
+
+The same logarithms appear in the [waiting constant τ](constants/C.md) and the [switching constant σ](constants/D.md). Substitution gives
+
+$$
+H_\Lambda t_{\mathrm{acc}}=\frac{2\sqrt3}{3}\left(\tau-\frac{\pi}{4}\right),
+\qquad H_\Lambda t_{\mathrm{eq}}=\frac{2\sqrt2}{45}(13-8\sigma).
+$$
+
+These identities follow from the assumed expansion law alone. They use no BAO measurements and supply no independent evidence for a connection between the games and cosmic expansion. [Check both ages by integrating the expansion equation](../experiments/physical_examples.py).
+
 ## What readers can reproduce
 
 - The [forecast script](../experiments/forecast.py) recomputes every separation and weight from [the supplied means and covariances](../experiments/forecast-moments.json). These are project estimates obtained by reweighting 8,000 sampled parameter vectors per model with the two set-aside measurements.
