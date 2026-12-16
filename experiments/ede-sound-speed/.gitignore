@@ -6,3 +6,8 @@ __pycache__/
 *.npz
 *.npy
 .venv/
+.ruff_cache/
+.cache_des
+.despage
+tmp/
+validation_*.csv
