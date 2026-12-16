@@ -1,0 +1,10 @@
+.src/
+.cache/
+.ruff_cache/
+__pycache__/
+data
+tmp/
+*.log
+*.npy
+*.npz
+.venv/
