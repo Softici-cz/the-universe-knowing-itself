@@ -1,0 +1,10 @@
+data
+points.json
+.solver/
+__pycache__/
+*.npz
+*.npy
+*.log
+.cache/
+tmp/
+.ruff_cache/
