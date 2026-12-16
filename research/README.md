@@ -41,6 +41,7 @@ The [two ages in a flat cosmological model](05-does-humanity-already-have-enough
 | [22 · Can We Ever Run Out of Questions?](22-questions-over-time.md) | What changes when the set of questions grows with time? | Quantifiers, a counterexample and a rare-event limit |
 | [23 · Two Branching Worlds, One View from Inside](23-branching-worlds.md) | Can every pair of lineages agree while survival differs? | Proof, exhaustive enumeration and an interactive figure |
 | [24 · What Can a World Learn from Its Descendants?](24-learning-from-descendants.md) | What can a creator learn from a source it cannot trust? | Controlled comparisons, verification costs and observational equivalence |
+| [25 · When Randomness Depends on the Observer](25-when-randomness-depends-on-the-observer.md) | How can a normal number yield a million correct predictions from 28 digits? | Proofs, six experiments and an offline predictor |
 
 ## Reading the evidence
 
