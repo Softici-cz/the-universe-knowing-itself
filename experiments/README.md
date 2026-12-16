@@ -2,6 +2,15 @@
 
 Run the commands below from the repository root with Python 3.10 or later. The new round scripts regenerate their own output files. Earlier checks have saved examples below. The curve, ordered-event and missing-bit checks use only the standard library.
 
+## Predicting a normal decimal
+
+[Note 25](../research/25-when-randomness-depends-on-the-observer.md) compares fixed and growing memory on $X_{3,7}$. [Download the bilingual experiment](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/normal-digits/observer.html) and open it offline. Try 16, 28 and 44 digits. The [six experiments and literature check](normal-digits/README.md) include all commands and assumptions.
+
+~~~sh
+python3 -B experiments/normal-digits/test_note25.py -v
+node experiments/normal-digits/check-demo.cjs
+~~~
+
 ## Round 11
 
 [One counter](../research/21-one-counter.md) gives three scores with periods 4, 12 and 8. The [rational check](round-11/counter.py) uses only the Python standard library. Clearing denominators leaves a polynomial of degree at most 26 in each case. Testing 27 distinct rational inputs proves its coefficients vanish. The proof of the minimum number of states is in the note.
