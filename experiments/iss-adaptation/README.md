@@ -2,6 +2,8 @@
 
 [Issue #8](https://github.com/Softici-cz/the-universe-knowing-itself/issues/8) · 16 December 2026 · [Reproduce the analysis](#reproduce-the-analysis) · [Numerical results](results.json)
 
+**[Delayed activation and the search for a common threshold](activation/README.md)** · No shared trigger passed all three forecast tests. An apparent day-52 onset on the ISS can be explained by the sampling schedule and model settings alone.
+
 **[One to four competing responses](responses/README.md)** · Opposing terms improved the fit to previous measurements but missed the main forecast criterion. The follow-up tests five additional Skylab windows and derives a bound on how many turns an exponential model can make.
 
 **[Independent check on Skylab, days 13–14](skylab/README.md)** · The ISS shape transferred poorly to 15 plasma chemistry and hormone markers when only the first two visits were available. The follow-up separates early forecasts from reconstruction with later samples. Direct validation on another plasma RNA cohort remains open.
