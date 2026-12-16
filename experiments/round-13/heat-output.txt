@@ -1,0 +1,23 @@
+
+Ages in units of 1/H_Lambda
+  eps=0.00000   acc=0.438985966   equal=0.587582391   R=0.747105380
+  eps=0.00010   acc=0.438754864   equal=0.587511694   R=0.746801924
+  eps=0.00100   acc=0.436660092   equal=0.586876607   R=0.744040719
+  eps=0.01000   acc=0.413896205   equal=0.580640452   R=0.712827024
+  eps=0.02000   acc=0.382071945   equal=0.573943729   R=0.665695826
+  eps=0.03000   acc=0.324318358   equal=0.567474260   R=0.571512016
+
+Two gases, 20 models. Maximum error in bit integral 1.38e-12
+Unequal-capacity formula checked at four heat capacity shares.
+Feedback, max Friedmann constraint error 2.09e-13
+
+Two histories, 1,000,000 trials per history, seed 20261216
+  A   dS/C_V=0.076961041   P(random)=0.63151720   estimate=0.0754884   SE=0.0014957   readings=5.33432
+  B   dS/C_V=0.158605030   P(random)=0.66096405   estimate=0.1586943   SE=0.0014741   readings=5.33344
+
+32 matched endpoints. Design seed 413, sampling seed 414. 50000 trials per history.
+  range=0.1303134..0.1582263  endpoint oracle RMSE=0.0080402
+  bit and run RMSE=0.0065040  10% flips ignored, asymptotic RMSE=0.0268035
+  common heating shifts the gas entropy change by 0.5545177 with the same bits
+
+Blind order, comparisons per snapshot: 19 -> 0.94640955, 20 -> 0.95088255

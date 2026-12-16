@@ -102,4 +102,4 @@ The observer's representation matters too. In the first million places, the same
 
 We offer the explicit recovery bounds, a reproducible prediction task and its failure cases. The [literature and search record](../experiments/normal-digits/README.md#priority-check) leaves priority for this exact series and observer open. Everything here concerns symbolic observations of specified mathematical systems. A claim about physical randomness would require independent measurements.
 
-[Code and checks](../experiments/normal-digits/README.md) · [Research index](README.md) · [CC BY-SA 4.0](../LICENSE)
+[Previous · Learning from descendants](24-learning-from-descendants.md) · [Code and checks](../experiments/normal-digits/README.md) · [Next · One bit and the arrow of time](26-arrow-of-time.md) · [Research index](README.md) · [CC BY-SA 4.0](../LICENSE)

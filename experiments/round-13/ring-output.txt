@@ -1,0 +1,17 @@
+Three states. Fixed probe: accuracy 0.5 and path KL 0 for all eight maps.
+ steps   moving acc.   full acc.    moving KL    full KL    KL/step
+     1    0.66666667  0.75000000    0.287826   0.549306  0.2878265
+     2    0.75000000  0.75000000    0.732408   1.098612  0.3662041
+     4    0.84375000  0.84375000    1.751396   2.197225  0.4378490
+     5    0.87011719  0.89648438    2.284154   2.746531  0.4568307
+     9    0.93665314  0.95107269    4.458000   4.943755  0.4953334
+    12    0.96080589  0.96567249    6.102056   6.591674  0.5085047
+12 steps, 10% wrong probe direction per film: 0.86864471
+12 steps, 10% independent bit errors:         0.83949838
+Reversing the moving bit tape alone preserves each law.
+Word 00100 allows exactly 2, 3 or 4 minus steps.
+Endpoint reconstruction passed on rings of size 3..9, up to 12/8 steps.
+Longer three-state records. KL is in nats.
+n=24  acc=0.9947611974  full acc=0.9953531513  KL/step=0.5288280  full/step=0.5493061  total loss=0.4914761
+n=48  acc=0.9998779492  full acc=0.9998909938  KL/step=0.5390664  full/step=0.5493061  total loss=0.4915077
+n=96  acc=0.9999999114  full acc=0.9999999205  KL/step=0.5441863  full/step=0.5493061  total loss=0.4915077
