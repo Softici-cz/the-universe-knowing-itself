@@ -152,7 +152,17 @@ def verify():
         a = p[p.family == family].set_index("mode")
         assert sorted(a.index) == sorted(modes)
         for k, r0 in a.iterrows():
-            d0 = c[(c.kind.isin(subset)) & (c["mode"] == k)]
+            allowed = {
+                "free": modes,
+                "high": ["high", "pair"],
+                "box": ["box", "pair"],
+                "pair": ["pair"],
+            }[k]
+            d0 = c[(c.kind.isin(subset)) & c["mode"].isin(allowed)]
+            assert (
+                r0.gap >= -1.0e-9
+                and c.loc[c.tag == r0.tag, "mode"].iloc[0] == r0.source_mode
+            )
             assert abs(r0.D - d0.D.min()) < 1.0e-8
             assert abs(r0.D - a.loc["free", "D"] - r0.gap) < 1.0e-8
     for _, row in f.iterrows():

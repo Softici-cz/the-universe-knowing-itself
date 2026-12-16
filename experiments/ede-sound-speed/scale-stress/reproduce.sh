@@ -21,6 +21,7 @@ python alternate.py pair:lift pair:polish free:other free:polish pair:opposite h
 python release.py
 python transfer.py
 python matched.py lift_both_pair
+python confirm.py
 python boundary.py
 python validate.py merge
 EDE_WORKERS=1 python validate.py hold

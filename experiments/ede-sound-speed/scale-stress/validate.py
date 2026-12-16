@@ -88,12 +88,21 @@ def merge():
         for mode in modes:
             if not ((df.kind == kind) & (df["mode"] == mode)).any():
                 continue
+            # A restricted point also belongs to each less constrained problem.
+            feasible = {
+                "free": modes,
+                "high": ["high", "pair"],
+                "box": ["box", "pair"],
+                "pair": ["pair"],
+            }[mode]
             u = (
-                df.loc[df.kind.isin(subset) & (df["mode"] == mode)]
+                df.loc[df.kind.isin(subset) & df["mode"].isin(feasible)]
                 .sort_values("D")
                 .iloc[0]
                 .copy()
             )
+            u["source_mode"] = u["mode"]
+            u["mode"] = mode
             u["family"] = kind
             out.append(u)
     best = pd.DataFrame(out)
@@ -144,13 +153,13 @@ def held():
     tags = []
     for _, t in d.iterrows():
         if t.tag.startswith("previous"):
-            base = oldact.loc["v_" + t["mode"]]
+            oldrow = oldact.loc["v_" + t.get("source_mode", t["mode"])]
             pd.DataFrame(
                 [
                     dict(
                         tag=t.tag,
                         **{
-                            j: base[j]
+                            j: oldrow[j]
                             for j in (
                                 "chiACT",
                                 "Pact",
