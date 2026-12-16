@@ -4,7 +4,7 @@ Run from the repository root. Earlier rounds use Python 3.10 or later unless oth
 
 ## Round 13
 
-[Research note 25](../research/25-arrow-of-time.md) · [Expansion and BAO](../research/arrow-of-time-cosmology.md) · [Physical scope and experimental rates](../research/arrow-of-time-physics.md) · [Download One Bit and the Arrow of Time](https://github.com/Softici-cz/the-universe-knowing-itself/raw/c89ac9f4f7e4bb6a4fa39b6f9ef2f221b875639f/experiments/round-13/arrow-of-time.html) · [HTML source](round-13/arrow-of-time.html)
+[Research note 26](../research/26-arrow-of-time.md) · [Expansion and BAO](../research/arrow-of-time-cosmology.md) · [Physical scope and experimental rates](../research/arrow-of-time-physics.md) · [Download One Bit and the Arrow of Time](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-13/arrow-of-time.html) · [HTML source](round-13/arrow-of-time.html)
 
 Open the downloaded HTML file in a browser. It works offline in English and Czech. Use the same film to compare a fixed probe with a moving one. Switch the reversal from the original film to the saved bits. The probability for the displayed record and the best accuracy over all records answer different questions.
 
@@ -38,6 +38,15 @@ For the last check, put the two unmodified files from [Fit the public BAO data](
 
 ~~~sh
 python3 -B experiments/round-13/background.py bao-inputs
+~~~
+
+## Predicting a normal decimal
+
+[Note 25](../research/25-when-randomness-depends-on-the-observer.md) compares fixed and growing memory on $X_{3,7}$. [Download the bilingual experiment](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/normal-digits/observer.html) and open it offline. Try 16, 28 and 44 digits. The [six experiments and literature check](normal-digits/README.md) include all commands and assumptions.
+
+~~~sh
+python3 -B experiments/normal-digits/test_note25.py -v
+node experiments/normal-digits/check-demo.cjs
 ~~~
 
 ## Round 11

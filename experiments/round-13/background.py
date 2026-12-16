@@ -1,4 +1,4 @@
-"""Note 25. Retrospective shape fits using the pinned DESI files from note 05."""
+"""Note 26. Retrospective shape fits using the pinned DESI files from note 05."""
 from argparse import ArgumentParser
 from io import BytesIO
 from math import asinh, sqrt

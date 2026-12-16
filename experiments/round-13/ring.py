@@ -1,4 +1,4 @@
-"""Note 25. Exact finite path laws of biased walks, using integer weights."""
+"""Note 26. Exact finite path laws of biased walks, using integer weights."""
 from collections import Counter, defaultdict
 from itertools import product
 from math import comb, fsum, gcd, isclose, log

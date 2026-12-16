@@ -1,6 +1,6 @@
 # Does the observer determine the arrow of time?
 
-*Physical scope of [research note 25](25-arrow-of-time.md) · Round 13 · 16 December 2026*
+*Physical scope of [research note 26](26-arrow-of-time.md) · Round 13 · 16 December 2026*
 
 Two analysts can start with the **same measurements**, save equally long records and disagree about whether there is evidence of time asymmetry. This is possible even if neither analyst touches the apparatus. It concerns what their records can reveal. It gives the analysts no control over how much heat the apparatus dissipated.
 
@@ -54,7 +54,7 @@ These results build on [Seifert's stochastic thermodynamics](https://arxiv.org/a
 
 The state of an equilibrium two-state system is redrawn independently at each tick with probabilities 0.9 and 0.1. It satisfies detailed balance. Ask “state 0?” at tick zero and “state 1?” at tick one. The two bits have probabilities 0.9 and 0.1 of being one. Playing the tape backwards exchanges them, so the two tapes can be classified with **90%** accuracy. Reversing the original two states and asking the same questions in the same order gives **50%**.
 
-The first classifier detects the order of the questions. To replace recording the reversed path by reversing an existing record, one needs the two operations to agree in law. A sufficient condition for a deterministic observation is $K(\Theta X)=\Theta_Y K(X)$. [Dieball and Godec](https://arxiv.org/abs/2412.02675) discuss the pitfalls. The rotating probe in note 25 gives the opposite failure, where reversing the tape hides a real signal.
+The first classifier detects the order of the questions. To replace recording the reversed path by reversing an existing record, one needs the two operations to agree in law. A sufficient condition for a deterministic observation is $K(\Theta X)=\Theta_Y K(X)$. [Dieball and Godec](https://arxiv.org/abs/2412.02675) discuss the pitfalls. The rotating probe in note 26 gives the opposite failure, where reversing the tape hides a real signal.
 
 ## One jump in an electronic double dot
 
@@ -107,7 +107,7 @@ These are sensitivity bounds for the published aggregate counts. They do not add
 
 ## What changes when a clock takes the pictures?
 
-A jump-triggered camera in note 25 always sees the particle move exactly once between frames. A clock-triggered camera can see no jump, one jump or many. The distinction matters even with perfect optics. See also [Stroboscopic measurements in Markov networks](https://arxiv.org/abs/2412.15642) for the separate task of fitting a generator from a sampled transition matrix. Knowing a generator can predict dissipation even when individual movies carry very little directional evidence.
+A jump-triggered camera in note 26 always sees the particle move exactly once between frames. A clock-triggered camera can see no jump, one jump or many. The distinction matters even with perfect optics. See also [Stroboscopic measurements in Markov networks](https://arxiv.org/abs/2412.15642) for the separate task of fitting a generator from a sampled transition matrix. Knowing a generator can predict dissipation even when individual movies carry very little directional evidence.
 
 ### A bound for adaptive questions
 
@@ -219,7 +219,7 @@ The two outputs are complex conjugates in this basis. They have identical joint 
 
 ## Does the thermodynamic arrow have to follow expansion?
 
-Take the same two internally equilibrated gases as in [note 25](25-arrow-of-time.md). Fix one orientation of proper time, including through contraction, and let ordinary internal heat transfer act with $\gamma>0$. The first law gives
+Take the same two internally equilibrated gases as in [note 26](26-arrow-of-time.md). Fix one orientation of proper time, including through contraction, and let ordinary internal heat transfer act with $\gamma>0$. The first law gives
 
 $$
 \dot S_{\mathrm{gas}}=C_V\gamma\frac{(T_1-T_2)^2}{T_1T_2}>0
@@ -230,4 +230,4 @@ There is no sign of $H$ in this source. In a contracting interval $H<0$ it yield
 
 **Conclusion.** The observer can lose evidence, sometimes all of it. A common passive record cannot manufacture a difference between two identical path laws. The amount of evidence retained depends on the dynamics, the observation schedule and the stored correlations. These results establish no universal equivalence between the direction of heat flow, a quantum phase, psychological time and cosmic expansion.
 
-[Research note 25](25-arrow-of-time.md) · [Sampling checks](../experiments/round-13/sampling.py) · [Experimental rate analysis](../experiments/round-13/double_dot.py) · [Reproduction and outputs](../experiments/README.md#round-13) · [CC BY-SA 4.0](../LICENSE)
+[Research note 26](26-arrow-of-time.md) · [Sampling checks](../experiments/round-13/sampling.py) · [Experimental rate analysis](../experiments/round-13/double_dot.py) · [Reproduction and outputs](../experiments/README.md#round-13) · [CC BY-SA 4.0](../LICENSE)

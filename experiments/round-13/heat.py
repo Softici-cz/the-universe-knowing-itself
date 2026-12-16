@@ -1,4 +1,4 @@
-"""Note 25. Two gases, blinded order, matched endpoints and consistency checks."""
+"""Note 26. Two gases, blinded order, matched endpoints and consistency checks."""
 from fractions import Fraction as F
 from math import acosh, asinh, cosh, log, pi, sinh, sqrt
 

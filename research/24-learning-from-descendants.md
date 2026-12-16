@@ -58,4 +58,4 @@ Whether a simulated subject could have experiences of genuine value is a further
 
 **What could a descendant discover that its creator could verify but would never have thought to ask?**
 
-[Previous · Branching worlds](23-branching-worlds.md) · [Reproduce the experiments](../experiments/README.md#round-12) · [Next · One bit and the arrow of time](25-arrow-of-time.md) · [Research index](README.md) · [CC BY-SA 4.0](../LICENSE)
+[Previous · Branching worlds](23-branching-worlds.md) · [Reproduce the experiments](../experiments/README.md#round-12) · [Next · When randomness depends on the observer](25-when-randomness-depends-on-the-observer.md) · [Research index](README.md) · [CC BY-SA 4.0](../LICENSE)

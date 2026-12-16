@@ -1,4 +1,4 @@
-"""Note 25. Minimum duration of a movie under one binary state question per frame."""
+"""Note 26. Minimum duration of a movie under one binary state question per frame."""
 from fractions import Fraction
 from functools import cache
 from itertools import product

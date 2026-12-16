@@ -1,12 +1,12 @@
 # Can an Observer Discover the Arrow of Time with One Bit?
 
-*The Universe Knowing Itself · Research note 25 · Round 13 · 16 December 2026*
+*The Universe Knowing Itself · Research note 26 · Round 13 · 16 December 2026*
 
 A particle moves around three sites on a ring. You are given a film that may have been reversed. You can save one yes-or-no answer per frame. Watching one site forever gives exactly a coin flip's chance of choosing the right direction. Watching sites 0, 1, 2 in turn gives **96.08%** after twelve steps. In twelve steps both observers save thirteen bits, including the first frame.
 
 There is a catch. Run the second observer's saved bits backwards and even that observer cannot detect the reversal. It matters whether we reverse the film **before or after** choosing what to record.
 
-[Try the offline experiment](https://github.com/Softici-cz/the-universe-knowing-itself/raw/c89ac9f4f7e4bb6a4fa39b6f9ef2f221b875639f/experiments/round-13/arrow-of-time.html) · [English / Česky source](../experiments/round-13/arrow-of-time.html) · [Reproduce the results](../experiments/README.md#round-13) · [Expansion and BAO](arrow-of-time-cosmology.md) · [Physical scope and measured rates](arrow-of-time-physics.md)
+[Try the offline experiment](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-13/arrow-of-time.html) · [English / Česky source](../experiments/round-13/arrow-of-time.html) · [Reproduce the results](../experiments/README.md#round-13) · [Expansion and BAO](arrow-of-time-cosmology.md) · [Physical scope and measured rates](arrow-of-time-physics.md)
 
 Here a bit means a yes-or-no answer. We count how often we ask, what reference we need and what we save. A single final decision can conceal considerable work.
 
@@ -287,4 +287,4 @@ One observer saw an entropy increase without an absolute temperature. Another id
 
 The observable arrow can disappear when an archive forgets a reference or a correlation. This does not make microscopic laws, the universe's initial conditions or subjective experience consequences of the archive. A question remains open for our experiment. With independent read errors, which sequence of sites gives the largest evidence rate at one bit per frame? The proof for a perfect probe relied on counting every excursion.
 
-[Previous · Learning from descendants](24-learning-from-descendants.md) · [Calculations and data](arrow-of-time-cosmology.md) · [Reproduce round 13](../experiments/README.md#round-13) · [Research index](README.md) · [CC BY-SA 4.0](../LICENSE)
+[Previous · When randomness depends on the observer](25-when-randomness-depends-on-the-observer.md) · [Calculations and data](arrow-of-time-cosmology.md) · [Reproduce round 13](../experiments/README.md#round-13) · [Research index](README.md) · [CC BY-SA 4.0](../LICENSE)

@@ -1,12 +1,12 @@
 # Two arrows, one expansion history
 
-*The Universe Knowing Itself · Companion to [research note 25](25-arrow-of-time.md) · 16 December 2026*
+*The Universe Knowing Itself · Companion to [research note 26](26-arrow-of-time.md) · 16 December 2026*
 
 Two branches of a time-symmetric model can give identical temperature and distance measurements at the same age since a bounce. Can we tell there were two? The calculations below separate an entropy measurement, a proposed geometry and a retrospective check of that geometry. Only the last uses astronomical data.
 
 ## Which part of the arrow was assumed?
 
-In a flat FLRW metric take $a(-t)=a(t)$, $a_b=a(0)>0$, $\dot a(t)>0$ for $t>0$. Use $u=|t|$, $N=\ln(a/a_b)$, $h=dN/du$, $H=dN/dt$. A dot refers to the signed coordinate $t$ and a prime to $u$. In the two-gas model of note 25, put the same temperatures and the same outward heat law on both branches. Then $H$ and $\dot S$ are odd, and $H\dot S\ge0$. If there is no exchange, the entropy of the gases in a comoving volume stays constant even during expansion.
+In a flat FLRW metric take $a(-t)=a(t)$, $a_b=a(0)>0$, $\dot a(t)>0$ for $t>0$. Use $u=|t|$, $N=\ln(a/a_b)$, $h=dN/du$, $H=dN/dt$. A dot refers to the signed coordinate $t$ and a prime to $u$. In the two-gas model of note 26, put the same temperatures and the same outward heat law on both branches. Then $H$ and $\dot S$ are odd, and $H\dot S\ge0$. If there is no exchange, the entropy of the gases in a comoving volume stays constant even during expansion.
 
 In a single increasing coordinate $t$, the exchange coefficient is $\mathrm{sgn}(t)\gamma(|t|)$. Ordinary forward relaxation imposed on the entire signed axis would give a different model. There is no continuous future-pointing timelike direction pointing outwards on both sides through the minimum. Equal gas temperatures alone do not explain a low gravitational entropy or the psychological arrow. The [open quantum system calculation by Guff, Shastry and Rocco](https://doi.org/10.1038/s41598-025-87323-x) and [two-sided statistical models](https://arxiv.org/abs/1602.05601) motivate the question. Neither establishes this cosmology.
 
@@ -38,7 +38,7 @@ $$
 \left[c\ln\frac{c}{r_L}+(1-c)\ln\frac{1-c}{1-r_L}\right].
 $$
 
-The bracket is a Bernoulli relative entropy. It is also the extra entropy per total heat capacity that final equilibration at fixed volume and energy would produce. The waiting-time score in [note 25](25-arrow-of-time.md) uses equal capacities.
+The bracket is a Bernoulli relative entropy. It is also the extra entropy per total heat capacity that final equilibration at fixed volume and energy would produce. The waiting-time score in [note 26](26-arrow-of-time.md) uses equal capacities.
 
 ## A geometry with a solvable limit
 
@@ -132,4 +132,4 @@ This caps the direct fractional shift in $H(2.33)$ relative to $B=0$ at $1.78\ti
 
 Even exact distances on one branch cannot identify another branch if the two explanations agree on all observations available here. As in [note 16](16-memory-or-a-common-source.md), a causal claim would require a separately observable trace. We have identified no such trace.
 
-[Note 25](25-arrow-of-time.md) · [Instructions and reference outputs](../experiments/README.md#round-13) · [Research index](README.md) · [CC BY-SA 4.0](../LICENSE)
+[Note 26](26-arrow-of-time.md) · [Instructions and reference outputs](../experiments/README.md#round-13) · [Research index](README.md) · [CC BY-SA 4.0](../LICENSE)

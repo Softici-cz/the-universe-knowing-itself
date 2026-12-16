@@ -1,4 +1,4 @@
-"""Note 25. Distinguish opposite mixing angles with two different one-bit probes."""
+"""Note 26. Distinguish opposite mixing angles with two different one-bit probes."""
 from fractions import Fraction as F
 from math import asin, comb, log, pi, sin, sqrt
 

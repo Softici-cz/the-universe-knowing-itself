@@ -1,4 +1,4 @@
-"""Research note 25. Sampling and irreversibility. All logarithms are natural."""
+"""Research note 26. Sampling and irreversibility. All logarithms are natural."""
 from itertools import product
 from math import asin, exp, log, pi, sin
 
