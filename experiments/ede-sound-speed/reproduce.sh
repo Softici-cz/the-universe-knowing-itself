@@ -23,4 +23,6 @@ python summarize.py final
 python descheck.py
 python act.py
 python traces.py
+python audit.py
 python report.py
+python note.py
