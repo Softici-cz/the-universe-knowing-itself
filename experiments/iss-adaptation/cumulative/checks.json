@@ -1,0 +1,482 @@
+{
+  "equivalent_calibration_cut": {
+    "open": 1.3869003981543377,
+    "closed": 1.5395422534486791
+  },
+  "RNA_calendar": {
+    "scenarios": 27,
+    "range_of_minima": [
+      23.424386339374255,
+      54.31501146755636
+    ],
+    "all_RNA_above_calibrated_cut": 27,
+    "possible_to_split_all_tests": 9,
+    "possible_to_increase_everywhere": 0
+  },
+  "chemistry_hold": {
+    "by_group": {
+      "iRED": {
+        "hold": 0.1253798702487447,
+        "mean2": 0.09418572255338911,
+        "last": 0.11029821616209506
+      },
+      "ARED": {
+        "hold": 0.1467778241389974,
+        "mean2": 0.1887351753297191,
+        "last": 0.16697166671571165
+      }
+    },
+    "omit_marker": {
+      "BSAP": {
+        "hold": 0.12602795678993153,
+        "mean2": 0.11833458958775431,
+        "last": 0.12777722049380133
+      },
+      "ALP": {
+        "hold": 0.1296620375075735,
+        "mean2": 0.131840898465192,
+        "last": 0.12999759284894286
+      },
+      "OC": {
+        "hold": 0.1300775663549962,
+        "mean2": 0.13224742861533914,
+        "last": 0.1359473641228453
+      },
+      "1_25_OH2D": {
+        "hold": 0.13462049773870657,
+        "mean2": 0.155136225783017,
+        "last": 0.13787987278746885
+      },
+      "25_OHD": {
+        "hold": 0.13633921874192517,
+        "mean2": 0.14572636829613822,
+        "last": 0.13812102448165875
+      },
+      "Ca": {
+        "hold": 0.15974580603009333,
+        "mean2": 0.16547718290188385,
+        "last": 0.16208657389870298
+      }
+    },
+    "omit_day": {
+      "60.0": {
+        "hold": 0.12559004684070899,
+        "mean2": 0.15527255128140685,
+        "last": 0.12718556272206963
+      },
+      "120.0": {
+        "hold": 0.15071831722649476,
+        "mean2": 0.13157899103987106,
+        "last": 0.14442740857688627
+      },
+      "180.0": {
+        "hold": 0.13192817751440944,
+        "mean2": 0.13752980450338434,
+        "last": 0.14429185301775413
+      }
+    }
+  },
+  "all_tests": {
+    "area": {
+      "partitions": 95,
+      "both_groups_everywhere": 0,
+      "higher_rate_everywhere": 0
+    },
+    "magnitude": {
+      "partitions": 88,
+      "both_groups_everywhere": 0,
+      "higher_rate_everywhere": 0
+    }
+  },
+  "excluding_three_RNA_panels": {
+    "area": {
+      "partitions": 92,
+      "both_groups_everywhere": 69,
+      "higher_rate_everywhere": 18
+    },
+    "magnitude": {
+      "partitions": 85,
+      "both_groups_everywhere": 69,
+      "higher_rate_everywhere": 69
+    }
+  },
+  "memory_profiles": [
+    {
+      "tau_days": 0.25,
+      "threshold": 0.04419417382415922,
+      "low": 0.22727272727272727,
+      "high": 0.7,
+      "brier": 0.17830853994490362,
+      "scores": {
+        "calibration": 0.17830853994490362,
+        "later_skylab": 0.20995592286501377,
+        "iss_rna": 0.2233333333333333,
+        "iss_bone": 0.20898989898989895,
+        "iss_cytokines": 0.2628044077134986,
+        "cytokines_alt": 0.26408264462809916
+      }
+    },
+    {
+      "tau_days": 0.5,
+      "threshold": 0.08838834764831845,
+      "low": 0.2222222222222222,
+      "high": 0.7368421052631579,
+      "brier": 0.1699246491798046,
+      "scores": {
+        "calibration": 0.1699246491798046,
+        "later_skylab": 0.23027484240165066,
+        "iss_rna": 0.2271468144044321,
+        "iss_bone": 0.21321755221929636,
+        "iss_cytokines": 0.2746748287222279,
+        "cytokines_alt": 0.2753371407726594
+      }
+    },
+    {
+      "tau_days": 1.0,
+      "threshold": 0.08838834764831845,
+      "low": 0.18181818181818182,
+      "high": 0.5806451612903226,
+      "brier": 0.1873665230490507,
+      "scores": {
+        "calibration": 0.1873665230490507,
+        "later_skylab": 0.23707742451475305,
+        "iss_rna": 0.2296219216094346,
+        "iss_bone": 0.21340856297341018,
+        "iss_cytokines": 0.22671086993289247,
+        "cytokines_alt": 0.22765026100566735
+      }
+    },
+    {
+      "tau_days": 2.0,
+      "threshold": 0.25,
+      "low": 0.21951219512195122,
+      "high": 0.6521739130434783,
+      "brier": 0.1839686821876287,
+      "scores": {
+        "calibration": 0.1839686821876287,
+        "later_skylab": 0.2340966366000974,
+        "iss_rna": 0.22243226212980463,
+        "iss_bone": 0.2199176246223249,
+        "iss_cytokines": 0.2505629281937155,
+        "cytokines_alt": 0.25298950762572314
+      }
+    },
+    {
+      "tau_days": 5.0,
+      "threshold": 0.1767766952966369,
+      "low": 0.14285714285714285,
+      "high": 0.4883720930232558,
+      "brier": 0.20100403601137587,
+      "scores": {
+        "calibration": 0.20100403601137587,
+        "later_skylab": 0.2647984017836447,
+        "iss_rna": 0.2540111772129079,
+        "iss_bone": 0.20449706834239012,
+        "iss_cytokines": 0.24858482062376056,
+        "cytokines_alt": 0.2420900431562565
+      }
+    },
+    {
+      "tau_days": 10.0,
+      "threshold": 0.3535533905932738,
+      "low": 0.16,
+      "high": 0.5128205128205128,
+      "brier": 0.1978676835415297,
+      "scores": {
+        "calibration": 0.1978676835415297,
+        "later_skylab": 0.26811988603988607,
+        "iss_rna": 0.24589086127547666,
+        "iss_bone": 0.21416147271531888,
+        "iss_cytokines": 0.2518737672583827,
+        "cytokines_alt": 0.2431062371246987
+      }
+    },
+    {
+      "tau_days": 20.0,
+      "threshold": 0.5,
+      "low": 0.18518518518518517,
+      "high": 0.5135135135135135,
+      "brier": 0.20197892253280975,
+      "scores": {
+        "calibration": 0.20197892253280975,
+        "later_skylab": 0.259480367922143,
+        "iss_rna": 0.24567811054297542,
+        "iss_bone": 0.2157026061764133,
+        "iss_cytokines": 0.2519844168492817,
+        "cytokines_alt": 0.2510835159483808
+      }
+    },
+    {
+      "tau_days": 40.0,
+      "threshold": 0.3535533905932738,
+      "low": 0.15789473684210525,
+      "high": 0.4666666666666667,
+      "brier": 0.20816702575151333,
+      "scores": {
+        "calibration": 0.20816702575151333,
+        "later_skylab": 0.24444444444444446,
+        "iss_rna": 0.2622222222222222,
+        "iss_bone": 0.21506754214972132,
+        "iss_cytokines": 0.24666666666666667,
+        "cytokines_alt": 0.24888888888888888
+      }
+    },
+    {
+      "tau_days": 80.0,
+      "threshold": 1.4142135623730951,
+      "low": 0.23529411764705882,
+      "high": 0.5333333333333333,
+      "brier": 0.20736588491605795,
+      "scores": {
+        "calibration": 0.20736588491605795,
+        "later_skylab": 0.28380264001025246,
+        "iss_rna": 0.24,
+        "iss_bone": 0.2425789226365928,
+        "iss_cytokines": 0.26778879917980264,
+        "cytokines_alt": 0.2579305395360759
+      }
+    },
+    {
+      "tau_days": 160.0,
+      "threshold": 1.4142135623730951,
+      "low": 0.23529411764705882,
+      "high": 0.5333333333333333,
+      "brier": 0.20736588491605795,
+      "scores": {
+        "calibration": 0.20736588491605795,
+        "later_skylab": 0.28380264001025246,
+        "iss_rna": 0.24,
+        "iss_bone": 0.2425789226365928,
+        "iss_cytokines": 0.26778879917980264,
+        "cytokines_alt": 0.2655665769575804
+      }
+    }
+  ],
+  "selected_tau_days": 0.5,
+  "calibration": {
+    "area_range": [
+      0.028706534003449767,
+      18.906816442353108
+    ],
+    "fading_differs_from_magnitude": 4,
+    "permuted_area": {
+      "orders_per_target": [
+        1,
+        2,
+        6,
+        24
+      ],
+      "mean_flip_fraction": 0.019444444444444445,
+      "mean_Brier": 0.21296954162928788
+    },
+    "within_visit": {
+      "area": {
+        "pairs": 176,
+        "concordance": 0.6761363636363636
+      },
+      "magnitude": {
+        "pairs": 176,
+        "concordance": 0.8238636363636364
+      },
+      "fading": {
+        "pairs": 176,
+        "concordance": 0.8238636363636364
+      }
+    },
+    "fading_counts": {
+      "high": 17,
+      "high_closer": 13,
+      "low": 43,
+      "low_closer": 9
+    },
+    "magnitude_gain_over_pooled": 0.044556230583823464,
+    "mean_gain_after_reordering": 0.018826265430462192
+  },
+  "later_skylab": {
+    "area_range": [
+      0.6481166692921986,
+      35.40008403499793
+    ],
+    "fading_differs_from_magnitude": 2,
+    "permuted_area": {
+      "orders_per_target": [
+        120,
+        720
+      ],
+      "mean_flip_fraction": 0.03351851851851852,
+      "mean_Brier": 0.2913962550016375
+    },
+    "within_visit": {
+      "area": {
+        "pairs": 106,
+        "concordance": 0.5377358490566038
+      },
+      "magnitude": {
+        "pairs": 106,
+        "concordance": 0.6698113207547169
+      },
+      "fading": {
+        "pairs": 106,
+        "concordance": 0.6509433962264151
+      }
+    },
+    "fading_counts": {
+      "high": 10,
+      "high_closer": 6,
+      "low": 20,
+      "low_closer": 6
+    },
+    "magnitude_gain_over_pooled": 0.01577492881901249,
+    "mean_gain_after_reordering": 0.016658016675245465
+  },
+  "iss_rna": {
+    "area_range": [
+      38.869698903465306,
+      180.4132168101459
+    ],
+    "fading_differs_from_magnitude": 0,
+    "permuted_area": {
+      "orders_per_target": [
+        2
+      ],
+      "mean_flip_fraction": 0.0,
+      "mean_Brier": 0.24000000000000002
+    },
+    "within_visit": {
+      "area": {
+        "pairs": 2,
+        "concordance": 0.0
+      },
+      "magnitude": {
+        "pairs": 2,
+        "concordance": 0.0
+      },
+      "fading": {
+        "pairs": 2,
+        "concordance": 0.0
+      }
+    },
+    "fading_counts": {
+      "high": 3,
+      "high_closer": 2,
+      "low": 0,
+      "low_closer": 0
+    },
+    "magnitude_gain_over_pooled": 0.08589998403719692,
+    "mean_gain_after_reordering": 0.01035194940032282
+  },
+  "iss_bone": {
+    "area_range": [
+      0.0,
+      55.85420275096955
+    ],
+    "fading_differs_from_magnitude": 0,
+    "permuted_area": {
+      "orders_per_target": [
+        1,
+        2,
+        6
+      ],
+      "mean_flip_fraction": 0.013888888888888888,
+      "mean_Brier": 0.245760604895553
+    },
+    "within_visit": {
+      "area": {
+        "pairs": 89,
+        "concordance": 0.7303370786516854
+      },
+      "magnitude": {
+        "pairs": 89,
+        "concordance": 0.7528089887640449
+      },
+      "fading": {
+        "pairs": 89,
+        "concordance": 0.7640449438202247
+      }
+    },
+    "fading_counts": {
+      "high": 14,
+      "high_closer": 8,
+      "low": 22,
+      "low_closer": 5
+    },
+    "magnitude_gain_over_pooled": 0.02073473798694389,
+    "mean_gain_after_reordering": 0.05217876522358611
+  },
+  "iss_cytokines": {
+    "area_range": [
+      1.4176986341966744,
+      334.82990443218387
+    ],
+    "fading_differs_from_magnitude": 0,
+    "permuted_area": {
+      "orders_per_target": [
+        1,
+        2,
+        6
+      ],
+      "mean_flip_fraction": 0.0,
+      "mean_Brier": 0.2555555555555556
+    },
+    "within_visit": {
+      "area": {
+        "pairs": 69,
+        "concordance": 0.6231884057971014
+      },
+      "magnitude": {
+        "pairs": 69,
+        "concordance": 0.6521739130434783
+      },
+      "fading": {
+        "pairs": 69,
+        "concordance": 0.6521739130434783
+      }
+    },
+    "fading_counts": {
+      "high": 22,
+      "high_closer": 11,
+      "low": 8,
+      "low_closer": 2
+    },
+    "magnitude_gain_over_pooled": -0.014980054064718862,
+    "mean_gain_after_reordering": 0.032795523266905116
+  },
+  "cytokines_alt": {
+    "area_range": [
+      0.8932736667685921,
+      216.6578898962337
+    ],
+    "fading_differs_from_magnitude": 1,
+    "permuted_area": {
+      "orders_per_target": [
+        1,
+        2,
+        6
+      ],
+      "mean_flip_fraction": 0.0,
+      "mean_Brier": 0.26556657695758046
+    },
+    "within_visit": {
+      "area": {
+        "pairs": 70,
+        "concordance": 0.5714285714285714
+      },
+      "magnitude": {
+        "pairs": 70,
+        "concordance": 0.6142857142857143
+      },
+      "fading": {
+        "pairs": 70,
+        "concordance": 0.6142857142857143
+      }
+    },
+    "fading_counts": {
+      "high": 23,
+      "high_closer": 12,
+      "low": 7,
+      "low_closer": 2
+    },
+    "magnitude_gain_over_pooled": -0.022689960264673126,
+    "mean_gain_after_reordering": 0.023434635674310488
+  }
+}
