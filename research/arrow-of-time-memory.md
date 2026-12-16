@@ -10,6 +10,8 @@ No fixed finite budget works for arbitrarily weak currents under those rules. Th
 
 [What is counted](#what-is-counted) · [Experimental checks](#from-heat-exchanges-to-a-decision) · [Exact bound](#the-minimum-for-three-decisions) · [Deterministic proof](#without-an-auxiliary-coin) · [Related work](#related-work-and-scope-of-the-proof) · [Run the experiments](../experiments/README.md#round-13)
 
+The [cross-system study](arrow-of-time-capacity.md) extends the bound to general independent records, including drift and rotational motion. It shows how waiting for rare events changes the memory requirement and why mean entropy production alone cannot predict it.
+
 ## What is counted?
 
 Let $p$ be the chance of a positive sign. The observer learns from one independent sign at a time with the same unknown $p$ throughout a run. At the end it must select one of

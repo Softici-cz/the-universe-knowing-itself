@@ -20,6 +20,8 @@ In this film the camera captures **every jump**. The [physical follow-up](arrow-
 
 How much memory must the observer carry between observations? In a [separate heat exchange experiment](arrow-of-time-memory.md) it must stop on its own and choose between equal odds and either direction favoured by at least three to one. For independent equal-sized transfers, the minimum at 95% reliability in each case is **four bits with fresh randomness or five bits without it**, including the final verdict. The sensor identifies the hotter side. Resolving arbitrarily weak currents requires unbounded memory under these rules. The [comparison with earlier work](arrow-of-time-memory.md#related-work-and-scope-of-the-proof) explains the connection to three-hypothesis tests studied in 1978.
 
+Can one memory law cover several physical systems? Our [comparison across four systems](arrow-of-time-capacity.md) holds the mean log evidence for time reversal fixed. When the sensor reports one sign per record, the required memory ranges from four to seven bits. Matching the distinguishability of single records brings the four systems onto a common response curve. The study also tests what happens when the source has memory of its own.
+
 For the film we also find the shortest observation time. Even an observer that redesigns its question after every answer needs **ten steps** to reach 95% accuracy.
 
 The first experiment infers a change in the entropy of two gases. The second classifies the orientation of a reversible operation. The third compares probability laws for a movie and its reversal. Confusing these tasks would make the conclusion much stronger than the evidence.
