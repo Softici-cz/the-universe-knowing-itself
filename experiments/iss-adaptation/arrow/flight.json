@@ -1,0 +1,1396 @@
+{
+  "ISS": {
+    "tables": {
+      "smith_blood": {
+        "whole": {
+          "n": 12,
+          "correct": 5,
+          "wrong": 6,
+          "tie": 1,
+          "accuracy": 0.4583333333333333,
+          "majority": -1
+        },
+        "triples": [
+          {
+            "n": 12,
+            "correct": 4,
+            "wrong": 5,
+            "tie": 3,
+            "accuracy": 0.4583333333333333,
+            "majority": -1
+          },
+          {
+            "n": 12,
+            "correct": 6,
+            "wrong": 5,
+            "tie": 1,
+            "accuracy": 0.5416666666666666,
+            "majority": 1
+          },
+          {
+            "n": 12,
+            "correct": 4,
+            "wrong": 4,
+            "tie": 4,
+            "accuracy": 0.5,
+            "majority": 0
+          }
+        ],
+        "primary_omissions": {
+          "cases": 6,
+          "above_half": 1,
+          "range": [
+            0.45,
+            0.6
+          ]
+        },
+        "whole_omissions": {
+          "cases": 6,
+          "above_half": 2,
+          "range": [
+            0.35,
+            0.55
+          ]
+        }
+      },
+      "crucian": {
+        "whole": {
+          "n": 10,
+          "correct": 4,
+          "wrong": 6,
+          "tie": 0,
+          "accuracy": 0.4,
+          "majority": -1
+        },
+        "triples": [
+          {
+            "n": 10,
+            "correct": 6,
+            "wrong": 4,
+            "tie": 0,
+            "accuracy": 0.6,
+            "majority": 1
+          },
+          {
+            "n": 10,
+            "correct": 5,
+            "wrong": 5,
+            "tie": 0,
+            "accuracy": 0.5,
+            "majority": 0
+          },
+          {
+            "n": 10,
+            "correct": 6,
+            "wrong": 4,
+            "tie": 0,
+            "accuracy": 0.6,
+            "majority": 1
+          }
+        ],
+        "primary_omissions": {
+          "cases": 10,
+          "above_half": 10,
+          "range": [
+            0.5555555555555556,
+            0.6666666666666666
+          ]
+        },
+        "whole_omissions": {
+          "cases": 10,
+          "above_half": 0,
+          "range": [
+            0.33333333333333337,
+            0.4444444444444444
+          ]
+        }
+      },
+      "zwart_iron": {
+        "whole": {
+          "n": 22,
+          "correct": 12,
+          "wrong": 10,
+          "tie": 0,
+          "accuracy": 0.5454545454545454,
+          "majority": 1
+        },
+        "triples": [
+          {
+            "n": 22,
+            "correct": 6,
+            "wrong": 11,
+            "tie": 5,
+            "accuracy": 0.38636363636363635,
+            "majority": -1
+          },
+          {
+            "n": 22,
+            "correct": 8,
+            "wrong": 12,
+            "tie": 2,
+            "accuracy": 0.40909090909090906,
+            "majority": -1
+          },
+          {
+            "n": 22,
+            "correct": 10,
+            "wrong": 8,
+            "tie": 4,
+            "accuracy": 0.5454545454545454,
+            "majority": 1
+          }
+        ],
+        "primary_omissions": {
+          "cases": 11,
+          "above_half": 10,
+          "range": [
+            0.5,
+            0.575
+          ]
+        },
+        "whole_omissions": {
+          "cases": 11,
+          "above_half": 9,
+          "range": [
+            0.5,
+            0.6
+          ]
+        }
+      },
+      "gabel": {
+        "whole": {
+          "n": 20,
+          "correct": 11,
+          "wrong": 9,
+          "tie": 0,
+          "accuracy": 0.55,
+          "majority": 1
+        },
+        "triples": [
+          {
+            "n": 20,
+            "correct": 6,
+            "wrong": 12,
+            "tie": 2,
+            "accuracy": 0.35,
+            "majority": -1
+          },
+          {
+            "n": 20,
+            "correct": 14,
+            "wrong": 6,
+            "tie": 0,
+            "accuracy": 0.7,
+            "majority": 1
+          },
+          {
+            "n": 20,
+            "correct": 7,
+            "wrong": 10,
+            "tie": 3,
+            "accuracy": 0.425,
+            "majority": -1
+          }
+        ],
+        "primary_omissions": {
+          "cases": 20,
+          "above_half": 0,
+          "range": [
+            0.39473684210526316,
+            0.4473684210526316
+          ]
+        },
+        "whole_omissions": {
+          "cases": 20,
+          "above_half": 20,
+          "range": [
+            0.5263157894736842,
+            0.5789473684210527
+          ]
+        }
+      },
+      "smith_urine": {
+        "whole": {
+          "n": 26,
+          "correct": 6,
+          "wrong": 19,
+          "tie": 1,
+          "accuracy": 0.25,
+          "majority": -1
+        },
+        "triples": [
+          {
+            "n": 26,
+            "correct": 13,
+            "wrong": 12,
+            "tie": 1,
+            "accuracy": 0.5192307692307693,
+            "majority": 1
+          },
+          {
+            "n": 26,
+            "correct": 8,
+            "wrong": 16,
+            "tie": 2,
+            "accuracy": 0.34615384615384615,
+            "majority": -1
+          },
+          {
+            "n": 26,
+            "correct": 7,
+            "wrong": 16,
+            "tie": 3,
+            "accuracy": 0.3269230769230769,
+            "majority": -1
+          }
+        ],
+        "primary_omissions": {
+          "cases": 13,
+          "above_half": 0,
+          "range": [
+            0.29166666666666663,
+            0.35416666666666663
+          ]
+        },
+        "whole_omissions": {
+          "cases": 13,
+          "above_half": 0,
+          "range": [
+            0.20833333333333331,
+            0.27083333333333337
+          ]
+        }
+      },
+      "zwart_serum": {
+        "whole": {
+          "n": 39,
+          "correct": 21,
+          "wrong": 18,
+          "tie": 0,
+          "accuracy": 0.5384615384615384,
+          "majority": 1
+        },
+        "triples": [
+          {
+            "n": 39,
+            "correct": 17,
+            "wrong": 12,
+            "tie": 10,
+            "accuracy": 0.5641025641025641,
+            "majority": 1
+          },
+          {
+            "n": 39,
+            "correct": 16,
+            "wrong": 20,
+            "tie": 3,
+            "accuracy": 0.44871794871794873,
+            "majority": -1
+          },
+          {
+            "n": 39,
+            "correct": 18,
+            "wrong": 14,
+            "tie": 7,
+            "accuracy": 0.5512820512820513,
+            "majority": 1
+          }
+        ],
+        "primary_omissions": {
+          "cases": 13,
+          "above_half": 13,
+          "range": [
+            0.5277777777777778,
+            0.5694444444444444
+          ]
+        },
+        "whole_omissions": {
+          "cases": 13,
+          "above_half": 10,
+          "range": [
+            0.5,
+            0.5833333333333334
+          ]
+        }
+      },
+      "zwart_k": {
+        "whole": {
+          "n": 3,
+          "correct": 2,
+          "wrong": 1,
+          "tie": 0,
+          "accuracy": 0.6666666666666666,
+          "majority": 1
+        },
+        "triples": [
+          {
+            "n": 3,
+            "correct": 3,
+            "wrong": 0,
+            "tie": 0,
+            "accuracy": 1.0,
+            "majority": 1
+          },
+          {
+            "n": 3,
+            "correct": 1,
+            "wrong": 1,
+            "tie": 1,
+            "accuracy": 0.5,
+            "majority": 0
+          },
+          {
+            "n": 3,
+            "correct": 2,
+            "wrong": 1,
+            "tie": 0,
+            "accuracy": 0.6666666666666666,
+            "majority": 1
+          }
+        ],
+        "primary_omissions": {
+          "cases": 3,
+          "above_half": 1,
+          "range": [
+            0.5,
+            1.0
+          ]
+        },
+        "whole_omissions": {
+          "cases": 3,
+          "above_half": 1,
+          "range": [
+            0.5,
+            1.0
+          ]
+        }
+      },
+      "okada": {
+        "whole": {
+          "n": 20,
+          "correct": 14,
+          "wrong": 6,
+          "tie": 0,
+          "accuracy": 0.7,
+          "majority": 1
+        },
+        "triples": [
+          {
+            "n": 20,
+            "correct": 8,
+            "wrong": 12,
+            "tie": 0,
+            "accuracy": 0.4,
+            "majority": -1
+          },
+          {
+            "n": 20,
+            "correct": 16,
+            "wrong": 4,
+            "tie": 0,
+            "accuracy": 0.8,
+            "majority": 1
+          },
+          {
+            "n": 20,
+            "correct": 9,
+            "wrong": 11,
+            "tie": 0,
+            "accuracy": 0.45,
+            "majority": -1
+          }
+        ],
+        "primary_omissions": {
+          "cases": 10,
+          "above_half": 0,
+          "range": [
+            0.3888888888888889,
+            0.5
+          ]
+        },
+        "whole_omissions": {
+          "cases": 10,
+          "above_half": 10,
+          "range": [
+            0.6666666666666666,
+            0.7777777777777778
+          ]
+        }
+      }
+    },
+    "overall": {
+      "primary": {
+        "n": 152,
+        "correct": 63,
+        "wrong": 68,
+        "tie": 21,
+        "pooled": 0.48355263157894735,
+        "equal_tables": 0.5081657925407925,
+        "tables_above_half": 4,
+        "tables_tied": 1,
+        "everywhere": false
+      },
+      "whole": {
+        "n": 152,
+        "correct": 75,
+        "wrong": 75,
+        "tie": 2,
+        "pooled": 0.5,
+        "equal_tables": 0.5136145104895105,
+        "tables_above_half": 5,
+        "tables_tied": 0,
+        "everywhere": false
+      },
+      "all_triples": [
+        {
+          "n": 152,
+          "correct": 63,
+          "wrong": 68,
+          "tie": 21,
+          "pooled": 0.48355263157894735,
+          "equal_tables": 0.5347537878787879,
+          "tables_above_half": 4,
+          "tables_tied": 0,
+          "everywhere": false
+        },
+        {
+          "n": 152,
+          "correct": 74,
+          "wrong": 69,
+          "tie": 9,
+          "pooled": 0.5164473684210527,
+          "equal_tables": 0.5307036713286712,
+          "tables_above_half": 3,
+          "tables_tied": 2,
+          "everywhere": false
+        },
+        {
+          "n": 152,
+          "correct": 63,
+          "wrong": 68,
+          "tie": 21,
+          "pooled": 0.48355263157894735,
+          "equal_tables": 0.5081657925407925,
+          "tables_above_half": 4,
+          "tables_tied": 1,
+          "everywhere": false
+        }
+      ]
+    },
+    "original_units": {
+      "primary": {
+        "n": 152,
+        "correct": 62,
+        "wrong": 68,
+        "tie": 22,
+        "pooled": 0.48026315789473684,
+        "equal_tables": 0.5057619463869464,
+        "tables_above_half": 4,
+        "tables_tied": 1,
+        "everywhere": false
+      },
+      "whole": {
+        "n": 152,
+        "correct": 71,
+        "wrong": 77,
+        "tie": 4,
+        "pooled": 0.48026315789473684,
+        "equal_tables": 0.4925917832167832,
+        "tables_above_half": 3,
+        "tables_tied": 0,
+        "everywhere": false
+      },
+      "all_triples": [
+        {
+          "n": 152,
+          "correct": 59,
+          "wrong": 66,
+          "tie": 27,
+          "pooled": 0.4769736842105263,
+          "equal_tables": 0.5256993006993007,
+          "tables_above_half": 4,
+          "tables_tied": 0,
+          "everywhere": false
+        },
+        {
+          "n": 152,
+          "correct": 68,
+          "wrong": 69,
+          "tie": 15,
+          "pooled": 0.4967105263157895,
+          "equal_tables": 0.47865675990675993,
+          "tables_above_half": 2,
+          "tables_tied": 1,
+          "everywhere": false
+        },
+        {
+          "n": 152,
+          "correct": 62,
+          "wrong": 68,
+          "tie": 22,
+          "pooled": 0.48026315789473684,
+          "equal_tables": 0.5057619463869464,
+          "tables_above_half": 4,
+          "tables_tied": 1,
+          "everywhere": false
+        }
+      ]
+    },
+    "shuffled": {
+      "primary": {
+        "orders": 120,
+        "chronological": 0.5081657925407925,
+        "at_least_as_high": 60,
+        "at_least_as_low": 62,
+        "mean": 0.5
+      },
+      "whole": {
+        "orders": 120,
+        "chronological": 0.5136145104895105,
+        "at_least_as_high": 54,
+        "at_least_as_low": 67,
+        "mean": 0.5
+      }
+    },
+    "learned": {
+      "tables": {
+        "smith_blood": {
+          "n": 12,
+          "correct": 6,
+          "wrong": 5,
+          "tie": 1,
+          "accuracy": 0.5416666666666666,
+          "majority": 1
+        },
+        "crucian": {
+          "n": 10,
+          "correct": 4,
+          "wrong": 6,
+          "tie": 0,
+          "accuracy": 0.4,
+          "majority": -1
+        },
+        "zwart_iron": {
+          "n": 22,
+          "correct": 9,
+          "wrong": 13,
+          "tie": 0,
+          "accuracy": 0.40909090909090906,
+          "majority": -1
+        },
+        "gabel": {
+          "n": 20,
+          "correct": 6,
+          "wrong": 14,
+          "tie": 0,
+          "accuracy": 0.3,
+          "majority": -1
+        },
+        "smith_urine": {
+          "n": 26,
+          "correct": 5,
+          "wrong": 20,
+          "tie": 1,
+          "accuracy": 0.21153846153846156,
+          "majority": -1
+        },
+        "zwart_serum": {
+          "n": 39,
+          "correct": 16,
+          "wrong": 23,
+          "tie": 0,
+          "accuracy": 0.41025641025641024,
+          "majority": -1
+        },
+        "zwart_k": {
+          "n": 3,
+          "correct": 1,
+          "wrong": 2,
+          "tie": 0,
+          "accuracy": 0.33333333333333337,
+          "majority": -1
+        },
+        "okada": {
+          "n": 20,
+          "correct": 8,
+          "wrong": 12,
+          "tie": 0,
+          "accuracy": 0.4,
+          "majority": -1
+        }
+      },
+      "overall": {
+        "n": 152,
+        "correct": 55,
+        "wrong": 95,
+        "tie": 2,
+        "pooled": 0.3684210526315789,
+        "equal_tables": 0.37573572261072263,
+        "tables_above_half": 1,
+        "tables_tied": 0,
+        "everywhere": false
+      }
+    },
+    "grouped": {
+      "tables": {
+        "smith_blood": {
+          "n": 12,
+          "correct": 6,
+          "wrong": 5,
+          "tie": 1,
+          "accuracy": 0.5416666666666666,
+          "majority": 1
+        },
+        "crucian": {
+          "n": 10,
+          "correct": 4,
+          "wrong": 6,
+          "tie": 0,
+          "accuracy": 0.4,
+          "majority": -1
+        },
+        "zwart_iron": {
+          "n": 22,
+          "correct": 9,
+          "wrong": 13,
+          "tie": 0,
+          "accuracy": 0.40909090909090906,
+          "majority": -1
+        },
+        "gabel": {
+          "n": 20,
+          "correct": 6,
+          "wrong": 14,
+          "tie": 0,
+          "accuracy": 0.3,
+          "majority": -1
+        },
+        "smith_urine": {
+          "n": 26,
+          "correct": 5,
+          "wrong": 20,
+          "tie": 1,
+          "accuracy": 0.21153846153846156,
+          "majority": -1
+        },
+        "zwart_serum": {
+          "n": 39,
+          "correct": 12,
+          "wrong": 27,
+          "tie": 0,
+          "accuracy": 0.3076923076923077,
+          "majority": -1
+        },
+        "zwart_k": {
+          "n": 3,
+          "correct": 1,
+          "wrong": 2,
+          "tie": 0,
+          "accuracy": 0.33333333333333337,
+          "majority": -1
+        },
+        "okada": {
+          "n": 20,
+          "correct": 8,
+          "wrong": 12,
+          "tie": 0,
+          "accuracy": 0.4,
+          "majority": -1
+        }
+      },
+      "overall": {
+        "n": 152,
+        "correct": 51,
+        "wrong": 99,
+        "tie": 2,
+        "pooled": 0.34210526315789475,
+        "equal_tables": 0.36291520979020975,
+        "tables_above_half": 1,
+        "tables_tied": 0,
+        "everywhere": false
+      }
+    }
+  },
+  "Skylab": {
+    "first_eight": {
+      "whole": {
+        "n": 15,
+        "correct": 7,
+        "wrong": 8,
+        "tie": 0,
+        "accuracy": 0.4666666666666667,
+        "majority": -1
+      },
+      "triples": [
+        {
+          "n": 15,
+          "correct": 9,
+          "wrong": 6,
+          "tie": 0,
+          "accuracy": 0.6,
+          "majority": 1
+        },
+        {
+          "n": 15,
+          "correct": 3,
+          "wrong": 10,
+          "tie": 2,
+          "accuracy": 0.26666666666666666,
+          "majority": -1
+        },
+        {
+          "n": 15,
+          "correct": 7,
+          "wrong": 6,
+          "tie": 2,
+          "accuracy": 0.5333333333333333,
+          "majority": 1
+        },
+        {
+          "n": 15,
+          "correct": 5,
+          "wrong": 9,
+          "tie": 1,
+          "accuracy": 0.3666666666666667,
+          "majority": -1
+        },
+        {
+          "n": 15,
+          "correct": 9,
+          "wrong": 5,
+          "tie": 1,
+          "accuracy": 0.6333333333333333,
+          "majority": 1
+        },
+        {
+          "n": 15,
+          "correct": 10,
+          "wrong": 4,
+          "tie": 1,
+          "accuracy": 0.7,
+          "majority": 1
+        }
+      ]
+    },
+    "1989": {
+      "whole": {
+        "n": 14,
+        "correct": 10,
+        "wrong": 4,
+        "tie": 0,
+        "accuracy": 0.7142857142857143,
+        "majority": 1
+      },
+      "triples": [
+        {
+          "n": 14,
+          "correct": 8,
+          "wrong": 6,
+          "tie": 0,
+          "accuracy": 0.5714285714285714,
+          "majority": 1
+        },
+        {
+          "n": 14,
+          "correct": 3,
+          "wrong": 9,
+          "tie": 2,
+          "accuracy": 0.2857142857142857,
+          "majority": -1
+        },
+        {
+          "n": 14,
+          "correct": 6,
+          "wrong": 6,
+          "tie": 2,
+          "accuracy": 0.5,
+          "majority": 0
+        },
+        {
+          "n": 14,
+          "correct": 4,
+          "wrong": 9,
+          "tie": 1,
+          "accuracy": 0.3214285714285714,
+          "majority": -1
+        },
+        {
+          "n": 14,
+          "correct": 8,
+          "wrong": 5,
+          "tie": 1,
+          "accuracy": 0.6071428571428571,
+          "majority": 1
+        },
+        {
+          "n": 14,
+          "correct": 10,
+          "wrong": 3,
+          "tie": 1,
+          "accuracy": 0.75,
+          "majority": 1
+        },
+        {
+          "n": 14,
+          "correct": 1,
+          "wrong": 11,
+          "tie": 2,
+          "accuracy": 0.14285714285714285,
+          "majority": -1
+        },
+        {
+          "n": 14,
+          "correct": 7,
+          "wrong": 4,
+          "tie": 3,
+          "accuracy": 0.6071428571428571,
+          "majority": 1
+        }
+      ]
+    },
+    "1974": {
+      "whole": {
+        "n": 14,
+        "correct": 9,
+        "wrong": 5,
+        "tie": 0,
+        "accuracy": 0.6428571428571428,
+        "majority": 1
+      },
+      "triples": [
+        {
+          "n": 14,
+          "correct": 8,
+          "wrong": 6,
+          "tie": 0,
+          "accuracy": 0.5714285714285714,
+          "majority": 1
+        },
+        {
+          "n": 14,
+          "correct": 3,
+          "wrong": 9,
+          "tie": 2,
+          "accuracy": 0.2857142857142857,
+          "majority": -1
+        },
+        {
+          "n": 14,
+          "correct": 7,
+          "wrong": 5,
+          "tie": 2,
+          "accuracy": 0.5714285714285714,
+          "majority": 1
+        },
+        {
+          "n": 14,
+          "correct": 4,
+          "wrong": 9,
+          "tie": 1,
+          "accuracy": 0.3214285714285714,
+          "majority": -1
+        },
+        {
+          "n": 14,
+          "correct": 8,
+          "wrong": 5,
+          "tie": 1,
+          "accuracy": 0.6071428571428571,
+          "majority": 1
+        },
+        {
+          "n": 14,
+          "correct": 9,
+          "wrong": 4,
+          "tie": 1,
+          "accuracy": 0.6785714285714286,
+          "majority": 1
+        },
+        {
+          "n": 14,
+          "correct": 1,
+          "wrong": 12,
+          "tie": 1,
+          "accuracy": 0.10714285714285715,
+          "majority": -1
+        },
+        {
+          "n": 14,
+          "correct": 8,
+          "wrong": 3,
+          "tie": 3,
+          "accuracy": 0.6785714285714286,
+          "majority": 1
+        }
+      ]
+    }
+  },
+  "RNA": {
+    "flight": {
+      "panels": {
+        "whole": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "tie": 0,
+          "accuracy": 1.0,
+          "majority": 1
+        },
+        "triples": [
+          {
+            "n": 3,
+            "correct": 3,
+            "wrong": 0,
+            "tie": 0,
+            "accuracy": 1.0,
+            "majority": 1
+          },
+          {
+            "n": 3,
+            "correct": 1,
+            "wrong": 2,
+            "tie": 0,
+            "accuracy": 0.33333333333333337,
+            "majority": -1
+          }
+        ]
+      },
+      "panel_scores": {
+        "mt": 0.47620693194124175,
+        "mucin": 0.20264688893928381,
+        "VDR": 0.42780050623039745
+      },
+      "selected": {
+        "whole": {
+          "n": 19,
+          "correct": 19,
+          "wrong": 0,
+          "tie": 0,
+          "accuracy": 1.0,
+          "majority": 1
+        },
+        "triples": [
+          {
+            "n": 19,
+            "correct": 17,
+            "wrong": 2,
+            "tie": 0,
+            "accuracy": 0.8947368421052632,
+            "majority": 1
+          },
+          {
+            "n": 19,
+            "correct": 10,
+            "wrong": 9,
+            "tie": 0,
+            "accuracy": 0.5263157894736842,
+            "majority": 1
+          }
+        ]
+      },
+      "other": {
+        "whole": {
+          "n": 26826,
+          "correct": 11945,
+          "wrong": 9203,
+          "tie": 5678,
+          "accuracy": 0.5511071348691567,
+          "majority": 1
+        },
+        "triples": [
+          {
+            "n": 26826,
+            "correct": 11136,
+            "wrong": 8238,
+            "tie": 7452,
+            "accuracy": 0.5540147617982554,
+            "majority": 1
+          },
+          {
+            "n": 26826,
+            "correct": 9511,
+            "wrong": 8650,
+            "tie": 8665,
+            "accuracy": 0.5160478640125251,
+            "majority": 1
+          }
+        ]
+      },
+      "original_units_other": {
+        "whole": {
+          "n": 26826,
+          "correct": 11715,
+          "wrong": 9421,
+          "tie": 5690,
+          "accuracy": 0.5427570267650786,
+          "majority": 1
+        },
+        "triples": [
+          {
+            "n": 26826,
+            "correct": 11209,
+            "wrong": 8148,
+            "tie": 7469,
+            "accuracy": 0.5570528591664803,
+            "majority": 1
+          },
+          {
+            "n": 26826,
+            "correct": 9222,
+            "wrong": 8926,
+            "tie": 8678,
+            "accuracy": 0.5055170357116231,
+            "majority": 1
+          }
+        ]
+      },
+      "bands": {
+        "below1": {
+          "whole": {
+            "n": 10773,
+            "correct": 2227,
+            "wrong": 2869,
+            "tie": 5677,
+            "accuracy": 0.4702032859927597,
+            "majority": -1
+          },
+          "triples": [
+            {
+              "n": 10773,
+              "correct": 1590,
+              "wrong": 1968,
+              "tie": 7215,
+              "accuracy": 0.4824561403508772,
+              "majority": -1
+            },
+            {
+              "n": 10773,
+              "correct": 1436,
+              "wrong": 1568,
+              "tie": 7769,
+              "accuracy": 0.49387357282094124,
+              "majority": -1
+            }
+          ]
+        },
+        "1_to_10": {
+          "whole": {
+            "n": 6134,
+            "correct": 3405,
+            "wrong": 2728,
+            "tie": 1,
+            "accuracy": 0.5551842191066189,
+            "majority": 1
+          },
+          "triples": [
+            {
+              "n": 6134,
+              "correct": 3196,
+              "wrong": 2702,
+              "tie": 236,
+              "accuracy": 0.5402673622432345,
+              "majority": 1
+            },
+            {
+              "n": 6134,
+              "correct": 2832,
+              "wrong": 2417,
+              "tie": 885,
+              "accuracy": 0.5338278447994783,
+              "majority": 1
+            }
+          ]
+        },
+        "10_to_100": {
+          "whole": {
+            "n": 7177,
+            "correct": 4300,
+            "wrong": 2877,
+            "tie": 0,
+            "accuracy": 0.5991361293019367,
+            "majority": 1
+          },
+          "triples": [
+            {
+              "n": 7177,
+              "correct": 4360,
+              "wrong": 2816,
+              "tie": 1,
+              "accuracy": 0.6075658353072314,
+              "majority": 1
+            },
+            {
+              "n": 7177,
+              "correct": 3677,
+              "wrong": 3489,
+              "tie": 11,
+              "accuracy": 0.5130973944545074,
+              "majority": 1
+            }
+          ]
+        },
+        "100_or_more": {
+          "whole": {
+            "n": 2742,
+            "correct": 2013,
+            "wrong": 729,
+            "tie": 0,
+            "accuracy": 0.7341356673960613,
+            "majority": 1
+          },
+          "triples": [
+            {
+              "n": 2742,
+              "correct": 1990,
+              "wrong": 752,
+              "tie": 0,
+              "accuracy": 0.7257476294675419,
+              "majority": 1
+            },
+            {
+              "n": 2742,
+              "correct": 1566,
+              "wrong": 1176,
+              "tie": 0,
+              "accuracy": 0.5711159737417943,
+              "majority": 1
+            }
+          ]
+        }
+      }
+    },
+    "postflight": {
+      "panels": {
+        "whole": {
+          "n": 3,
+          "correct": 0,
+          "wrong": 3,
+          "tie": 0,
+          "accuracy": 0.0,
+          "majority": -1
+        },
+        "triples": [
+          {
+            "n": 3,
+            "correct": 1,
+            "wrong": 2,
+            "tie": 0,
+            "accuracy": 0.33333333333333337,
+            "majority": -1
+          },
+          {
+            "n": 3,
+            "correct": 1,
+            "wrong": 2,
+            "tie": 0,
+            "accuracy": 0.33333333333333337,
+            "majority": -1
+          }
+        ]
+      },
+      "panel_scores": {
+        "mt": -0.06928642324362501,
+        "mucin": -0.7362564429668054,
+        "VDR": -0.050670808020697664
+      },
+      "selected": {
+        "whole": {
+          "n": 19,
+          "correct": 6,
+          "wrong": 13,
+          "tie": 0,
+          "accuracy": 0.3157894736842105,
+          "majority": -1
+        },
+        "triples": [
+          {
+            "n": 19,
+            "correct": 8,
+            "wrong": 11,
+            "tie": 0,
+            "accuracy": 0.42105263157894735,
+            "majority": -1
+          },
+          {
+            "n": 19,
+            "correct": 8,
+            "wrong": 11,
+            "tie": 0,
+            "accuracy": 0.42105263157894735,
+            "majority": -1
+          }
+        ]
+      },
+      "other": {
+        "whole": {
+          "n": 26826,
+          "correct": 11031,
+          "wrong": 13350,
+          "tie": 2445,
+          "accuracy": 0.4567770073808991,
+          "majority": -1
+        },
+        "triples": [
+          {
+            "n": 26826,
+            "correct": 10900,
+            "wrong": 11546,
+            "tie": 4380,
+            "accuracy": 0.4879594423320659,
+            "majority": -1
+          },
+          {
+            "n": 26826,
+            "correct": 9729,
+            "wrong": 12115,
+            "tie": 4982,
+            "accuracy": 0.4555282188921196,
+            "majority": -1
+          }
+        ]
+      },
+      "original_units_other": {
+        "whole": {
+          "n": 26826,
+          "correct": 11658,
+          "wrong": 12718,
+          "tie": 2450,
+          "accuracy": 0.480243047789458,
+          "majority": -1
+        },
+        "triples": [
+          {
+            "n": 26826,
+            "correct": 10875,
+            "wrong": 11561,
+            "tie": 4390,
+            "accuracy": 0.48721389696563033,
+            "majority": -1
+          },
+          {
+            "n": 26826,
+            "correct": 10060,
+            "wrong": 11782,
+            "tie": 4984,
+            "accuracy": 0.46790427197494966,
+            "majority": -1
+          }
+        ]
+      },
+      "bands": {
+        "below1": {
+          "whole": {
+            "n": 6603,
+            "correct": 2663,
+            "wrong": 1501,
+            "tie": 2439,
+            "accuracy": 0.587990307436014,
+            "majority": 1
+          },
+          "triples": [
+            {
+              "n": 6603,
+              "correct": 1441,
+              "wrong": 1309,
+              "tie": 3853,
+              "accuracy": 0.5099954566106315,
+              "majority": 1
+            },
+            {
+              "n": 6603,
+              "correct": 1596,
+              "wrong": 727,
+              "tie": 4280,
+              "accuracy": 0.5658034226866576,
+              "majority": 1
+            }
+          ]
+        },
+        "1_to_10": {
+          "whole": {
+            "n": 6811,
+            "correct": 3072,
+            "wrong": 3733,
+            "tie": 6,
+            "accuracy": 0.45147555425047714,
+            "majority": -1
+          },
+          "triples": [
+            {
+              "n": 6811,
+              "correct": 2963,
+              "wrong": 3329,
+              "tie": 519,
+              "accuracy": 0.47313169872265454,
+              "majority": -1
+            },
+            {
+              "n": 6811,
+              "correct": 2727,
+              "wrong": 3385,
+              "tie": 699,
+              "accuracy": 0.4516957862281603,
+              "majority": -1
+            }
+          ]
+        },
+        "10_to_100": {
+          "whole": {
+            "n": 10409,
+            "correct": 4098,
+            "wrong": 6311,
+            "tie": 0,
+            "accuracy": 0.39369776155250263,
+            "majority": -1
+          },
+          "triples": [
+            {
+              "n": 10409,
+              "correct": 5093,
+              "wrong": 5308,
+              "tie": 8,
+              "accuracy": 0.4896723988855798,
+              "majority": -1
+            },
+            {
+              "n": 10409,
+              "correct": 4127,
+              "wrong": 6279,
+              "tie": 3,
+              "accuracy": 0.3966279181477568,
+              "majority": -1
+            }
+          ]
+        },
+        "100_or_more": {
+          "whole": {
+            "n": 3003,
+            "correct": 1198,
+            "wrong": 1805,
+            "tie": 0,
+            "accuracy": 0.3989343989343989,
+            "majority": -1
+          },
+          "triples": [
+            {
+              "n": 3003,
+              "correct": 1403,
+              "wrong": 1600,
+              "tie": 0,
+              "accuracy": 0.4671994671994672,
+              "majority": -1
+            },
+            {
+              "n": 3003,
+              "correct": 1279,
+              "wrong": 1724,
+              "tie": 0,
+              "accuracy": 0.4259074259074259,
+              "majority": -1
+            }
+          ]
+        }
+      }
+    }
+  }
+}
