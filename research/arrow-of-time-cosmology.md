@@ -4,6 +4,8 @@
 
 Two branches of a time-symmetric model can give identical temperature and distance measurements at the same age since a bounce. Can we tell there were two? The calculations below separate an entropy measurement, a proposed geometry and a retrospective check of that geometry. Only the last uses astronomical data.
 
+A [separate calculation of the remaining evidence](arrow-of-time-limits.md#3-a-finite-supply-of-future-evidence) asks whether an observer starting late in an expanding patch can still identify a directed current. It distinguishes a positive rate of entropy production from the information accessible to a future observer.
+
 ## Which part of the arrow was assumed?
 
 In a flat FLRW metric take $a(-t)=a(t)$, $a_b=a(0)>0$, $\dot a(t)>0$ for $t>0$. Use $u=|t|$, $N=\ln(a/a_b)$, $h=dN/du$, $H=dN/dt$. A dot refers to the signed coordinate $t$ and a prime to $u$. In the two-gas model of note 26, put the same temperatures and the same outward heat law on both branches. Then $H$ and $\dot S$ are odd, and $H\dot S\ge0$. If there is no exchange, the entropy of the gases in a comoving volume stays constant even during expansion.

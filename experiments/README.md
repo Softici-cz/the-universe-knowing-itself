@@ -4,7 +4,7 @@ Run from the repository root. Earlier rounds use Python 3.10 or later unless oth
 
 ## Round 13
 
-[Research note 26](../research/26-arrow-of-time.md) · [Expansion and BAO](../research/arrow-of-time-cosmology.md) · [Physical scope and experimental rates](../research/arrow-of-time-physics.md) · [Memory and the second law](../research/arrow-of-time-memory.md) · [Cross-system comparison](../research/arrow-of-time-capacity.md) · [Download One Bit and the Arrow of Time](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-13/arrow-of-time.html) · [HTML source](round-13/arrow-of-time.html)
+[Research note 26](../research/26-arrow-of-time.md) · [Expansion and BAO](../research/arrow-of-time-cosmology.md) · [Physical scope and experimental rates](../research/arrow-of-time-physics.md) · [Memory and the second law](../research/arrow-of-time-memory.md) · [Cross-system comparison](../research/arrow-of-time-capacity.md) · [Correlation, energy and expansion](../research/arrow-of-time-limits.md) · [Download One Bit and the Arrow of Time](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-13/arrow-of-time.html) · [HTML source](round-13/arrow-of-time.html)
 
 Open the downloaded HTML file in a browser. It works offline in English and Czech. Use the same film to compare a fixed probe with a moving one. Switch the reversal from the original film to the saved bits. The probability for the displayed record and the best accuracy over all records answer different questions.
 
@@ -21,6 +21,9 @@ python3 -B experiments/round-13/double_dot.py
 python3 -B experiments/round-13/heat_memory.py
 python3 -B experiments/round-13/memory_trials.py
 python3 -B experiments/round-13/arrow_capacity.py
+python3 -B experiments/round-13/arrow_correlations.py
+python3 -B experiments/round-13/arrow_energy.py
+python3 -B experiments/round-13/arrow_horizon.py
 node experiments/round-13/check-demo.cjs
 ~~~
 
@@ -35,6 +38,9 @@ node experiments/round-13/check-demo.cjs
 | [Memory bounds](round-13/heat_memory.py) · [Output](round-13/heat-memory-output.txt) | Three decisions at 95% reliability with independent transfers favouring either direction by at least three to one, or equal odds. Four bits with fresh randomness, five without it. Includes the two-decision problem, exact absorption probabilities and mean durations. |
 | [Memory trials](round-13/memory_trials.py) · [Output](round-13/memory-trials-output.txt) | 1.3 million simulated decisions, one million bounded heat samples, correlated inputs, hidden temperature labels and forecasts from published spin and electronic measurements. Uses the local double-dot code and CSV above. |
 | [Four systems](round-13/arrow_capacity.py) · [Output](round-13/arrow-capacity-output.txt) · [Figure](round-13/arrow-capacity.svg) | 400,000 decisions and four million extra records. Checks selection, three-bit stopping rules, correlation, measured myosin counts and double-dot return paths. Imports the memory and double-dot scripts above. |
+| [Correlated sources](round-13/arrow_correlations.py) · [Output](round-13/arrow-correlations-output.txt) | At 90% repetition the sampled neutral false alarm rate is 4.91%. Checks 24,000 decisions, run-length scaling, hidden memory and 200,000 stationary edges from simulated double-dot chains. |
+| [Energy](round-13/arrow_energy.py) · [Output](round-13/arrow-energy-output.txt) | Independent source bound, verdict entropy, 600,000 thermal reset paths and a separate comparison with a published binary erasure experiment. |
+| [Future evidence](round-13/arrow_horizon.py) · [Output](round-13/arrow-horizon-output.txt) · [Figure](round-13/arrow-limits.svg) | At 3 to 1 odds the optimal three-class test crosses 95% at 47.94 expected events. Checks unrestricted linear programs, 1.2 million simulated records, finite controllers and declining signal strength. |
 | [HTML logic](round-13/check-demo.cjs) | Both languages and the controls on a simulated document. Compares every word of thirteen bits in four settings against independent movie counts. This check does not render the layout. |
 | [Cosmological backgrounds](round-13/background.py) · [Output](round-13/background-output.txt) | Retrospective minimum chi-squared values of 10.2710, 96.9655 and 10.1014 with the full covariance. The best bouncing fit cannot reach standard last scattering. |
 
@@ -46,11 +52,12 @@ For the last check, put the two unmodified files from [Fit the public BAO data](
 python3 -B experiments/round-13/background.py bao-inputs
 ~~~
 
-To regenerate the [cross-system figure](round-13/plot_capacity.py), run the optional command below. It reads the saved capacity output and replaces only the SVG. We used Matplotlib 3.10.8.
+The three new studies use the local capacity, memory and double-dot modules. All input tables are included or transcribed in the scripts. To regenerate the [cross-system figure](round-13/plot_capacity.py) and the [three resource comparisons](round-13/plot_limits.py), run the optional commands below. Each reads saved results and replaces only its corresponding SVG. We used Matplotlib 3.10.8.
 
 ~~~sh
 python3 -m pip install matplotlib==3.10.8
 python3 -B experiments/round-13/plot_capacity.py
+python3 -B experiments/round-13/plot_limits.py
 ~~~
 
 ## Predicting a normal decimal

@@ -255,6 +255,8 @@ Omit zero-weight terms, starting at $u_{00}$ equal to the initial distribution. 
 | --- | ---: | ---: | ---: | ---: | ---: |
 | False direction | 4.91% | 9.19% | 16.05% | 53.40% | 89.02% |
 
+In the [follow-up on correlated sources](arrow-of-time-limits.md#1-when-the-source-has-memory), we recover the independent guarantee with at most two extra bits for every visible irreducible binary Markov chain. A fixed finite controller pays for unknown persistence in waiting time. The follow-up also constructs two reversible sources with identical adjacent-pair laws and different error rates.
+
 There is a stronger obstruction. For a neutral movie choose forward or reverse **once per movie** with equal probability and then use that source throughout. Its finite-length distributions are invariant under reversal. Every observer succeeding on both directional sources at 95% will report a direction on at least 95% of these neutral movies. No memory budget can satisfy the original error target for this enlarged null. In the theorem the mixture is drawn afresh at each record.
 
 **Sensor saturation.** In the drift example at fixed $D$, clip the displacement to $[-b,b]$. At the positive endpoint, the observed odds become $\Phi(s-b)/\Phi(-s-b)$ because all larger displacements merge. These are the strongest odds since the unclipped likelihood ratio increases with displacement. With only the sign the budget is five bits. With the clipped value and $b=1$ noise standard deviation it is four, and with $b=3$ it is three. Access to an ideal tail is a physical assumption.

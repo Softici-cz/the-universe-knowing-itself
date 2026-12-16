@@ -1,0 +1,23 @@
+FAST channel. Rows and columns reverse, neutral, forward.
+0.9506441695 0.0493549466 0.0000008839
+0.0245312763 0.9509374474 0.0245312763
+0.0000008839 0.0493549466 0.9506441695
+Uniform input, verdict probabilities 0.3250587766 0.3498824468 0.3250587766
+H(Y)=1.584080580, H(Y|label)=0.299600931, I=1.284479649, Fano=1.248565544 bits
+Blind perfect reset, 27 vertices, entropy floor=1.581411577 bits
+FAST ideal reset at 300 K, W/kBT=1.098000988, W=4.547861897e-21 J
+IID source, max directional mean entropy / kB >= 13.228744514 under physical hypotheses.
+3:1 signs, full measurement, FAST mean=265.695834 kB per directional run.
+500 finite reversal pairs, seed 26503, minimum D/JS in like units=4.108942
+Reset to [9.99e-01 5.00e-04 5.00e-04], 100000 paths per row, seed 26504.
+Quasistatic imperfect reset W/kBT=1.089400585.
+stages   exact_W   MC_W     MC_SE    residual   excess_KL
+   1   5.121887  5.139358  0.011264  0.001020  4.032487
+   4   1.656054  1.655336  0.004354  0.000940  0.566654
+  16   1.204895  1.203928  0.001764  0.000950  0.115494
+  64   1.117057  1.116511  0.001057  0.000940  0.027657
+ 256   1.096247  1.096871  0.000802  0.000860  0.006846
+1024   1.091108  1.091987  0.000743  0.000880  0.001707
+Jun, Gavrilov and Bechhoefer, Table I. Binary check only, work / kBT.
+full measured 0.71 +/- 0.03, theory 0.693147, difference / 0.03 = 0.562
+none measured 0.05 +/- 0.03, theory 0.000000, difference / 0.03 = 1.667

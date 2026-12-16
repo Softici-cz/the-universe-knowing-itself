@@ -1,0 +1,38 @@
+Future count with a common clock, maximin three-way test and binary test.
+v      binary95   three95   KL_floor3    overlap_floor2
+0.25   42.858286 204.068774 104.710998    26.149818
+0.50   10.379466  47.936549  25.281971     6.197933
+0.75    4.352782  18.598817  10.453307     2.452624
+v=0.5. FAST threshold=7001.301963, deterministic threshold=205.807392.
+nu      binary    oracle    FAST4    deterministic5
+    0.1 0.5238051 0.3493921  0.0000000 0.0000000
+    1.0 0.6657542 0.4524747  0.0000000 0.0000000
+    5.0 0.8694175 0.6110202  0.0000465 0.0000150
+   10.0 0.9466967 0.7139318  0.0009603 0.0035179
+   25.0 0.9949687 0.8648878  0.0152039 0.0942040
+   50.0 0.9998689 0.9540841  0.0510348 0.3792542
+  100.0 0.9999999 0.9935867  0.0944068 0.7773829
+  250.0 1.0000000 0.9999740  0.2123704 0.9568190
+  500.0 1.0000000 1.0000000  0.3739917 0.9592702
+ 1000.0       -         -    0.5988707 0.9592711
+ 3000.0       -         -    0.9021189 0.9592711
+10000.0       -         -    0.9506442 0.9592711
+Unfolded three-action LP checked at nu=1,10,50. Count tail below 1.01e-13.
+Example H^-1=17.52836 Gyr with H=H0 sqrt(1-Omega_m).
+Gap from FAST to offline threshold with a^-3 dilution: 1.661324 e-folds, 29.120 Gyr at example H.
+Gap from deterministic to offline threshold with a^-3 dilution: 0.485688 e-folds, 8.513 Gyr at example H.
+Poisson counts then binomial signs, 100000 paths per class per row, seed 26505.
+nu        model      MC_reverse  MC_neutral  MC_forward  SE
+  1.00000 0.4524747   0.4528200   0.4531400   0.4506200  0.0015740
+ 10.00000 0.7139318   0.7130600   0.7132700   0.7136000  0.0014291
+ 47.93655 0.9500000   0.9505400   0.9502000   0.9495000  0.0006892
+100.00000 0.9935867   0.9937100   0.9935800   0.9934400  0.0002524
+Stationary correlated marks. Six bits including the sampler, pending = failure.
+q      necessary_KL    sampled_95      q^2 sampled_95     worst_success
+1.00       25.2820        42003.87        42003.87        0.95000000
+0.50       49.5639       112020.41        28005.10        0.95000000
+0.20      122.4099       490104.67        19604.19        0.95000000
+0.10      243.8197      1680353.33        16803.53        0.95000000
+0.05      486.6394      6161244.29        15403.11        0.95000000
+Infinite event count, decaying contrast. A=0.127824792, binary accuracy <= 0.737479847.
+Empty-record necessary nu: binary 2.302585, three labels 2.590267.

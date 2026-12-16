@@ -22,6 +22,8 @@ How much memory must the observer carry between observations? In a [separate hea
 
 Can one memory law cover several physical systems? Our [comparison across four systems](arrow-of-time-capacity.md) holds the mean log evidence for time reversal fixed. When the sensor reports one sign per record, the required memory ranges from four to seven bits. Matching the distinguishability of single records brings the four systems onto a common response curve. The study also tests what happens when the source has memory of its own.
 
+What if the source keeps repeating itself? The [study of correlations, energy and expansion](arrow-of-time-limits.md) shows how a finite observer can recover independent samples. In one reversible control this reduces false reports of a direction from 89.02% to 4.91%. The same study measures the cost of clearing the verdict in a model of thermal memory and asks how much evidence a diluting universe could still provide.
+
 For the film we also find the shortest observation time. Even an observer that redesigns its question after every answer needs **ten steps** to reach 95% accuracy.
 
 The first experiment infers a change in the entropy of two gases. The second classifies the orientation of a reversible operation. The third compares probability laws for a movie and its reversal. Confusing these tasks would make the conclusion much stronger than the evidence.
