@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="473" viewBox="0 0 1060 473">
+<title>Skylab insulin group means and two-standard-error bands</title>
+<rect width="1060" height="473" fill="#ffffff"/>
+<text x="31.0" y="30.0" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="700">SKYLAB   /   INSULIN   /   GROUP MEANS</text>
+<text x="31.0" y="64.0" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="25" text-anchor="start" font-weight="700">How many turns do the measurements require?</text>
+<path d="M530.0 90.0 L530.0 400.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="32.0" y="109.0" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="700">Changing crews · at least two turns</text>
+<path d="M63.0 345.0 L490.0 345.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="52.0" y="350.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">0</text>
+<path d="M63.0 306.0 L490.0 306.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="52.0" y="311.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">5</text>
+<path d="M63.0 267.0 L490.0 267.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="52.0" y="272.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">10</text>
+<path d="M63.0 228.0 L490.0 228.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="52.0" y="233.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">15</text>
+<path d="M63.0 189.0 L490.0 189.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="52.0" y="194.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">20</text>
+<path d="M63.0 150.0 L490.0 150.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="52.0" y="155.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">25</text>
+<path d="M113.0 203.0 L113.0 221.8" stroke="#b3461f" stroke-width="2.8"/>
+<path d="M104.0 221.8 L122.0 221.8" stroke="#b3461f" stroke-width="2.8"/>
+<path d="M104.0 203.0 L122.0 203.0" stroke="#b3461f" stroke-width="2.8"/>
+<circle cx="113" cy="212.4" r="5.6" fill="#b3461f"/>
+<text x="126.0" y="217.4" fill="#b3461f" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">17</text>
+<text x="113.0" y="370.0" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="700">Preflight</text>
+<text x="113.0" y="394.0" fill="#b3461f" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400">2 + 3 + 4</text>
+<path d="M221.0 267.0 L221.0 298.2" stroke="#007570" stroke-width="2.8"/>
+<path d="M212.0 298.2 L230.0 298.2" stroke="#007570" stroke-width="2.8"/>
+<path d="M212.0 267.0 L230.0 267.0" stroke="#007570" stroke-width="2.8"/>
+<circle cx="221" cy="282.6" r="5.6" fill="#007570"/>
+<text x="234.0" y="287.6" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">8</text>
+<text x="221.0" y="370.0" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="700">20–21</text>
+<text x="221.0" y="394.0" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400">3 + 4</text>
+<path d="M329.0 142.2 L329.0 235.8" stroke="#b3461f" stroke-width="2.8"/>
+<path d="M320.0 235.8 L338.0 235.8" stroke="#b3461f" stroke-width="2.8"/>
+<path d="M320.0 142.2 L338.0 142.2" stroke="#b3461f" stroke-width="2.8"/>
+<circle cx="329" cy="189.0" r="5.6" fill="#b3461f"/>
+<text x="342.0" y="194.0" fill="#b3461f" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">20</text>
+<text x="329.0" y="370.0" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="700">27–30</text>
+<text x="329.0" y="394.0" fill="#b3461f" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400">2 + 3</text>
+<path d="M437.0 251.4 L437.0 282.6" stroke="#007570" stroke-width="2.8"/>
+<path d="M428.0 282.6 L446.0 282.6" stroke="#007570" stroke-width="2.8"/>
+<path d="M428.0 251.4 L446.0 251.4" stroke="#007570" stroke-width="2.8"/>
+<circle cx="437" cy="267.0" r="5.6" fill="#007570"/>
+<text x="450.0" y="272.0" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">10</text>
+<text x="437.0" y="370.0" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="700">38</text>
+<text x="437.0" y="394.0" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400">3 + 4</text>
+<text x="565.0" y="109.0" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="700">Same crews · a flat line is possible</text>
+<path d="M596.0 345.0 L1023.0 345.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="585.0" y="350.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">0</text>
+<path d="M596.0 306.0 L1023.0 306.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="585.0" y="311.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">5</text>
+<path d="M596.0 267.0 L1023.0 267.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="585.0" y="272.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">10</text>
+<path d="M596.0 228.0 L1023.0 228.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="585.0" y="233.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">15</text>
+<path d="M596.0 189.0 L1023.0 189.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="585.0" y="194.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">20</text>
+<path d="M596.0 150.0 L1023.0 150.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="585.0" y="155.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">25</text>
+<path d="M646.0 267.0 L646.0 298.2" stroke="#007570" stroke-width="2.8"/>
+<path d="M637.0 298.2 L655.0 298.2" stroke="#007570" stroke-width="2.8"/>
+<path d="M637.0 267.0 L655.0 267.0" stroke="#007570" stroke-width="2.8"/>
+<circle cx="646" cy="282.6" r="5.6" fill="#007570"/>
+<text x="659.0" y="287.6" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">8</text>
+<text x="646.0" y="370.0" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="700">20–21</text>
+<text x="646.0" y="394.0" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400">3 + 4</text>
+<path d="M754.0 251.4 L754.0 282.6" stroke="#007570" stroke-width="2.8"/>
+<path d="M745.0 282.6 L763.0 282.6" stroke="#007570" stroke-width="2.8"/>
+<path d="M745.0 251.4 L763.0 251.4" stroke="#007570" stroke-width="2.8"/>
+<circle cx="754" cy="267.0" r="5.6" fill="#007570"/>
+<text x="767.0" y="272.0" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">10</text>
+<text x="754.0" y="370.0" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="700">38</text>
+<text x="754.0" y="394.0" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400">3 + 4</text>
+<path d="M862.0 243.6 L862.0 306.0" stroke="#007570" stroke-width="2.8"/>
+<path d="M853.0 306.0 L871.0 306.0" stroke="#007570" stroke-width="2.8"/>
+<path d="M853.0 243.6 L871.0 243.6" stroke="#007570" stroke-width="2.8"/>
+<circle cx="862" cy="274.8" r="5.6" fill="#007570"/>
+<text x="875.0" y="279.8" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">9</text>
+<text x="862.0" y="370.0" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="700">45–48</text>
+<text x="862.0" y="394.0" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400">3 + 4</text>
+<path d="M970.0 243.6 L970.0 306.0" stroke="#007570" stroke-width="2.8"/>
+<path d="M961.0 306.0 L979.0 306.0" stroke="#007570" stroke-width="2.8"/>
+<path d="M961.0 243.6 L979.0 243.6" stroke="#007570" stroke-width="2.8"/>
+<circle cx="970" cy="274.8" r="5.6" fill="#007570"/>
+<text x="983.0" y="279.8" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">9</text>
+<text x="970.0" y="370.0" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="700">58–59</text>
+<text x="970.0" y="394.0" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400">3 + 4</text>
+<path d="M32.0 412.0 L1026.0 412.0" stroke="#dae4ea" stroke-width="1"/>
+<text x="32.0" y="436.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="400">Insulin (µU/ml). Whiskers extend two reported standard errors above and below each mean.</text>
+<text x="32.0" y="458.0" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="400">Bold labels mark flight days. Colored labels identify the contributing Skylab missions. Visits are equally spaced here.</text>
+</svg>
