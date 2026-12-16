@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="447" viewBox="0 0 1090 447">
+<title>Skylab plasma marker prediction errors and angiotensin I example</title>
+<rect width="1090" height="447" fill="white"/>
+<text x="30.00" y="30.00" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="700">SKYLAB   /   PLASMA CHEMISTRY   /   DAYS 13–14</text>
+<path d="M557.00 52.00 L557.00 419.00" stroke="#dae4ea" stroke-width="1"/>
+<text x="30.00" y="67.00" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="start" font-weight="700">Error across 15 markers</text>
+<text x="30.00" y="93.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="400">Mean absolute error in log₂ units. Lower is better.</text>
+<text x="30.00" y="137.00" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="16" text-anchor="start" font-weight="700">Forecast from earlier visits</text>
+<text x="30.00" y="171.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="400">β = 1.70</text>
+<path d="M160.00 166.00 L459.68 166.00" stroke="#b3461f" stroke-width="12"/>
+<text x="469.68" y="171.00" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">0.570</text>
+<text x="30.00" y="202.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="400">β = 1</text>
+<path d="M160.00 197.00 L332.63 197.00" stroke="#476376" stroke-width="12"/>
+<text x="342.63" y="202.00" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">0.328</text>
+<text x="30.00" y="233.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="400">Two-visit mean</text>
+<path d="M160.00 228.00 L251.92 228.00" stroke="#007570" stroke-width="12"/>
+<text x="261.92" y="233.00" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">0.175</text>
+<text x="30.00" y="282.00" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="16" text-anchor="start" font-weight="700">Reconstruction using later visits</text>
+<text x="30.00" y="316.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="400">β = 1.70</text>
+<path d="M160.00 311.00 L214.17 311.00" stroke="#b3461f" stroke-width="12"/>
+<text x="224.17" y="316.00" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">0.103</text>
+<text x="30.00" y="347.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="400">β = 1</text>
+<path d="M160.00 342.00 L218.26 342.00" stroke="#476376" stroke-width="12"/>
+<text x="228.26" y="347.00" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">0.111</text>
+<text x="30.00" y="378.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="400">Two-visit mean</text>
+<path d="M160.00 373.00 L212.69 373.00" stroke="#007570" stroke-width="12"/>
+<text x="222.69" y="378.00" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="700">0.100</text>
+<text x="30.00" y="425.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="400">Means use days 3–4 and 5–6 above, 5–6 and 27–30 below.</text>
+<text x="592.00" y="67.00" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="start" font-weight="700">Why the forecast missed</text>
+<text x="592.00" y="93.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="400">Angiotensin I, log₂ change from preflight</text>
+<path d="M622.00 354.00 L1014.00 354.00" stroke="#dae4ea" stroke-width="1"/>
+<text x="612.00" y="359.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">0</text>
+<path d="M622.00 274.00 L1014.00 274.00" stroke="#dae4ea" stroke-width="1"/>
+<text x="612.00" y="279.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">2</text>
+<path d="M622.00 194.00 L1014.00 194.00" stroke="#dae4ea" stroke-width="1"/>
+<text x="612.00" y="199.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">4</text>
+<path d="M622.00 114.00 L1014.00 114.00" stroke="#dae4ea" stroke-width="1"/>
+<text x="612.00" y="119.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="end" font-weight="400">6</text>
+<text x="622.00" y="377.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400">0</text>
+<text x="723.50" y="377.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400">3–4</text>
+<text x="781.50" y="377.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400">5–6</text>
+<text x="1013.50" y="377.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="400">13–14</text>
+<text x="817.00" y="399.00" fill="#112e44" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="700">Flight day</text>
+<polyline points="622.00,354.00 625.95,353.91 629.91,353.72 633.86,353.44 637.82,353.08 641.77,352.66 645.73,352.17 649.68,351.62 653.64,351.02 657.59,350.36 661.55,349.64 665.50,348.87 669.45,348.06 673.41,347.19 677.36,346.28 681.32,345.31 685.27,344.31 689.23,343.26 693.18,342.16 697.14,341.02 701.09,339.84 705.05,338.61 709.00,337.35 712.95,336.04 716.91,334.69 720.86,333.31 724.82,331.88 728.77,330.41 732.73,328.91 736.68,327.37 740.64,325.79 744.59,324.17 748.55,322.52 752.50,320.83 756.45,319.11 760.41,317.34 764.36,315.55 768.32,313.72 772.27,311.85 776.23,309.95 780.18,308.01 784.14,306.04 788.09,304.04 792.05,302.00 796.00,299.93 799.95,297.83 803.91,295.69 807.86,293.52 811.82,291.32 815.77,289.09 819.73,286.82 823.68,284.52 827.64,282.19 831.59,279.83 835.55,277.44 839.50,275.02 843.45,272.57 847.41,270.08 851.36,267.57 855.32,265.02 859.27,262.45 863.23,259.84 867.18,257.21 871.14,254.55 875.09,251.85 879.05,249.13 883.00,246.38 886.95,243.59 890.91,240.78 894.86,237.95 898.82,235.08 902.77,232.18 906.73,229.26 910.68,226.30 914.64,223.32 918.59,220.31 922.55,217.28 926.50,214.21 930.45,211.12 934.41,208.00 938.36,204.85 942.32,201.68 946.27,198.47 950.23,195.25 954.18,191.99 958.14,188.71 962.09,185.40 966.05,182.06 970.00,178.70 973.95,175.31 977.91,171.89 981.86,168.45 985.82,164.98 989.77,161.49 993.73,157.97 997.68,154.42 1001.64,150.85 1005.59,147.25 1009.55,143.63 1013.50,139.98" fill="none" stroke="#b3461f" stroke-width="3"/>
+<circle cx="723.50" cy="333.94" r="5" fill="#007570" stroke="white" stroke-width="1.5"/>
+<circle cx="781.50" cy="306.62" r="5" fill="#007570" stroke="white" stroke-width="1.5"/>
+<circle cx="1013.50" cy="344.36" r="5" fill="#007570" stroke="white" stroke-width="1.5"/>
+<circle cx="1013.50" cy="139.98" r="5" fill="#b3461f" stroke="white" stroke-width="1.5"/>
+<text x="973.00" y="137.00" fill="#b3461f" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="end" font-weight="700">Forecast 5.35</text>
+<text x="1008.00" y="327.00" fill="#007570" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="end" font-weight="700">Observed 0.24</text>
+<text x="592.00" y="425.00" fill="#476376" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="400">Teal dots show log₂ ratios of published group means.</text>
+</svg>

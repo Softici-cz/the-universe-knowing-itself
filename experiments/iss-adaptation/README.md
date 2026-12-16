@@ -2,6 +2,8 @@
 
 [Issue #8](https://github.com/Softici-cz/the-universe-knowing-itself/issues/8) · 16 December 2026 · [Reproduce the analysis](#reproduce-the-analysis) · [Numerical results](results.json)
 
+**[Independent check on Skylab, days 13–14](skylab/README.md)** · The ISS shape transferred poorly to 15 plasma chemistry and hormone markers when only the first two visits were available. The follow-up separates early forecasts from reconstruction with later samples. Direct validation on another plasma RNA cohort remains open.
+
 **A common curve passed the proposed test. Averaging the two most recent scores worked slightly better.** In six astronauts, a model with a shared shape cut the mean absolute forecast error from 0.774 to 0.195 versus repeating the day-60 score. Almost all that gain came from one panel. After seeing this result we tried a simpler control, the mean of days 30 and 60. Its error was 0.188. Three dependent outcomes from one late visit give little basis for ranking such close predictions.
 
 ## The fourth visit
