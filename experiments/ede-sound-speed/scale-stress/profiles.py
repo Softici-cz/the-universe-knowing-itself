@@ -186,7 +186,10 @@ def read(name):
 
 def warm(pool, mode):
     file = Path("warm_" + mode + ".csv")
-    if file.exists():
+    if file.exists() and all(
+        Path("warm_" + k + "_" + mode + ".npz").is_file()
+        for k in ("time", "scale", "stress", "both")
+    ):
         return
     items = []
     for kind in ["time", "stress", "scale", "both"]:
