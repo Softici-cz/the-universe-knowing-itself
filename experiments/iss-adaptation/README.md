@@ -2,6 +2,8 @@
 
 [Issue #8](https://github.com/Softici-cz/the-universe-knowing-itself/issues/8) · 16 December 2026 · [Reproduce the analysis](#reproduce-the-analysis) · [Numerical results](results.json)
 
+**[Can we tell which way time runs without a baseline?](arrow/README.md)** · A stationary model gave 50% accuracy from the response alone and 70.9% from changes in both input and response. The fixed rule for slowing changes scored 50.8% across eight ISS tables. The [derivation](arrow/DERIVATION.md) relates the effect to adaptation speed and local memory under explicit assumptions.
+
 **[Can a moving reference predict the next flight measurement?](reference/README.md)** · The model beat the controls in two of nine tests. On seven ISS tables we bounded the best possible gain from common weights. The combined data recovered the order of the visits, with preflight fixing the direction. Results varied across studies.
 
 **[Do magnitude, speed and history predict a return toward preflight?](combined/README.md)** · The three-term probability model beat the simpler alternatives only in the iron study. Removing older history changed none of 165 yes/no predictions. A separate ranking rule failed its transfer test on two further ISS tables.
