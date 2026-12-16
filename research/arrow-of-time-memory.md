@@ -8,7 +8,7 @@ Give an observer two bodies and a way to tell which is hotter. Make every nonzer
 
 No fixed finite budget works for arbitrarily weak currents under those rules. The result is about learning the sign of a measurable mean. The apparatus supplies temperature comparisons, energy measurements and direction labels. An observer that must invent those concepts, rule out hidden work or establish the second law for every system faces a different problem.
 
-[What is counted](#what-is-counted) · [Experimental checks](#from-heat-exchanges-to-a-decision) · [Exact bound](#the-minimum-for-three-decisions) · [Deterministic proof](#without-an-auxiliary-coin) · [Run the experiments](../experiments/README.md#round-13)
+[What is counted](#what-is-counted) · [Experimental checks](#from-heat-exchanges-to-a-decision) · [Exact bound](#the-minimum-for-three-decisions) · [Deterministic proof](#without-an-auxiliary-coin) · [Related work](#related-work-and-scope-of-the-proof) · [Run the experiments](../experiments/README.md#round-13)
 
 ## What is counted?
 
@@ -135,7 +135,7 @@ At +90 µV the four-bit example would take an average of 331 seconds. At +25 µV
 
 ## The minimum for three decisions
 
-Finite-memory testing has a long history, including [Hellman and Cover (1970)](https://doi.org/10.1214/aoms/1177696958) and [Berg, Ordentlich and Shayevitz](https://arxiv.org/abs/2005.07445). A rule that keeps updating a guess indefinitely can have different guarantees from one that must stop and save a verdict. Here is a derivation for the stopping rule specified above.
+[Hellman and Cover (1970)](https://doi.org/10.1214/aoms/1177696958) studied testing with finite memory. The [comparison with earlier work](#related-work-and-scope-of-the-proof) explains why the stopping rule and the accounting for verdict states matter here.
 
 Write $R=p_* /(1-p_*)>1$ and $h=(1-\epsilon)/\epsilon$, with $0<\epsilon<1/2$ and $1/2<p_*<1$. Define
 
@@ -186,6 +186,14 @@ $$
 The first line uses $R^j-hR^{m-j}\le R^m-h$ and its reflection. The last uses $R^j+R^{m-j}\ge S_m$ for every integer $j$.
 
 Equality would require every positive-weight forest giving the positive verdict to have exclusively positive labels, and every forest giving the negative verdict exclusively negative labels. Both kinds must exist. In a positive forest, replace the outgoing edge at one state by an edge directly into the negative verdict from a negative forest. The new edge cannot create a cycle. From the same start the result is either positive or negative, with mixed labels in both cases. This contradicts equality for $m\ge2$. For $m\le1$ even the weak inequality fails.
+
+Why does strictness matter? At a boundary $R^m-h=h^2 S_m$, the formal weights
+
+$$
+A_-(x)=1,\qquad A_0(x)=h(x^{\lfloor m/2\rfloor}+x^{\lceil m/2\rceil}),\qquad A_+(x)=x^m
+$$
+
+meet all three endpoint requirements with equality. At $x=1$ the neutral odds are $2h/2=h$. At $x=R$ the positive odds are $R^m/(1+hS_m)=h$, and reflection gives the negative case. Positive odds increase for $x\ge R$, so the tails also pass. Thus nonnegative coefficients and the degree bound alone would allow equality. The edge replacement above rules it out for an actual stopping controller.
 
 ### A construction approaching the bound
 
@@ -281,6 +289,26 @@ $$
 $$
 
 States 0 and 12 report no and yes. Exact endpoint successes are 96.30% and 96.21%. Both binary rules are monotone under a coupling using the same inputs and gate draws.
+
+## Related work and scope of the proof
+
+**The three-hypothesis problem predates this note.** The closest reference we found is B. Chandrasekaran and K. B. Lakshmanan, [*Finite memory multiple hypothesis testing: Close-to-optimal schemes for Bernoulli problems*](https://doi.org/10.1109/TIT.1978.1055968), *IEEE Transactions on Information Theory* **24**(6), 755–759 (November 1978).
+
+The [IEEE abstract](https://ieeexplore.ieee.org/document/1055968) and the authors' [1976–77 Ohio State research report, pp. 21–22](https://files.eric.ed.gov/fulltext/ED154777.pdf#page=29) describe a lower bound on error and a construction that can match optimal performance using at most one extra bit. Ohio State also [lists their 1977 paper on multiple hypotheses](https://files.eric.ed.gov/fulltext/ED171275.pdf#page=61). The two one-bit comparisons answer different questions. The 1978 abstract compares a construction with an optimum. Here, at $p_*=3/4$ and 5% maximum error, the minimum rises from four to five bits when the controller loses its auxiliary random source.
+
+### What changes when a decision must be final?
+
+[Shubert (1974), equations (1.1)–(1.2) and §2](https://upload.wikimedia.org/wikipedia/commons/a/a5/Some_remarks_on_the_finite-memory_K-hypotheses_problems_%28IA_someremarksonfin00shub%29.pdf#page=5) studies the worst long-run frequency of errors and gives a bound for three hypotheses with three states. [Lakshmanan and Chandrasekaran (1979), equations (1)–(4)](https://doi.org/10.1016/S0019-9958(79)90402-9) use long-run error for a two-way test with separated intervals of biases. Once a controller stops and permanently displays its decision, the long-run fraction of mistakes is either zero or one on each run. Its expectation then equals the probability of a wrong verdict. A general rule that keeps revising its answer need never reach such a state. Bounds for these tasks require attention to the stopping rule and to which states count.
+
+The advantage of randomisation also has precedents. [Hellman and Cover (1971)](https://isl.stanford.edu/~cover/papers/paper020.pdf) give binary examples with large memory savings. [Berg, Shayevitz and Ordentlich (2020)](https://arxiv.org/abs/2005.07445) bound the long-run Bayes error for deterministic binary tests.
+
+### Which steps have precedents?
+
+[Leighton and Rivest, §4](https://people.csail.mit.edu/rivest/pubs/LR83.pdf#page=8) use the Markov chain tree theorem to express state probabilities as ratios of polynomials with nonnegative coefficients. For absorption, [Pitman and Tang, equation (1.9)](https://doi.org/10.3150/16-BEJ916) give the forest identity used here. [Barritz (2026), Lemma 3](https://hexagonmath.org/pdf/2612.01252v1#page=3) also counts labelled forests for a deterministic two-output Bernoulli factory. The manuscript's [provenance statement](https://hexagonmath.org/2612.01252v1) identifies the text as primarily AI-generated. The derivation here relies on the published forest identity.
+
+For the [randomised bound](#why-fewer-states-cannot-work), we reflect coefficients at reciprocal odds, rule out equality by replacing a terminal edge and [approach the bound with rare exits](#a-construction-approaching-the-bound). The [deterministic argument](#without-an-auxiliary-coin) counts forests for twelve and thirteen working states. It establishes a minimum in bits for a particular error and bias, leaving the exact deterministic state count open.
+
+**Literature check, 16 December 2026.** We found no matching proof of this combination in the texts examined. We could verify the 1978 abstract and the authors' earlier summary, but could not inspect the full 1978 proof. Its exact assumptions, bound and possible overlap with these steps remain unresolved. We make no priority claim.
 
 ## Reproduction and limits
 
