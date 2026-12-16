@@ -1,0 +1,43 @@
+Two decisions, deterministic. m=6, best possible relaxed odds <= 729/127 < 19
+Two decisions, deterministic. m=7, best possible relaxed odds <= 2187/121 < 19
+Three decisions, deterministic. m=12, counts (C,E) before edge flips: [(2, 2)]
+Three decisions, deterministic. m=13, counts (C,E) before edge flips: [(2, 1), (2, 2), (3, 2), (4, 2)]
+Three decisions, randomised. Bias p, active states, total states, bits.
+  0.900      6      9     4
+  0.800     10     13     4
+  0.750     12     15     4
+  0.700     16     19     5
+  0.600     33     36     6
+  0.550     66     69     7
+  0.510    330    333     9
+  0.501   3292   3295    12
+Binary, randomised. 6+2 states, 3 bits.
+    p        decision probabilities in order                  mean events
+  1/4      0.9996163301    0.0003836699          55.967465
+  1/2      0.9588550984    0.0411449016         131.277281
+  3/4      0.0493403076    0.9506596924         123.079710
+Binary, deterministic. 11+2 states, 4 bits.
+    p        decision probabilities in order                  mean events
+  1/4      0.9999689505    0.0000310495           7.681059
+  1/2      0.9629629630    0.0370370370          28.000000
+  3/4      0.0378918966    0.9621081034          31.445112
+Three, randomised small. 12+3 states, 4 bits.
+    p        decision probabilities in order                  mean events
+  1/4      0.9500618357    0.0499363601    0.0000018042       24702.462108
+  1/2      0.0249858564    0.9500282871    0.0249858564       32186.717435
+  3/4      0.0000018042    0.0499363601    0.9500618357       24702.462108
+Three, randomised fast. 13+3 states, 4 bits.
+    p        decision probabilities in order                  mean events
+  1/4      0.9506441695    0.0493549466    0.0000008839         483.693541
+  1/2      0.0245312763    0.9509374474    0.0245312763        1007.469205
+  3/4      0.0000008839    0.0493549466    0.9506441695         483.693541
+Three, deterministic. 26+3 states, 5 bits.
+    p        decision probabilities in order                  mean events
+  1/4      0.9797227745    0.0202703845    0.0000068409          47.314890
+  1/2      0.0201527545    0.9592711138    0.0205761317          67.935782
+  3/4      0.0000001387    0.0202703845    0.9797294768          38.348899
+Weaker 2:1 test, 27+3 states, 5 bits.
+  1/3 correct 0.9543813222, mean events 339.172575
+  1/2 correct 0.9548352122, mean events 850.297033
+  2/3 correct 0.9543813222, mean events 339.172575
+Excursion formula and elimination agree for all three lines at seven biases.

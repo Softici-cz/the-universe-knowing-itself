@@ -1,0 +1,56 @@
+All 2048 assignments of the 11-state deterministic working rule checked.
+Simulated independent runs, 100,000 per cell, seed 20261216.
+line  p        exact       observed       SE      mean inputs     95th pct
+  12  1/4   0.95006184  0.95135000  0.000689      24702.462      73984
+  12  1/2   0.95002829  0.94966000  0.000689      32186.717      96429
+  12  3/4   0.95006184  0.94921000  0.000689      24702.462      73984
+  13  1/4   0.95064417  0.95011000  0.000685        483.694       1420
+  13  1/2   0.95093745  0.95128000  0.000683       1007.469       3027
+  13  3/4   0.95064417  0.95082000  0.000685        483.694       1420
+  27  1/3   0.95438132  0.95369000  0.000660        339.173        935
+  27  1/2   0.95483521  0.95485000  0.000657        850.297       2587
+  27  2/3   0.95438132  0.95485000  0.000660        339.173        935
+Small uses 256-step absorbing blocks. Fast and weak update at each input.
+Raw swap simulation, 100,000 records per cell, seed 130125. Deterministic 29-state rule.
+condition    plus share  P(-)      P(0)      P(+)     contacts   transfers
+tracked     0.749987    0.000000  0.021180  0.978820     83.768     38.297
+equal       0.500258    0.019510  0.960280  0.020210    211.620     67.739
+scrambled   0.499963    0.020130  0.958940  0.020930    148.353     67.834
+reversed    0.250179    0.979090  0.020910  0.000000    103.712     47.414
+Variable heat. 1,000,000 draws, seed 20261218.
+  mean +0.500300  positive share 0.600240  randomised plus share 0.750078
+  mean -0.500300  positive share 0.399760  randomised plus share 0.249683
+  effective p 0.60   P(positive verdict) 0.25602057
+  effective p 0.75   P(positive verdict) 0.95064417
+Fast four-bit rule. A fair input repeated in blocks.
+  length  1   false direction 0.04906255
+  length  2   false direction 0.31560327
+  length  5   false direction 0.79323869
+  length 10   false direction 0.91848188
+True p = 0.75. Independent read error, effective p, success.
+   0.00   0.7500    0.95064417
+   0.01   0.7450    0.94429285
+   0.05   0.7250    0.90911226
+   0.10   0.7000    0.83534340
+   0.25   0.6250    0.39994254
+Randomised rules. Strict bias threshold by bit budget.
+bits  live    log odds     p floor
+   3     5    2.969471    0.951176
+   4    13    1.032265    0.737355
+   5    29    0.455710    0.611996
+   6    61    0.215996    0.553790
+   7   125    0.105335    0.526309
+   8   253    0.052035    0.513006
+   9   509    0.025863    0.506465
+Pal et al., arXiv:1811.07291 Fig. 4(e). Conditional calculations, no raw runs.
+ T1/nK  log ratio       p    m bits    P4(+)    P5(+)   mean4   mean5
+ 22.53  2.157     0.896321   7  4   0.993232 0.987158   199.69  105.34
+ 29.84  1.557     0.825922   9  4   0.988410 0.983664   284.12  133.74
+ 63.90  0.701     0.668409  19  5   0.681743 0.955416   912.07  333.73
+Singh et al., Table I. Three-jump return via 01 then 10 vs reverse.
+ V/uV   log odds     p      m bits    Hz       P4(+)   mean4 events  seconds
+  90   1.118199  0.753655   12  4   1.41763  0.954785     469.717    331.34
+  50   0.467799  0.614863   29  5   3.10624  0.337453    1091.617    351.43
+  25   0.121976  0.530456  108  7   2.53231  0.053035    1021.438    403.36
+ -25   0.396179  0.597769   34  6   2.32442  0.245012    1095.439    471.27
+ -50   0.458179  0.612582   29  5   2.64886  0.324100    1093.429    412.79
