@@ -1,0 +1,18 @@
+Equal priors. Number of pairs to reach 95% including half credit for ties.
+Readout         pairs     previous    accuracy
+cross sign        23   0.94427703  0.95195005
+joint sign         9   0.92944336  0.95107269
+full data          5   0.92944336  0.95107269
+cross +10%        37   0.94721066  0.95187789
+joint +10%        17   0.94998746  0.95972306
+Cross sign at 25 pairs = 0.95848632
+
+300000 independent input pairs, seed 20261217. Same inputs for both angles.
+angle +1 * pi/4:  P(cross votes +)=0.6658867  P(joint votes +)=0.7502900
+  cross  groups=13043  accuracy=0.951928  SE=0.001873
+  joint  groups=33333  accuracy=0.951880  SE=0.001182
+  full   groups=60000  accuracy=0.950683  SE=0.000881
+angle -1 * pi/4:  P(cross votes +)=0.3341133  P(joint votes +)=0.2497100
+  cross  groups=13043  accuracy=0.951928  SE=0.001873
+  joint  groups=33333  accuracy=0.951880  SE=0.001182
+  full   groups=60000  accuracy=0.950683  SE=0.000881

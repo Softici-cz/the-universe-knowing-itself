@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One bit and the arrow of time</title>
+<style>
+:root { --ink:#142e31; --green:#00675e; --light:#e2f1e9; --line:#becdc7; --paper:#fffefa;
+  --accent:#b44522; --muted:#496461; font: 100%/1.53 system-ui,sans-serif; color:var(--ink); background:#f2f1e9 }
+* { box-sizing:border-box }
+html[lang=en] [lang=cs],html[lang=cs] [lang=en],[hidden] { display:none!important }
+body { margin:auto; padding:clamp(.65rem,3vw,2rem); max-width:60rem }
+header,nav,.row,footer { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem }
+header,footer,.between { justify-content:space-between }
+header,footer { color:var(--muted); font-size:.86rem }
+header strong { letter-spacing:.09em; text-transform:uppercase }
+h1,h2 { font:normal clamp(1.9rem,5vw,3.8rem)/1.07 Georgia,serif; margin:.48em 0; letter-spacing:-.03em }
+h2 { font-size:clamp(1.6rem,4vw,2.1rem); margin-top:0 }
+p { max-width:74ch; margin:.7rem 0 1.1rem }
+button { font:inherit; font-weight:600; color:var(--ink); cursor:pointer; padding:.46rem .83rem;
+  background:transparent; border:1px solid #8da49d; border-radius:.45rem; min-height:2.55rem }
+button[aria-pressed=true],button.primary { background:var(--green); color:white; border-color:var(--green) }
+button:hover { box-shadow:0 0 0 2px var(--ink) }
+button:focus-visible,input:focus-visible { outline:3px solid var(--accent); outline-offset:3px }
+nav button { flex:1 1 auto }
+main { background:var(--paper); border:1px solid var(--line); border-radius:1rem;
+  padding:clamp(.85rem,3vw,2rem); margin:1rem 0 }
+.controls,.results { display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr)) }
+.controls { margin:1rem 0 }
+.controls label,.controls b { display:block; font-size:.91rem; margin-bottom:.35rem }
+input[type=range] { width:100%; min-height:2rem; margin:0; accent-color:var(--green); cursor:pointer }
+output { color:var(--green); font:bold 1.1rem/1.4 ui-monospace,monospace }
+label output { float:right }
+.tile { background:var(--light); border-radius:.65rem; padding:.9rem 1rem; min-width:0 }
+.tile strong { display:block; color:var(--green); font-size:clamp(1.5rem,4vw,2rem); line-height:1.28 }
+small,.muted { font-size:.89rem; color:var(--muted) }
+figure { margin:1rem 0; background:#153639; color:white; border-radius:.65rem; padding:clamp(.45rem,2vw,1.3rem) }
+figcaption { font-size:.86rem; padding:.45rem .15rem 0; color:#cef0e5 }
+.grid { display:grid; grid-template-columns:1.35rem repeat(13,minmax(0,1fr)); gap:clamp(1px,.6vw,.38rem);
+  font:bold clamp(.68rem,2.75vw,1rem)/1.1 ui-monospace,monospace; text-align:center }
+.grid span { display:grid; place-items:center; border-radius:.26rem; min-height:clamp(1.6rem,5.3vw,2.5rem) }
+.grid .step { color:#bcd3d2; font-size:.81em; min-height:1.3rem }
+.site { color:#ffca85; background:#28494c }
+.site.watch { box-shadow:inset 0 0 0 2px #80ecd1 }
+.zero { background:#e2f1e91c }
+.one { background:#91e7cf; color:#153639 }
+code { font:600 1.03em ui-monospace,monospace; letter-spacing:.07em }
+.callout { border-left:3px solid var(--accent); padding:.25em 0 .25em .9rem; margin-bottom:0 }
+table { width:100%; margin:.9rem 0; border-collapse:collapse; font-variant-numeric:tabular-nums }
+td,th { text-align:right; border-bottom:1px solid var(--line); padding:.55em .25em }
+tr>:first-child { text-align:left }
+td { color:var(--green); font-weight:600 }
+td.meter { width:36% }
+.track { display:block; height:.67rem; border-radius:.2rem; background:#e3e7e2; position:relative }
+.track::after { content:""; position:absolute; height:145%; top:-22%; left:95%; border-left:2px solid var(--accent) }
+.track i { display:block; background:var(--green); height:100%; border-radius:.2rem }
+@media(max-width:34rem) {
+  nav { gap:.35rem }
+  nav button { font-size:.88rem; padding:.45em }
+  .meter { display:none }
+  table { font-size:.9rem }
+  .grid { grid-template-columns:1rem repeat(13,minmax(0,1fr)) }
+}
+</style>
+</head>
+<body>
+<header>
+  <strong>The Universe Knowing Itself · 25</strong>
+  <button id="language">Česky</button>
+</header>
+<h1><span lang="en">One bit and the arrow of time</span><span lang="cs">Jeden bit a šipka času</span></h1>
+<nav>
+  <button id="tabHeat" aria-controls="heat"><span lang="en">01 · Two gases</span><span lang="cs">01 · Dva plyny</span></button>
+  <button id="tabMixer" aria-controls="mixer"><span lang="en">02 · Phase</span><span lang="cs">02 · Fáze</span></button>
+  <button id="tabFilm" aria-controls="film"><span lang="en">03 · Film</span><span lang="cs">03 · Film</span></button>
+</nav>
+<main>
+<section id="film" aria-labelledby="tabFilm">
+  <h2><span lang="en">Which way is the film running?</span><span lang="cs">Kterým směrem běží film?</span></h2>
+  <p lang="en">A particle starts at a random site on a ring. At each step it follows 0 → 1 → 2 → 0 with probability ¾ and goes the other way with probability ¼. A fair coin decides whether to reverse the sample. You keep one bit per frame. A hit is 1.</p>
+  <p lang="cs">Částice začne na náhodném místě na kruhu. V každém kroku pokračuje ve směru 0 → 1 → 2 → 0 s pravděpodobností ¾ a opačně s pravděpodobností ¼. Hod mincí rozhodne o obrácení záznamu. Z každého snímku si ponecháš jeden bit. Zásah je 1.</p>
+  <div class="controls">
+    <div><b><span lang="en">Where do you look?</span><span lang="cs">Kam se díváš?</span></b>
+      <div class="row"><button id="fixed"><span lang="en">Always 0</span><span lang="cs">Vždy 0</span></button>
+      <button id="moving">0 → 1 → 2 → 0</button></div>
+    </div>
+    <div><b><span lang="en">What can the coin reverse?</span><span lang="cs">Co může hod mincí obrátit?</span></b>
+      <div class="row"><button id="original"><span lang="en">Original film</span><span lang="cs">Původní film</span></button>
+      <button id="tape"><span lang="en">Saved bits</span><span lang="cs">Uložené bity</span></button></div>
+    </div>
+  </div>
+  <figure>
+    <div id="grid" class="grid" aria-hidden="true"></div>
+    <figcaption id="caption"></figcaption>
+  </figure>
+  <div class="row between">
+    <div class="row"><button id="draw" class="primary"><span lang="en">Draw a new film</span><span lang="cs">Nový film</span></button>
+    <button id="reveal"></button></div>
+    <b id="truth" aria-live="polite"></b>
+  </div>
+  <p class="muted" id="sample"></p>
+  <div class="results" aria-live="polite">
+    <div class="tile"><span lang="en">Chance of reversal given these bits</span><span lang="cs">Pravděpodobnost obrácení podle bitů</span><strong id="posterior"></strong><small id="decision"></small></div>
+    <div class="tile"><span lang="en">Best accuracy across all films</span><span lang="cs">Nejlepší průměrná úspěšnost</span><strong id="accuracy"></strong>
+      <small lang="en">12 steps · 13 frames · equal prior odds</small><small lang="cs">12 kroků · 13 snímků · stejné výchozí šance</small></div>
+  </div>
+  <p class="callout" id="explain"></p>
+</section>
+<section id="heat" hidden aria-labelledby="tabHeat">
+  <h2><span lang="en">Can the last comparison tell the story?</span><span lang="cs">Stačí znát konečný poměr teplot?</span></h2>
+  <p lang="en">Two gases start at the same temperature and cool at different rates as their volume grows. They briefly exchange heat once. In history A the scale doubles before contact. In B it quadruples. Move the slider to compare the histories just after each contact.</p>
+  <p lang="cs">Dva plyny začínají při stejné teplotě a při rozpínání chladnou různě rychle. Jednou si krátce vymění teplo. V průběhu A při dvojnásobném měřítku, v průběhu B při čtyřnásobném. Posuvníkem porovnej stavy těsně po každém kontaktu.</p>
+  <label for="scale"><span lang="en">Relative scale</span><span lang="cs">Relativní měřítko</span> &nbsp; a/aᵦ <output id="scaleValue" for="scale"></output></label>
+  <input type="range" min="1" max="4" step="0.01" value="4" id="scale">
+  <div class="row between"><button id="start">1×</button><button id="early">2×</button><button id="late">4×</button></div>
+  <table>
+    <thead><tr><th><span lang="en">History</span><span lang="cs">Průběh</span></th><th>P(E₁ &gt; E₂)</th><th>ΔS / Cᵥ</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">A · 2×</th><td id="pa"></td><td id="sa"></td></tr>
+      <tr><th scope="row">B · 4×</th><td id="pb"></td><td id="sb"></td></tr>
+    </tbody>
+  </table>
+  <p class="muted" lang="en">P is the chance that the first thermal probe has more energy than the second. ΔS is the total gas entropy gained since the start. Cᵥ is one gas’s heat capacity. At contact the temperature difference falls to 3/5 in A or 5/6 in B of its preceding value.</p>
+  <p class="muted" lang="cs">P je pravděpodobnost, že první tepelná sonda má víc energie než druhá. ΔS je přírůstek entropie obou plynů od začátku. Cᵥ je tepelná kapacita jednoho z nich. Při kontaktu se rozdíl teplot zmenší na 3/5 původní hodnoty v A a na 5/6 v B.</p>
+  <p class="callout" id="heatMessage"></p>
+</section>
+<section id="mixer" hidden aria-labelledby="tabMixer">
+  <h2><span lang="en">Which phase did the mixer use?</span><span lang="cs">Kterou fázi použil směšovač?</span></h2>
+  <p lang="en">A reversible mixer uses +π/4 or −π/4, chosen once with equal odds. It receives fresh pairs of thermal oscillators with mean energies 3 and 1. Choose how many pairs to observe. Only the two one-bit records suffer independent read errors.</p>
+  <p lang="cs">Vratný směšovač používá úhel +π/4 nebo −π/4. Volba je náhodná, oba úhly jsou stejně pravděpodobné. Přicházejí nezávislé dvojice tepelných oscilátorů se středními energiemi 3 a 1. Zvol počet dvojic. Nezávislé chyby čtení se týkají jen dvou jednobitových záznamů.</p>
+  <div class="controls">
+    <div><label for="pairs"><span lang="en">Pairs</span><span lang="cs">Počet dvojic</span><output id="pairCount" for="pairs"></output></label>
+    <input id="pairs" type="range" min="1" max="41" value="9"></div>
+    <div><label for="noise"><span lang="en">Bit flip probability</span><span lang="cs">Pravděpodobnost chyby bitu</span><output id="noiseRate" for="noise"></output></label>
+    <input id="noise" type="range" min="0" max="50" value="0"></div>
+  </div>
+  <table>
+    <thead><tr><th><span lang="en">Record per pair</span><span lang="cs">Záznam z dvojice</span></th><th class="meter">0 → 100 %</th><th><span lang="en">Accuracy</span><span lang="cs">Úspěšnost</span></th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><span lang="en">Both energies</span><span lang="cs">Obě energie</span></th><td class="meter"><span class="track"><i id="barE"></i></span></td><td id="scoreE"></td></tr>
+      <tr><th scope="row"><span lang="en">Sign of one cross term</span><span lang="cs">Znaménko jednoho součinu</span></th><td class="meter"><span class="track"><i id="barC"></i></span></td><td id="scoreC"></td></tr>
+      <tr><th scope="row"><span lang="en">Sign of both terms combined</span><span lang="cs">Znaménko rozdílu součinů</span></th><td class="meter"><span class="track"><i id="barJ"></i></span></td><td id="scoreJ"></td></tr>
+      <tr><th scope="row"><span lang="en">Full amplitudes</span><span lang="cs">Úplné amplitudy</span></th><td class="meter"><span class="track"><i id="barF"></i></span></td><td id="scoreF"></td></tr>
+    </tbody>
+  </table>
+  <p lang="en" class="muted">The target is 95%. Each sign gives one vote. Split ties evenly. Full measurements keep the size of each difference as well. If the outputs are a + ib and c + id, the two votes for + use ad &lt; 0 and bc − ad &gt; 0.</p>
+  <p lang="cs" class="muted">Cíl je 95 %. Každé znaménko dává jeden hlas. Při shodě rozhodne los. Úplná data uchovávají také velikost rozdílu. Pro výstupy a + ib a c + id se pro + hlasuje podle ad &lt; 0 nebo podle bc − ad &gt; 0.</p>
+  <p class="callout" id="phaseMessage"></p>
+</section>
+</main>
+<footer><span lang="en">Model experiments · Works offline</span><span lang="cs">Modelové pokusy · Funguje offline</span><span>Research Note 25 · CC BY-SA 4.0</span></footer>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const set = (id, value) => { el(id).textContent = value; };
+const pressed = (id, on) => el(id).setAttribute("aria-pressed", String(on));
+let cs = false, moving = true, tape = false, reveal = false, movie, reversed;
+const tr = (en, cz) => cs ? cz : en;
+const number = (x, places) => x.toFixed(places).replace(".", tr(".", ","));
+const percent = (x, places = 2) => number(100*x, places) + tr("%", " %");
+
+function show(name) {
+  for (const page of ["Heat", "Mixer", "Film"]) {
+    el(page.toLowerCase()).hidden = name !== page;
+    pressed("tab" + page, name === page);
+  }
+}
+
+// A uniform initial distribution stays uniform under the walk. Reversing
+// a hidden film swaps the step probabilities. Reversing a saved tape
+// instead means evaluating the original likelihood on the reversed word.
+function scan(path, rotating) {
+  return path.map((x,j) => Number(x === (rotating ? j%3 : 0)));
+}
+function observe(path, reverse, bitsFirst, rotating) {
+  if (!reverse) return scan(path, rotating);
+  if (bitsFirst) return scan(path, rotating).reverse();
+  return scan(path.slice().reverse(), rotating);
+}
+function weight(bits, clockwise, rotating) {
+  // Common denominator 3 * 4^(length-1). The integer numerator fits here.
+  let mass = [1,1,1];
+  bits.forEach((bit, j) => {
+    if (j) mass = mass.map((_,x) =>
+      clockwise*mass[(x+2)%3] + (4-clockwise)*mass[(x+1)%3]);
+    const target = rotating ? j%3 : 0;
+    mass = mass.map((w,x) => Number(x === target) === bit ? w : 0);
+  });
+  return mass.reduce((a,b) => a+b, 0);
+}
+function likelihoods(bits, bitsFirst, rotating) {
+  return [weight(bits,3,rotating), bitsFirst ?
+    weight(bits.slice().reverse(),3,rotating) : weight(bits,1,rotating)];
+}
+function allWords(bitsFirst, rotating) {
+  let score = 0, total = 0;
+  for (let word=0; word<8192; word++) {
+    const bits = Array.from({length:13}, (_,j) => (word>>j)&1);
+    const [a,b] = likelihoods(bits, bitsFirst, rotating);
+    score += Math.max(a,b);
+    total += a+b;
+  }
+  return score/total;
+}
+const averages = new Map();
+function newFilm() {
+  movie = [Math.floor(Math.random()*3)];
+  for (let j=0; j<12; j++) movie.push((movie[j]+(Math.random()<0.75 ? 1 : 2))%3);
+  reversed = Math.random()<0.5;
+  reveal = false;
+  renderFilm();
+}
+function renderFilm() {
+  pressed("moving", moving);
+  pressed("fixed", !moving);
+  pressed("tape", tape);
+  pressed("original", !tape);
+  pressed("reveal", reveal);
+  const bits = observe(movie, reversed, tape, moving);
+  const [a,b] = likelihoods(bits, tape, moving);
+  const key = Number(moving)+2*Number(tape);
+  if (!averages.has(key)) averages.set(key, allWords(tape,moving));
+  const reverseChance = b/(a+b);
+  set("posterior", reverseChance < 1e-5 ? "< "+percent(1e-5,3) :
+    reverseChance > 1-1e-5 ? "> "+percent(1-1e-5,3) : percent(reverseChance,3));
+  set("accuracy", percent(averages.get(key)));
+  set("decision", a === b ? tr("Both orders are equally likely.", "Obě pořadí jsou stejně pravděpodobná.") :
+    (b > a ? tr("Best guess is reversed.", "Nejlepší tip je obráceně.") :
+             tr("Best guess is original.", "Nejlepší tip je původní pořadí.")));
+  set("reveal", reveal ? tr("Hide answer", "Skrýt řešení") : tr("Reveal answer", "Ukázat řešení"));
+  set("truth", !reveal ? "" : (reversed ? tr("Reversed", "Obráceně") : tr("Original order", "Původní pořadí")));
+  // On reveal show the source film and the probe in the order of the displayed bits.
+  const path = reversed ? movie.slice().reverse() : movie;
+  const target = j => moving ? (reversed && tape ? 12-j : j)%3 : 0;
+  const cell = (value, cls) => '<span class="'+cls+'">'+value+'</span>';
+  let cells = cell("j","step")+bits.map((_,j) => cell(j,"step")).join("");
+  if (reveal) {
+    for (let x=0; x<3; x++) {
+      cells += cell(x,"step")+path.map((site,j) =>
+        cell(site === x ? "●" : "", target(j) === x ? "site watch" : "site")).join("");
+    }
+  }
+  cells += cell("b","step")+bits.map(v => cell(v,v ? "one" : "zero")).join("");
+  el("grid").innerHTML = cells;
+  set("caption", tr("Saved bits  ", "Uložené bity  ")+bits.join("")+
+    (reveal ? tr("   ·   Dot = particle, outline = probe. Sites in displayed order  ",
+                 "   ·   Tečka označuje částici, rámeček sondu. Polohy v pořadí bitů  ")+path.join(" ") : ""));
+  set("sample", tr("Changing a setting keeps the film and coin toss. The calculation uses only this one bit string.",
+    "Změna nastavení zachová film i hod mincí. Výpočet používá jen právě zobrazenou řadu bitů."));
+  if (tape) set("explain", tr("Reversing the saved bits keeps every word just as likely. Reversal and reflection of the relative motion leave the pattern of hits unchanged.",
+    "Každá řada bitů je stejně pravděpodobná jako její obrácená verze. Když pohyb vůči sondě obrátíme a zrcadlíme, dostaneme původní zákon pohybu. Zrcadlení přitom žádný zásah nezmění."));
+  else if (moving) set("explain", tr("A stretch of zeros between two hits counts exactly three steps against the probe. Only the two ends of the film can hide a partial trip around the ring.",
+    "Každý souvislý úsek nul mezi dvěma zásahy znamená přesně tři kroky proti směru sondy. Nedokončený oběh se může skrýt jen na krajích záznamu."));
+  else set("explain", tr("Reflect the ring around site 0. Every hit stays a hit while clockwise and counterclockwise swap roles. Even a very long film cannot help this probe.",
+    "Zrcadlení kolem místa 0 zachová všechny zásahy a vymění oba směry pohybu. Této sondě nepomůže ani libovolně dlouhý film."));
+}
+
+function histories(x) {
+  const ratioA = x < 2 ? x : 0.75*x;
+  const ratioB = x < 4 ? x : 3;
+  return {pa:ratioA/(1+ratioA), pb:ratioB/(1+ratioB),
+          sa:x<2 ? 0 : Math.log(27/25), sb:x<4 ? 0 : Math.log(75/64)};
+}
+function renderHeat() {
+  const x = Number(el("scale").value);
+  set("scaleValue", number(x,2)+"×");
+  for (const [id,y] of Object.entries(histories(x))) {
+    set(id, id.startsWith("p") ? percent(y) : number(y,6));
+  }
+  if (x < 2) set("heatMessage", tr("The ratios change as the gases cool. No heat has flowed yet, so the total gas entropy is constant.",
+    "Poměry teplot se s ochlazováním mění. Teplo zatím neproudí a celková entropie plynů zůstává stejná."));
+  else if (x < 4) set("heatMessage", tr("A has exchanged heat and B has not. Repeated comparisons here can tell the histories apart. Try 4×.",
+    "V průběhu A už došlo k výměně tepla, v B ještě ne. Opakované porovnání v tomto místě oba průběhy rozliší. Zkus 4×."));
+  else set("heatMessage", tr("Both now give the same comparison probability. The entropy gain in B is more than twice that in A. Try 2× to find the difference before the end.",
+    "Oba průběhy dávají stejnou pravděpodobnost. V B přitom přibylo více než dvakrát tolik entropie jako v A. Zkus 2× a najdi rozdíl před koncem."));
+}
+function vote(n,p) {
+  let mass = (1-p)**n, score = 0;
+  for (let k=0; k<=n; k++) {
+    score += mass*(2*k === n ? 0.5 : Number(2*k > n));
+    mass *= (n-k)/(k+1)*p/(1-p);
+  }
+  return score;
+}
+function rates(n, e) {
+  const flip = p => e+(1-2*e)*p;
+  return {E:0.5, C:vote(n,flip(2/3)), J:vote(n,flip(3/4)), F:vote(2*n-1,3/4)};
+}
+function renderMixer() {
+  const n = Number(el("pairs").value), e = Number(el("noise").value)/100;
+  set("pairCount", n);
+  set("noiseRate", percent(e,0));
+  const values = rates(n,e);
+  for (const [id,y] of Object.entries(values)) {
+    set("score"+id, y>0.9999995 ? "> "+percent(0.999999,4) : percent(y,4));
+    el("bar"+id).style.width = 100*y+"%";
+  }
+  const status = values.J >= 0.95 ? tr("The combined sign reaches the target.", "Znaménko rozdílu dosáhlo cíle.") :
+    tr("The combined sign is below the target.", "Znaménko rozdílu je pod cílem.");
+  set("phaseMessage", status+" "+tr("Both signs need a shared phase reference. Energies alone carry no information about the sign of the angle.",
+    "Obě znaménka potřebují společnou fázovou referenci. Ze samotných energií se znaménko úhlu vyčíst nedá."));
+}
+function renderAll() {
+  document.documentElement.lang = tr("en","cs");
+  document.title = tr("One bit and the arrow of time", "Jeden bit a šipka času");
+  set("language", tr("Česky","English"));
+  renderHeat();
+  renderMixer();
+  renderFilm();
+}
+el("language").onclick = () => { cs = !cs; renderAll(); };
+for (const name of ["Film","Heat","Mixer"]) el("tab"+name).onclick = () => show(name);
+el("draw").onclick = newFilm;
+el("reveal").onclick = () => { reveal = !reveal; renderFilm(); };
+el("fixed").onclick = () => { moving = false; renderFilm(); };
+el("moving").onclick = () => { moving = true; renderFilm(); };
+el("tape").onclick = () => { tape = true; renderFilm(); };
+el("original").onclick = () => { tape = false; renderFilm(); };
+for (const [id,x] of [["start",1],["early",2],["late",4]]) {
+  el(id).onclick = () => { el("scale").value = x; renderHeat(); };
+}
+el("scale").oninput = renderHeat;
+el("pairs").oninput = el("noise").oninput = renderMixer;
+show("Film");
+newFilm();
+renderAll();
+</script>
+</body>
+</html>

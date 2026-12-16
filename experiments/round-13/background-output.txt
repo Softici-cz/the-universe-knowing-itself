@@ -1,0 +1,9 @@
+13 correlated BAO measurements. Shape = m, (n,q) or (m,q).
+  lcdm         h*r_d=101.539773 Mpc   chi2=10.27104100   shape=[0.29746182]
+  power        h*r_d=88.261547 Mpc   chi2=96.96552166   shape=[2.19179219e+00 2.21006635e-19]
+  p = 0.456247634   b = 1.58e-20 (boundary limit)
+  Post hoc check p=sigma and b=0, chi2=96.96781901
+  bounce       h*r_d=101.243305 Mpc   chi2=10.10135516   shape=[0.30334591 0.01775496]
+  B=0.0001550413197    epsilon=0.0011740457    z_b=11.5121870
+  Necessary for z=1090 with radiation. No CMB fit.
+  B <= 3.04676e-10, direct fractional change in H(2.33) <= 1.77443e-08
