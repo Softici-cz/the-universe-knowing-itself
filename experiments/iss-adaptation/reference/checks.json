@@ -1,0 +1,175 @@
+{
+  "two_tables": {
+    "planes": {
+      "iss_cytokines": [
+        1.5108250174722875,
+        -1.0531877639306457,
+        0.10164039660763964
+      ],
+      "vitaminK2011": [
+        1.0,
+        3.7662728404321464,
+        -0.24782712824612696
+      ]
+    },
+    "cytokine_fraction": 0.7814718595319042,
+    "combination": [
+      1.399195376299486,
+      2.220446049250313e-16,
+      0.025271908247357984
+    ],
+    "day15_weight": 0.10599215543122514,
+    "attained": [
+      1.3991953762994858,
+      1.399195376299486
+    ]
+  },
+  "ordering": {
+    "pooled": {
+      "at_least_as_good": 2,
+      "strictly_better": 0,
+      "true_score": -34.666666666666664,
+      "minimum": -34.666666666666664
+    },
+    "best_paths": [
+      [
+        15,
+        30,
+        60,
+        120,
+        180
+      ],
+      [
+        180,
+        120,
+        60,
+        30,
+        15
+      ]
+    ],
+    "margin_to_next": 2.0,
+    "equal_tables": {
+      "at_least_as_good": 2,
+      "strictly_better": 0,
+      "true_score": -0.2784160284160284,
+      "minimum": -0.2784160284160284
+    },
+    "omit_table": {
+      "iss_bone": {
+        "at_least_as_good": 2,
+        "strictly_better": 0,
+        "true_score": -34.333333333333336,
+        "minimum": -34.333333333333336
+      },
+      "iss_cytokines": {
+        "at_least_as_good": 2,
+        "strictly_better": 0,
+        "true_score": -33.666666666666664,
+        "minimum": -33.666666666666664
+      },
+      "iss_iron": {
+        "at_least_as_good": 2,
+        "strictly_better": 0,
+        "true_score": -27.0,
+        "minimum": -27.0
+      },
+      "gabel2022": {
+        "at_least_as_good": 2,
+        "strictly_better": 0,
+        "true_score": -33.333333333333336,
+        "minimum": -33.333333333333336
+      },
+      "smith2012_urine": {
+        "at_least_as_good": 14,
+        "strictly_better": 10,
+        "true_score": -21.666666666666668,
+        "minimum": -31.333333333333332
+      },
+      "serum2022": {
+        "at_least_as_good": 4,
+        "strictly_better": 2,
+        "true_score": -25.333333333333332,
+        "minimum": -26.666666666666668
+      },
+      "vitaminK2011": {
+        "at_least_as_good": 4,
+        "strictly_better": 2,
+        "true_score": -32.666666666666664,
+        "minimum": -35.333333333333336
+      }
+    },
+    "all_subsets": {
+      "1": {
+        "cases": 7,
+        "only_forward_reverse": 0
+      },
+      "2": {
+        "cases": 21,
+        "only_forward_reverse": 2
+      },
+      "3": {
+        "cases": 35,
+        "only_forward_reverse": 6
+      },
+      "4": {
+        "cases": 35,
+        "only_forward_reverse": 12
+      },
+      "5": {
+        "cases": 21,
+        "only_forward_reverse": 8
+      },
+      "6": {
+        "cases": 7,
+        "only_forward_reverse": 4
+      },
+      "7": {
+        "cases": 1,
+        "only_forward_reverse": 1
+      }
+    },
+    "raw_turns": {
+      "at_least_as_good": 2,
+      "strictly_better": 0,
+      "true_score": 186.0,
+      "minimum": 186.0
+    },
+    "total_absolute_change": {
+      "at_least_as_good": 2,
+      "strictly_better": 0,
+      "true_score": 83.76811143226175,
+      "minimum": 83.76811143226173
+    },
+    "preflight_anchor": {
+      "at_least_as_good": 1,
+      "strictly_better": 0,
+      "true_score": -55.333333333333336,
+      "minimum": -55.333333333333336,
+      "reverse_score": -46.333333333333336
+    }
+  },
+  "transfer_sensitivity": {
+    "omit_marker": {
+      "HP_Cr": 1.0237772160737386,
+      "NTX_Cr": 0.9781576358676376,
+      "calcium": 1.021995829506211,
+      "citrate": 0.9677053437941255,
+      "creatinine": 0.9935860746930169,
+      "magnesium": 0.9843426002227661,
+      "oxalate": 1.0109770679495587,
+      "phosphorus": 1.0091394579725885,
+      "uric_acid": 0.9801297998044798,
+      "volume": 1.0095973069434154
+    },
+    "omissions_passed": 5,
+    "rounding": {
+      "scenarios": 2000,
+      "wins": 1512,
+      "min_median_max": [
+        0.9866584447680175,
+        0.997521493364433,
+        1.0106147804139856
+      ]
+    }
+  }
+}

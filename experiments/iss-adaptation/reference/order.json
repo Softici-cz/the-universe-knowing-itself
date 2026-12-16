@@ -1,0 +1,1390 @@
+{
+  "tests": {
+    "later_skylab": {
+      "n": 30,
+      "reversed": 16,
+      "continued": 8,
+      "adjacent_tie": 6,
+      "all_distinct": 23,
+      "reversed_distinct": 15,
+      "expected": 17.333333333333332,
+      "difference": -1.3333333333333333,
+      "deficit": true,
+      "deficit_distinct": true,
+      "continuation_wins": false,
+      "dates": {
+        "46.5": {
+          "n": 15,
+          "reversed": 9,
+          "continued": 5,
+          "adjacent_tie": 1,
+          "all_distinct": 13,
+          "reversed_distinct": 8,
+          "expected": 9.333333333333334,
+          "difference": -0.3333333333333333,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        },
+        "58.5": {
+          "n": 15,
+          "reversed": 7,
+          "continued": 3,
+          "adjacent_tie": 5,
+          "all_distinct": 10,
+          "reversed_distinct": 7,
+          "expected": 8.0,
+          "difference": -1.0,
+          "deficit": true,
+          "deficit_distinct": false,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 15,
+        "deficits": 14,
+        "distinct_deficits": 8
+      },
+      "permutations": {
+        "orders": 40320,
+        "as_low_or_lower": 14640,
+        "mean_centered": 0.0,
+        "observed_centered": -1.3333333333333333
+      }
+    },
+    "iss_rna": {
+      "n": 3,
+      "reversed": 2,
+      "continued": 1,
+      "adjacent_tie": 0,
+      "all_distinct": 3,
+      "reversed_distinct": 2,
+      "expected": 2.0,
+      "difference": 0.0,
+      "deficit": false,
+      "deficit_distinct": false,
+      "continuation_wins": false,
+      "dates": {
+        "120.0": {
+          "n": 3,
+          "reversed": 2,
+          "continued": 1,
+          "adjacent_tie": 0,
+          "all_distinct": 3,
+          "reversed_distinct": 2,
+          "expected": 2.0,
+          "difference": 0.0,
+          "deficit": false,
+          "deficit_distinct": false,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 3,
+        "deficits": 2,
+        "distinct_deficits": 2
+      },
+      "permutations": {
+        "orders": 24,
+        "as_low_or_lower": 16,
+        "mean_centered": 0.0,
+        "observed_centered": 0.0
+      }
+    },
+    "iss_bone": {
+      "n": 36,
+      "reversed": 18,
+      "continued": 9,
+      "adjacent_tie": 9,
+      "all_distinct": 23,
+      "reversed_distinct": 14,
+      "expected": 18.333333333333332,
+      "difference": -0.3333333333333333,
+      "deficit": true,
+      "deficit_distinct": true,
+      "continuation_wins": false,
+      "dates": {
+        "60.0": {
+          "n": 12,
+          "reversed": 8,
+          "continued": 2,
+          "adjacent_tie": 2,
+          "all_distinct": 8,
+          "reversed_distinct": 6,
+          "expected": 6.333333333333333,
+          "difference": 1.6666666666666667,
+          "deficit": false,
+          "deficit_distinct": false,
+          "continuation_wins": false
+        },
+        "120.0": {
+          "n": 12,
+          "reversed": 5,
+          "continued": 3,
+          "adjacent_tie": 4,
+          "all_distinct": 8,
+          "reversed_distinct": 5,
+          "expected": 6.333333333333333,
+          "difference": -1.3333333333333333,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        },
+        "180.0": {
+          "n": 12,
+          "reversed": 5,
+          "continued": 4,
+          "adjacent_tie": 3,
+          "all_distinct": 7,
+          "reversed_distinct": 3,
+          "expected": 5.666666666666667,
+          "difference": -0.6666666666666666,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 6,
+        "deficits": 4,
+        "distinct_deficits": 5
+      },
+      "permutations": {
+        "orders": 120,
+        "as_low_or_lower": 56,
+        "mean_centered": 0.0,
+        "observed_centered": -0.3333333333333333
+      }
+    },
+    "iss_cytokines": {
+      "n": 30,
+      "reversed": 19,
+      "continued": 11,
+      "adjacent_tie": 0,
+      "all_distinct": 30,
+      "reversed_distinct": 19,
+      "expected": 20.0,
+      "difference": -1.0,
+      "deficit": true,
+      "deficit_distinct": true,
+      "continuation_wins": false,
+      "dates": {
+        "60.0": {
+          "n": 10,
+          "reversed": 8,
+          "continued": 2,
+          "adjacent_tie": 0,
+          "all_distinct": 10,
+          "reversed_distinct": 8,
+          "expected": 6.666666666666667,
+          "difference": 1.3333333333333333,
+          "deficit": false,
+          "deficit_distinct": false,
+          "continuation_wins": false
+        },
+        "120.0": {
+          "n": 10,
+          "reversed": 5,
+          "continued": 5,
+          "adjacent_tie": 0,
+          "all_distinct": 10,
+          "reversed_distinct": 5,
+          "expected": 6.666666666666667,
+          "difference": -1.6666666666666667,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        },
+        "180.0": {
+          "n": 10,
+          "reversed": 6,
+          "continued": 4,
+          "adjacent_tie": 0,
+          "all_distinct": 10,
+          "reversed_distinct": 6,
+          "expected": 6.666666666666667,
+          "difference": -0.6666666666666666,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 10,
+        "deficits": 7,
+        "distinct_deficits": 7
+      },
+      "permutations": {
+        "orders": 120,
+        "as_low_or_lower": 54,
+        "mean_centered": 0.0,
+        "observed_centered": -1.0
+      }
+    },
+    "iss_iron": {
+      "n": 66,
+      "reversed": 27,
+      "continued": 22,
+      "adjacent_tie": 17,
+      "all_distinct": 41,
+      "reversed_distinct": 19,
+      "expected": 34.666666666666664,
+      "difference": -7.666666666666667,
+      "deficit": true,
+      "deficit_distinct": true,
+      "continuation_wins": false,
+      "dates": {
+        "60.0": {
+          "n": 22,
+          "reversed": 9,
+          "continued": 7,
+          "adjacent_tie": 6,
+          "all_distinct": 12,
+          "reversed_distinct": 5,
+          "expected": 11.0,
+          "difference": -2.0,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        },
+        "120.0": {
+          "n": 22,
+          "reversed": 9,
+          "continued": 8,
+          "adjacent_tie": 5,
+          "all_distinct": 15,
+          "reversed_distinct": 7,
+          "expected": 12.333333333333334,
+          "difference": -3.3333333333333335,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        },
+        "180.0": {
+          "n": 22,
+          "reversed": 9,
+          "continued": 7,
+          "adjacent_tie": 6,
+          "all_distinct": 14,
+          "reversed_distinct": 7,
+          "expected": 11.333333333333334,
+          "difference": -2.3333333333333335,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 11,
+        "deficits": 11,
+        "distinct_deficits": 11
+      },
+      "permutations": {
+        "orders": 120,
+        "as_low_or_lower": 10,
+        "mean_centered": 0.0,
+        "observed_centered": -7.666666666666667
+      }
+    },
+    "gabel2022": {
+      "n": 60,
+      "reversed": 35,
+      "continued": 19,
+      "adjacent_tie": 6,
+      "all_distinct": 51,
+      "reversed_distinct": 32,
+      "expected": 36.333333333333336,
+      "difference": -1.3333333333333333,
+      "deficit": true,
+      "deficit_distinct": true,
+      "continuation_wins": false,
+      "dates": {
+        "60.0": {
+          "n": 20,
+          "reversed": 12,
+          "continued": 5,
+          "adjacent_tie": 3,
+          "all_distinct": 16,
+          "reversed_distinct": 11,
+          "expected": 11.666666666666666,
+          "difference": 0.3333333333333333,
+          "deficit": false,
+          "deficit_distinct": false,
+          "continuation_wins": false
+        },
+        "120.0": {
+          "n": 20,
+          "reversed": 12,
+          "continued": 6,
+          "adjacent_tie": 2,
+          "all_distinct": 18,
+          "reversed_distinct": 12,
+          "expected": 12.666666666666666,
+          "difference": -0.6666666666666666,
+          "deficit": true,
+          "deficit_distinct": false,
+          "continuation_wins": false
+        },
+        "180.0": {
+          "n": 20,
+          "reversed": 11,
+          "continued": 8,
+          "adjacent_tie": 1,
+          "all_distinct": 17,
+          "reversed_distinct": 9,
+          "expected": 12.0,
+          "difference": -1.0,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 20,
+        "deficits": 19,
+        "distinct_deficits": 19
+      },
+      "permutations": {
+        "orders": 120,
+        "as_low_or_lower": 46,
+        "mean_centered": 0.0,
+        "observed_centered": -1.3333333333333333
+      }
+    },
+    "smith2012_urine": {
+      "n": 78,
+      "reversed": 34,
+      "continued": 35,
+      "adjacent_tie": 9,
+      "all_distinct": 68,
+      "reversed_distinct": 33,
+      "expected": 47.0,
+      "difference": -13.0,
+      "deficit": true,
+      "deficit_distinct": true,
+      "continuation_wins": true,
+      "dates": {
+        "60.0": {
+          "n": 26,
+          "reversed": 7,
+          "continued": 15,
+          "adjacent_tie": 4,
+          "all_distinct": 22,
+          "reversed_distinct": 7,
+          "expected": 15.666666666666666,
+          "difference": -8.666666666666666,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": true
+        },
+        "120.0": {
+          "n": 26,
+          "reversed": 12,
+          "continued": 12,
+          "adjacent_tie": 2,
+          "all_distinct": 24,
+          "reversed_distinct": 12,
+          "expected": 16.0,
+          "difference": -4.0,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        },
+        "180.0": {
+          "n": 26,
+          "reversed": 15,
+          "continued": 8,
+          "adjacent_tie": 3,
+          "all_distinct": 22,
+          "reversed_distinct": 14,
+          "expected": 15.333333333333334,
+          "difference": -0.3333333333333333,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 13,
+        "deficits": 13,
+        "distinct_deficits": 13
+      },
+      "permutations": {
+        "orders": 120,
+        "as_low_or_lower": 4,
+        "mean_centered": 0.0,
+        "observed_centered": -13.0
+      }
+    },
+    "serum2022": {
+      "n": 117,
+      "reversed": 51,
+      "continued": 33,
+      "adjacent_tie": 33,
+      "all_distinct": 70,
+      "reversed_distinct": 37,
+      "expected": 60.333333333333336,
+      "difference": -9.333333333333334,
+      "deficit": true,
+      "deficit_distinct": true,
+      "continuation_wins": false,
+      "dates": {
+        "60.0": {
+          "n": 39,
+          "reversed": 16,
+          "continued": 13,
+          "adjacent_tie": 10,
+          "all_distinct": 21,
+          "reversed_distinct": 8,
+          "expected": 19.333333333333332,
+          "difference": -3.3333333333333335,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        },
+        "120.0": {
+          "n": 39,
+          "reversed": 18,
+          "continued": 10,
+          "adjacent_tie": 11,
+          "all_distinct": 27,
+          "reversed_distinct": 17,
+          "expected": 21.333333333333332,
+          "difference": -3.3333333333333335,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        },
+        "180.0": {
+          "n": 39,
+          "reversed": 17,
+          "continued": 10,
+          "adjacent_tie": 12,
+          "all_distinct": 22,
+          "reversed_distinct": 12,
+          "expected": 19.666666666666668,
+          "difference": -2.6666666666666665,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 13,
+        "deficits": 13,
+        "distinct_deficits": 13
+      },
+      "permutations": {
+        "orders": 120,
+        "as_low_or_lower": 8,
+        "mean_centered": 0.0,
+        "observed_centered": -9.333333333333334
+      }
+    },
+    "vitaminK2011": {
+      "n": 9,
+      "reversed": 2,
+      "continued": 2,
+      "adjacent_tie": 5,
+      "all_distinct": 4,
+      "reversed_distinct": 2,
+      "expected": 4.0,
+      "difference": -2.0,
+      "deficit": true,
+      "deficit_distinct": true,
+      "continuation_wins": false,
+      "dates": {
+        "60.0": {
+          "n": 3,
+          "reversed": 1,
+          "continued": 1,
+          "adjacent_tie": 1,
+          "all_distinct": 2,
+          "reversed_distinct": 1,
+          "expected": 1.6666666666666667,
+          "difference": -0.6666666666666666,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        },
+        "120.0": {
+          "n": 3,
+          "reversed": 1,
+          "continued": 1,
+          "adjacent_tie": 1,
+          "all_distinct": 2,
+          "reversed_distinct": 1,
+          "expected": 1.3333333333333333,
+          "difference": -0.3333333333333333,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        },
+        "180.0": {
+          "n": 3,
+          "reversed": 0,
+          "continued": 0,
+          "adjacent_tie": 3,
+          "all_distinct": 0,
+          "reversed_distinct": 0,
+          "expected": 1.0,
+          "difference": -1.0,
+          "deficit": true,
+          "deficit_distinct": false,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 3,
+        "deficits": 3,
+        "distinct_deficits": 3
+      },
+      "permutations": {
+        "orders": 120,
+        "as_low_or_lower": 16,
+        "mean_centered": 0.0,
+        "observed_centered": -2.0
+      }
+    }
+  },
+  "common_order": {
+    "pooled": {
+      "orders": 120,
+      "as_low_or_lower": 2,
+      "mean_centered": 0.0,
+      "observed_centered": -34.666666666666664
+    },
+    "equal_tables": {
+      "orders": 120,
+      "as_low_or_lower": 2,
+      "mean_centered": 0.0,
+      "observed_centered": -0.09280534280534279
+    }
+  },
+  "late_skylab": {
+    "1989": {
+      "n": 28,
+      "reversed": 13,
+      "continued": 8,
+      "adjacent_tie": 7,
+      "all_distinct": 19,
+      "reversed_distinct": 11,
+      "expected": 14.666666666666666,
+      "difference": -1.6666666666666667,
+      "deficit": true,
+      "deficit_distinct": true,
+      "continuation_wins": false,
+      "dates": {
+        "73.0": {
+          "n": 14,
+          "reversed": 5,
+          "continued": 4,
+          "adjacent_tie": 5,
+          "all_distinct": 9,
+          "reversed_distinct": 5,
+          "expected": 7.0,
+          "difference": -2.0,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        },
+        "82.0": {
+          "n": 14,
+          "reversed": 8,
+          "continued": 4,
+          "adjacent_tie": 2,
+          "all_distinct": 10,
+          "reversed_distinct": 6,
+          "expected": 7.666666666666667,
+          "difference": 0.3333333333333333,
+          "deficit": false,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 14,
+        "deficits": 14,
+        "distinct_deficits": 14
+      },
+      "permutations": {
+        "orders": 3628800,
+        "as_low_or_lower": 1232640,
+        "mean_centered": 0.0,
+        "observed_centered": -1.6666666666666667
+      }
+    },
+    "1974": {
+      "n": 28,
+      "reversed": 15,
+      "continued": 8,
+      "adjacent_tie": 5,
+      "all_distinct": 21,
+      "reversed_distinct": 13,
+      "expected": 15.666666666666666,
+      "difference": -0.6666666666666666,
+      "deficit": true,
+      "deficit_distinct": true,
+      "continuation_wins": false,
+      "dates": {
+        "73.0": {
+          "n": 14,
+          "reversed": 6,
+          "continued": 4,
+          "adjacent_tie": 4,
+          "all_distinct": 10,
+          "reversed_distinct": 6,
+          "expected": 7.666666666666667,
+          "difference": -1.6666666666666667,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        },
+        "82.0": {
+          "n": 14,
+          "reversed": 9,
+          "continued": 4,
+          "adjacent_tie": 1,
+          "all_distinct": 11,
+          "reversed_distinct": 7,
+          "expected": 8.0,
+          "difference": 1.0,
+          "deficit": false,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 14,
+        "deficits": 12,
+        "distinct_deficits": 13
+      },
+      "permutations": {
+        "orders": 3628800,
+        "as_low_or_lower": 1622880,
+        "mean_centered": 0.0,
+        "observed_centered": -0.6666666666666666
+      }
+    }
+  },
+  "background_RNA": {
+    "1": {
+      "n": 18612,
+      "reversed": 10909,
+      "continued": 5309,
+      "adjacent_tie": 2394,
+      "all_distinct": 15023,
+      "reversed_distinct": 9714,
+      "expected": 10692.333333333334,
+      "difference": 216.66666666666666,
+      "deficit": false,
+      "deficit_distinct": true,
+      "continuation_wins": false,
+      "dates": {
+        "120.0": {
+          "n": 18612,
+          "reversed": 10909,
+          "continued": 5309,
+          "adjacent_tie": 2394,
+          "all_distinct": 15023,
+          "reversed_distinct": 9714,
+          "expected": 10692.333333333334,
+          "difference": 216.66666666666666,
+          "deficit": false,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 18612,
+        "deficits": 0,
+        "distinct_deficits": 18612
+      },
+      "permutations": {
+        "orders": 24,
+        "as_low_or_lower": 14,
+        "mean_centered": 0.0,
+        "observed_centered": 216.66666666666666
+      }
+    },
+    "10": {
+      "n": 11714,
+      "reversed": 7463,
+      "continued": 4126,
+      "adjacent_tie": 125,
+      "all_distinct": 11316,
+      "reversed_distinct": 7190,
+      "expected": 7654.333333333333,
+      "difference": -191.33333333333334,
+      "deficit": true,
+      "deficit_distinct": true,
+      "continuation_wins": false,
+      "dates": {
+        "120.0": {
+          "n": 11714,
+          "reversed": 7463,
+          "continued": 4126,
+          "adjacent_tie": 125,
+          "all_distinct": 11316,
+          "reversed_distinct": 7190,
+          "expected": 7654.333333333333,
+          "difference": -191.33333333333334,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 11714,
+        "deficits": 11714,
+        "distinct_deficits": 11714
+      },
+      "permutations": {
+        "orders": 24,
+        "as_low_or_lower": 10,
+        "mean_centered": 0.0,
+        "observed_centered": -191.33333333333334
+      }
+    },
+    "100": {
+      "n": 2909,
+      "reversed": 1671,
+      "continued": 1238,
+      "adjacent_tie": 0,
+      "all_distinct": 2909,
+      "reversed_distinct": 1671,
+      "expected": 1939.3333333333333,
+      "difference": -268.3333333333333,
+      "deficit": true,
+      "deficit_distinct": true,
+      "continuation_wins": false,
+      "dates": {
+        "120.0": {
+          "n": 2909,
+          "reversed": 1671,
+          "continued": 1238,
+          "adjacent_tie": 0,
+          "all_distinct": 2909,
+          "reversed_distinct": 1671,
+          "expected": 1939.3333333333333,
+          "difference": -268.3333333333333,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false
+        }
+      },
+      "omit_marker": {
+        "cases": 2909,
+        "deficits": 2909,
+        "distinct_deficits": 2909
+      },
+      "permutations": {
+        "orders": 24,
+        "as_low_or_lower": 6,
+        "mean_centered": 0.0,
+        "observed_centered": -268.3333333333333
+      }
+    }
+  },
+  "okada": {
+    "primary": {
+      "overall": {
+        "n": 66,
+        "reversed": 38,
+        "continued": 22,
+        "adjacent_tie": 6,
+        "all_distinct": 59,
+        "reversed_distinct": 37,
+        "expected": 40.666666666666664,
+        "difference": -2.6666666666666665,
+        "deficit": true,
+        "deficit_distinct": true,
+        "continuation_wins": false,
+        "dates": {
+          "60.0": {
+            "n": 22,
+            "reversed": 15,
+            "continued": 6,
+            "adjacent_tie": 1,
+            "all_distinct": 21,
+            "reversed_distinct": 15,
+            "expected": 14.0,
+            "difference": 1.0,
+            "deficit": false,
+            "deficit_distinct": false,
+            "continuation_wins": false
+          },
+          "120.0": {
+            "n": 22,
+            "reversed": 12,
+            "continued": 8,
+            "adjacent_tie": 2,
+            "all_distinct": 19,
+            "reversed_distinct": 11,
+            "expected": 13.333333333333334,
+            "difference": -1.3333333333333333,
+            "deficit": true,
+            "deficit_distinct": true,
+            "continuation_wins": false
+          },
+          "180.0": {
+            "n": 22,
+            "reversed": 11,
+            "continued": 8,
+            "adjacent_tie": 3,
+            "all_distinct": 19,
+            "reversed_distinct": 11,
+            "expected": 13.333333333333334,
+            "difference": -2.3333333333333335,
+            "deficit": true,
+            "deficit_distinct": true,
+            "continuation_wins": false
+          }
+        },
+        "omit_marker": {
+          "cases": 11,
+          "deficits": 11,
+          "distinct_deficits": 11
+        },
+        "permutations": {
+          "orders": 120,
+          "as_low_or_lower": 36,
+          "mean_centered": 0.0,
+          "observed_centered": -2.6666666666666665
+        }
+      },
+      "groups": {
+        "ARED+ALN": {
+          "n": 33,
+          "reversed": 18,
+          "continued": 10,
+          "adjacent_tie": 5,
+          "all_distinct": 28,
+          "reversed_distinct": 18,
+          "expected": 19.333333333333332,
+          "difference": -1.3333333333333333,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false,
+          "dates": {
+            "60.0": {
+              "n": 11,
+              "reversed": 9,
+              "continued": 1,
+              "adjacent_tie": 1,
+              "all_distinct": 10,
+              "reversed_distinct": 9,
+              "expected": 6.666666666666667,
+              "difference": 2.3333333333333335,
+              "deficit": false,
+              "deficit_distinct": false,
+              "continuation_wins": false
+            },
+            "120.0": {
+              "n": 11,
+              "reversed": 4,
+              "continued": 5,
+              "adjacent_tie": 2,
+              "all_distinct": 9,
+              "reversed_distinct": 4,
+              "expected": 6.333333333333333,
+              "difference": -2.3333333333333335,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": true
+            },
+            "180.0": {
+              "n": 11,
+              "reversed": 5,
+              "continued": 4,
+              "adjacent_tie": 2,
+              "all_distinct": 9,
+              "reversed_distinct": 5,
+              "expected": 6.333333333333333,
+              "difference": -1.3333333333333333,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": false
+            }
+          },
+          "omit_marker": {
+            "cases": 11,
+            "deficits": 10,
+            "distinct_deficits": 8
+          },
+          "permutations": {
+            "orders": 120,
+            "as_low_or_lower": 42,
+            "mean_centered": 0.0,
+            "observed_centered": -1.3333333333333333
+          }
+        },
+        "ARED": {
+          "n": 33,
+          "reversed": 20,
+          "continued": 12,
+          "adjacent_tie": 1,
+          "all_distinct": 31,
+          "reversed_distinct": 19,
+          "expected": 21.333333333333332,
+          "difference": -1.3333333333333333,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false,
+          "dates": {
+            "60.0": {
+              "n": 11,
+              "reversed": 6,
+              "continued": 5,
+              "adjacent_tie": 0,
+              "all_distinct": 11,
+              "reversed_distinct": 6,
+              "expected": 7.333333333333333,
+              "difference": -1.3333333333333333,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": false
+            },
+            "120.0": {
+              "n": 11,
+              "reversed": 8,
+              "continued": 3,
+              "adjacent_tie": 0,
+              "all_distinct": 10,
+              "reversed_distinct": 7,
+              "expected": 7.0,
+              "difference": 1.0,
+              "deficit": false,
+              "deficit_distinct": false,
+              "continuation_wins": false
+            },
+            "180.0": {
+              "n": 11,
+              "reversed": 6,
+              "continued": 4,
+              "adjacent_tie": 1,
+              "all_distinct": 10,
+              "reversed_distinct": 6,
+              "expected": 7.0,
+              "difference": -1.0,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": false
+            }
+          },
+          "omit_marker": {
+            "cases": 11,
+            "deficits": 10,
+            "distinct_deficits": 10
+          },
+          "permutations": {
+            "orders": 120,
+            "as_low_or_lower": 44,
+            "mean_centered": 0.0,
+            "observed_centered": -1.3333333333333333
+          }
+        }
+      },
+      "tables": {
+        "2": {
+          "n": 30,
+          "reversed": 14,
+          "continued": 10,
+          "adjacent_tie": 6,
+          "all_distinct": 23,
+          "reversed_distinct": 13,
+          "expected": 16.666666666666668,
+          "difference": -2.6666666666666665,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false,
+          "dates": {
+            "60.0": {
+              "n": 10,
+              "reversed": 5,
+              "continued": 4,
+              "adjacent_tie": 1,
+              "all_distinct": 9,
+              "reversed_distinct": 5,
+              "expected": 6.0,
+              "difference": -1.0,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": false
+            },
+            "120.0": {
+              "n": 10,
+              "reversed": 5,
+              "continued": 3,
+              "adjacent_tie": 2,
+              "all_distinct": 7,
+              "reversed_distinct": 4,
+              "expected": 5.333333333333333,
+              "difference": -0.3333333333333333,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": false
+            },
+            "180.0": {
+              "n": 10,
+              "reversed": 4,
+              "continued": 3,
+              "adjacent_tie": 3,
+              "all_distinct": 7,
+              "reversed_distinct": 4,
+              "expected": 5.333333333333333,
+              "difference": -1.3333333333333333,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": false
+            }
+          },
+          "omit_marker": {
+            "cases": 5,
+            "deficits": 5,
+            "distinct_deficits": 5
+          },
+          "permutations": {
+            "orders": 120,
+            "as_low_or_lower": 18,
+            "mean_centered": 0.0,
+            "observed_centered": -2.6666666666666665
+          }
+        },
+        "3": {
+          "n": 36,
+          "reversed": 24,
+          "continued": 12,
+          "adjacent_tie": 0,
+          "all_distinct": 36,
+          "reversed_distinct": 24,
+          "expected": 24.0,
+          "difference": 0.0,
+          "deficit": false,
+          "deficit_distinct": false,
+          "continuation_wins": false,
+          "dates": {
+            "60.0": {
+              "n": 12,
+              "reversed": 10,
+              "continued": 2,
+              "adjacent_tie": 0,
+              "all_distinct": 12,
+              "reversed_distinct": 10,
+              "expected": 8.0,
+              "difference": 2.0,
+              "deficit": false,
+              "deficit_distinct": false,
+              "continuation_wins": false
+            },
+            "120.0": {
+              "n": 12,
+              "reversed": 7,
+              "continued": 5,
+              "adjacent_tie": 0,
+              "all_distinct": 12,
+              "reversed_distinct": 7,
+              "expected": 8.0,
+              "difference": -1.0,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": false
+            },
+            "180.0": {
+              "n": 12,
+              "reversed": 7,
+              "continued": 5,
+              "adjacent_tie": 0,
+              "all_distinct": 12,
+              "reversed_distinct": 7,
+              "expected": 8.0,
+              "difference": -1.0,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": false
+            }
+          },
+          "omit_marker": {
+            "cases": 6,
+            "deficits": 2,
+            "distinct_deficits": 2
+          },
+          "permutations": {
+            "orders": 120,
+            "as_low_or_lower": 64,
+            "mean_centered": 0.0,
+            "observed_centered": 0.0
+          }
+        }
+      },
+      "criterion": true
+    },
+    "derived": {
+      "overall": {
+        "n": 30,
+        "reversed": 20,
+        "continued": 10,
+        "adjacent_tie": 0,
+        "all_distinct": 30,
+        "reversed_distinct": 20,
+        "expected": 20.0,
+        "difference": 0.0,
+        "deficit": false,
+        "deficit_distinct": false,
+        "continuation_wins": false,
+        "dates": {
+          "60.0": {
+            "n": 10,
+            "reversed": 8,
+            "continued": 2,
+            "adjacent_tie": 0,
+            "all_distinct": 10,
+            "reversed_distinct": 8,
+            "expected": 6.666666666666667,
+            "difference": 1.3333333333333333,
+            "deficit": false,
+            "deficit_distinct": false,
+            "continuation_wins": false
+          },
+          "120.0": {
+            "n": 10,
+            "reversed": 5,
+            "continued": 5,
+            "adjacent_tie": 0,
+            "all_distinct": 10,
+            "reversed_distinct": 5,
+            "expected": 6.666666666666667,
+            "difference": -1.6666666666666667,
+            "deficit": true,
+            "deficit_distinct": true,
+            "continuation_wins": false
+          },
+          "180.0": {
+            "n": 10,
+            "reversed": 7,
+            "continued": 3,
+            "adjacent_tie": 0,
+            "all_distinct": 10,
+            "reversed_distinct": 7,
+            "expected": 6.666666666666667,
+            "difference": 0.3333333333333333,
+            "deficit": false,
+            "deficit_distinct": false,
+            "continuation_wins": false
+          }
+        },
+        "omit_marker": {
+          "cases": 5,
+          "deficits": 1,
+          "distinct_deficits": 1
+        },
+        "permutations": {
+          "orders": 120,
+          "as_low_or_lower": 64,
+          "mean_centered": 0.0,
+          "observed_centered": 0.0
+        }
+      },
+      "groups": {
+        "ARED+ALN": {
+          "n": 15,
+          "reversed": 9,
+          "continued": 6,
+          "adjacent_tie": 0,
+          "all_distinct": 15,
+          "reversed_distinct": 9,
+          "expected": 10.0,
+          "difference": -1.0,
+          "deficit": true,
+          "deficit_distinct": true,
+          "continuation_wins": false,
+          "dates": {
+            "60.0": {
+              "n": 5,
+              "reversed": 4,
+              "continued": 1,
+              "adjacent_tie": 0,
+              "all_distinct": 5,
+              "reversed_distinct": 4,
+              "expected": 3.3333333333333335,
+              "difference": 0.6666666666666666,
+              "deficit": false,
+              "deficit_distinct": false,
+              "continuation_wins": false
+            },
+            "120.0": {
+              "n": 5,
+              "reversed": 2,
+              "continued": 3,
+              "adjacent_tie": 0,
+              "all_distinct": 5,
+              "reversed_distinct": 2,
+              "expected": 3.3333333333333335,
+              "difference": -1.3333333333333333,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": true
+            },
+            "180.0": {
+              "n": 5,
+              "reversed": 3,
+              "continued": 2,
+              "adjacent_tie": 0,
+              "all_distinct": 5,
+              "reversed_distinct": 3,
+              "expected": 3.3333333333333335,
+              "difference": -0.3333333333333333,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": false
+            }
+          },
+          "omit_marker": {
+            "cases": 5,
+            "deficits": 3,
+            "distinct_deficits": 3
+          },
+          "permutations": {
+            "orders": 120,
+            "as_low_or_lower": 42,
+            "mean_centered": 0.0,
+            "observed_centered": -1.0
+          }
+        },
+        "ARED": {
+          "n": 15,
+          "reversed": 11,
+          "continued": 4,
+          "adjacent_tie": 0,
+          "all_distinct": 15,
+          "reversed_distinct": 11,
+          "expected": 10.0,
+          "difference": 1.0,
+          "deficit": false,
+          "deficit_distinct": false,
+          "continuation_wins": false,
+          "dates": {
+            "60.0": {
+              "n": 5,
+              "reversed": 4,
+              "continued": 1,
+              "adjacent_tie": 0,
+              "all_distinct": 5,
+              "reversed_distinct": 4,
+              "expected": 3.3333333333333335,
+              "difference": 0.6666666666666666,
+              "deficit": false,
+              "deficit_distinct": false,
+              "continuation_wins": false
+            },
+            "120.0": {
+              "n": 5,
+              "reversed": 3,
+              "continued": 2,
+              "adjacent_tie": 0,
+              "all_distinct": 5,
+              "reversed_distinct": 3,
+              "expected": 3.3333333333333335,
+              "difference": -0.3333333333333333,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": false
+            },
+            "180.0": {
+              "n": 5,
+              "reversed": 4,
+              "continued": 1,
+              "adjacent_tie": 0,
+              "all_distinct": 5,
+              "reversed_distinct": 4,
+              "expected": 3.3333333333333335,
+              "difference": 0.6666666666666666,
+              "deficit": false,
+              "deficit_distinct": false,
+              "continuation_wins": false
+            }
+          },
+          "omit_marker": {
+            "cases": 5,
+            "deficits": 0,
+            "distinct_deficits": 0
+          },
+          "permutations": {
+            "orders": 120,
+            "as_low_or_lower": 88,
+            "mean_centered": 0.0,
+            "observed_centered": 1.0
+          }
+        }
+      },
+      "tables": {
+        "4": {
+          "n": 30,
+          "reversed": 20,
+          "continued": 10,
+          "adjacent_tie": 0,
+          "all_distinct": 30,
+          "reversed_distinct": 20,
+          "expected": 20.0,
+          "difference": 0.0,
+          "deficit": false,
+          "deficit_distinct": false,
+          "continuation_wins": false,
+          "dates": {
+            "60.0": {
+              "n": 10,
+              "reversed": 8,
+              "continued": 2,
+              "adjacent_tie": 0,
+              "all_distinct": 10,
+              "reversed_distinct": 8,
+              "expected": 6.666666666666667,
+              "difference": 1.3333333333333333,
+              "deficit": false,
+              "deficit_distinct": false,
+              "continuation_wins": false
+            },
+            "120.0": {
+              "n": 10,
+              "reversed": 5,
+              "continued": 5,
+              "adjacent_tie": 0,
+              "all_distinct": 10,
+              "reversed_distinct": 5,
+              "expected": 6.666666666666667,
+              "difference": -1.6666666666666667,
+              "deficit": true,
+              "deficit_distinct": true,
+              "continuation_wins": false
+            },
+            "180.0": {
+              "n": 10,
+              "reversed": 7,
+              "continued": 3,
+              "adjacent_tie": 0,
+              "all_distinct": 10,
+              "reversed_distinct": 7,
+              "expected": 6.666666666666667,
+              "difference": 0.3333333333333333,
+              "deficit": false,
+              "deficit_distinct": false,
+              "continuation_wins": false
+            }
+          },
+          "omit_marker": {
+            "cases": 5,
+            "deficits": 1,
+            "distinct_deficits": 1
+          },
+          "permutations": {
+            "orders": 120,
+            "as_low_or_lower": 64,
+            "mean_centered": 0.0,
+            "observed_centered": 0.0
+          }
+        }
+      },
+      "criterion": false
+    }
+  }
+}
