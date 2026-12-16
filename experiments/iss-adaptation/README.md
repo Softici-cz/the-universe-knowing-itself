@@ -2,6 +2,8 @@
 
 [Issue #8](https://github.com/Softici-cz/the-universe-knowing-itself/issues/8) · 16 December 2026 · [Reproduce the analysis](#reproduce-the-analysis) · [Numerical results](results.json)
 
+**[Do magnitude, speed and history predict a return toward preflight?](combined/README.md)** · The three-term probability model beat the simpler alternatives only in the iron study. Removing older history changed none of 165 yes/no predictions. A separate ranking rule failed its transfer test on two further ISS tables.
+
 **[Does cumulative deviation predict compensation?](cumulative/README.md)** · The value forecast selected immediate onset. A separate threshold for moving closer to baseline put all RNA and cytokine forecasts above the cutoff. The follow-up adds another ISS study and checks how much earlier observations contribute.
 
 **[Delayed activation and the search for a common threshold](activation/README.md)** · No shared trigger passed all three forecast tests. An apparent day-52 onset on the ISS can be explained by the sampling schedule and model settings alone.

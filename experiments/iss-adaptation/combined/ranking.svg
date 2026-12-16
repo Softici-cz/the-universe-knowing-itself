@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="643" viewBox="0 0 1090 643">
+<title>Ordering returns toward baseline within the same visit</title>
+<desc>The five search sets are separated from two new tests. The score improved on magnitude for the Gabel table and lost for the Smith urine table.</desc>
+<rect width="1090" height="643" fill="white"/>
+<text x="30.0" y="40" text-anchor="start" font-weight="700" font-size="26" fill="#102f46" font-family="DejaVu Sans, sans-serif">Which marker moves closer to preflight?</text>
+<text x="30.0" y="70" text-anchor="start" font-weight="400" font-size="16" fill="#435e72" font-family="DejaVu Sans, sans-serif">Share of correctly ordered pairs within a target day. Higher is better. A tie receives half credit.</text>
+<rect x="16" y="426" width="1056" height="139" rx="8" fill="#f1f6f7"/>
+<path d="M279.00 144 L279.00 409" stroke="#e2eaef" stroke-width="1"/>
+<path d="M279.00 461 L279.00 554" stroke="#d7e3e7" stroke-width="1"/>
+<text x="279.0" y="119" text-anchor="middle" font-weight="400" font-size="14" fill="#435e72" font-family="DejaVu Sans, sans-serif">0%</text>
+<path d="M386.25 144 L386.25 409" stroke="#e2eaef" stroke-width="1"/>
+<path d="M386.25 461 L386.25 554" stroke="#d7e3e7" stroke-width="1"/>
+<text x="386.2" y="119" text-anchor="middle" font-weight="400" font-size="14" fill="#435e72" font-family="DejaVu Sans, sans-serif">25%</text>
+<path d="M493.50 144 L493.50 409" stroke="#a4b7c1" stroke-width="1"/>
+<path d="M493.50 461 L493.50 554" stroke="#a4b7c1" stroke-width="1"/>
+<text x="493.5" y="119" text-anchor="middle" font-weight="400" font-size="14" fill="#435e72" font-family="DejaVu Sans, sans-serif">50%</text>
+<path d="M600.75 144 L600.75 409" stroke="#e2eaef" stroke-width="1"/>
+<path d="M600.75 461 L600.75 554" stroke="#d7e3e7" stroke-width="1"/>
+<text x="600.8" y="119" text-anchor="middle" font-weight="400" font-size="14" fill="#435e72" font-family="DejaVu Sans, sans-serif">75%</text>
+<path d="M708.00 144 L708.00 409" stroke="#e2eaef" stroke-width="1"/>
+<path d="M708.00 461 L708.00 554" stroke="#d7e3e7" stroke-width="1"/>
+<text x="708.0" y="119" text-anchor="middle" font-weight="400" font-size="14" fill="#435e72" font-family="DejaVu Sans, sans-serif">100%</text>
+<text x="31.0" y="119" text-anchor="start" font-weight="700" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">Used in the search</text>
+<text x="831.0" y="119" text-anchor="end" font-weight="700" font-size="15" fill="#395b91" font-family="DejaVu Sans, sans-serif">Magnitude</text>
+<text x="968.0" y="119" text-anchor="end" font-weight="700" font-size="15" fill="#007570" font-family="DejaVu Sans, sans-serif">Three terms</text>
+<text x="1057.0" y="119" text-anchor="end" font-weight="700" font-size="15" fill="#102f46" font-family="DejaVu Sans, sans-serif">Pairs</text>
+<text x="31.0" y="171" text-anchor="start" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">Later Skylab</text>
+<path d="M279.00 166 L708.00 166" stroke="#e7edf1" stroke-width="1"/>
+<path d="M566.35 161 L566.35 171" stroke="#a9bacc" stroke-width="2"/>
+<rect x="561.35" y="156" width="10" height="10" fill="#395b91"/>
+<circle cx="566.35" cy="171" r="5.6" fill="#007570"/>
+<text x="831.0" y="171" text-anchor="end" font-weight="700" font-size="16" fill="#395b91" font-family="DejaVu Sans, sans-serif">67.0%</text>
+<text x="968.0" y="171" text-anchor="end" font-weight="700" font-size="16" fill="#007570" font-family="DejaVu Sans, sans-serif">67.0%</text>
+<text x="1057.0" y="171" text-anchor="end" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">106</text>
+<text x="31.0" y="226" text-anchor="start" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">ISS plasma RNA</text>
+<path d="M279.00 221 L708.00 221" stroke="#e7edf1" stroke-width="1"/>
+<path d="M279.00 216 L708.00 226" stroke="#a9bacc" stroke-width="2"/>
+<rect x="274.00" y="211" width="10" height="10" fill="#395b91"/>
+<circle cx="708.00" cy="226" r="5.6" fill="#007570"/>
+<text x="831.0" y="226" text-anchor="end" font-weight="700" font-size="16" fill="#395b91" font-family="DejaVu Sans, sans-serif">0.0%</text>
+<text x="968.0" y="226" text-anchor="end" font-weight="700" font-size="16" fill="#007570" font-family="DejaVu Sans, sans-serif">100.0%</text>
+<text x="1057.0" y="226" text-anchor="end" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">2</text>
+<text x="31.0" y="281" text-anchor="start" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">ISS blood chemistry</text>
+<path d="M279.00 276 L708.00 276" stroke="#e7edf1" stroke-width="1"/>
+<path d="M601.96 271 L611.60 281" stroke="#a9bacc" stroke-width="2"/>
+<rect x="596.96" y="266" width="10" height="10" fill="#395b91"/>
+<circle cx="611.60" cy="281" r="5.6" fill="#007570"/>
+<text x="831.0" y="281" text-anchor="end" font-weight="700" font-size="16" fill="#395b91" font-family="DejaVu Sans, sans-serif">75.3%</text>
+<text x="968.0" y="281" text-anchor="end" font-weight="700" font-size="16" fill="#007570" font-family="DejaVu Sans, sans-serif">77.5%</text>
+<text x="1057.0" y="281" text-anchor="end" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">89</text>
+<text x="31.0" y="336" text-anchor="start" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">ISS cytokines</text>
+<path d="M279.00 331 L708.00 331" stroke="#e7edf1" stroke-width="1"/>
+<path d="M558.78 326 L571.22 336" stroke="#a9bacc" stroke-width="2"/>
+<rect x="553.78" y="321" width="10" height="10" fill="#395b91"/>
+<circle cx="571.22" cy="336" r="5.6" fill="#007570"/>
+<text x="831.0" y="336" text-anchor="end" font-weight="700" font-size="16" fill="#395b91" font-family="DejaVu Sans, sans-serif">65.2%</text>
+<text x="968.0" y="336" text-anchor="end" font-weight="700" font-size="16" fill="#007570" font-family="DejaVu Sans, sans-serif">68.1%</text>
+<text x="1057.0" y="336" text-anchor="end" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">69</text>
+<text x="31.0" y="391" text-anchor="start" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">ISS iron markers</text>
+<path d="M279.00 386 L708.00 386" stroke="#e7edf1" stroke-width="1"/>
+<path d="M591.22 381 L583.85 391" stroke="#a9bacc" stroke-width="2"/>
+<rect x="586.22" y="376" width="10" height="10" fill="#395b91"/>
+<circle cx="583.85" cy="391" r="5.6" fill="#007570"/>
+<text x="831.0" y="391" text-anchor="end" font-weight="700" font-size="16" fill="#395b91" font-family="DejaVu Sans, sans-serif">72.8%</text>
+<text x="968.0" y="391" text-anchor="end" font-weight="700" font-size="16" fill="#007570" font-family="DejaVu Sans, sans-serif">71.1%</text>
+<text x="1057.0" y="391" text-anchor="end" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">349</text>
+<text x="31.0" y="452" text-anchor="start" font-weight="700" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">Scored after freezing the ranking</text>
+<text x="31.0" y="490" text-anchor="start" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">Gabel · bone metabolism</text>
+<path d="M279.00 485 L708.00 485" stroke="#e7edf1" stroke-width="1"/>
+<path d="M556.41 480 L571.57 490" stroke="#a9bacc" stroke-width="2"/>
+<rect x="551.41" y="475" width="10" height="10" fill="#395b91"/>
+<circle cx="571.57" cy="490" r="5.6" fill="#007570"/>
+<text x="831.0" y="490" text-anchor="end" font-weight="700" font-size="16" fill="#395b91" font-family="DejaVu Sans, sans-serif">64.7%</text>
+<text x="968.0" y="490" text-anchor="end" font-weight="700" font-size="16" fill="#007570" font-family="DejaVu Sans, sans-serif">68.2%</text>
+<text x="1057.0" y="490" text-anchor="end" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">283</text>
+<text x="31.0" y="541" text-anchor="start" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">Smith · urine</text>
+<path d="M279.00 536 L708.00 536" stroke="#e7edf1" stroke-width="1"/>
+<path d="M501.93 531 L482.26 541" stroke="#a9bacc" stroke-width="2"/>
+<rect x="496.93" y="526" width="10" height="10" fill="#395b91"/>
+<circle cx="482.26" cy="541" r="5.6" fill="#007570"/>
+<text x="831.0" y="541" text-anchor="end" font-weight="700" font-size="16" fill="#395b91" font-family="DejaVu Sans, sans-serif">52.0%</text>
+<text x="968.0" y="541" text-anchor="end" font-weight="700" font-size="16" fill="#007570" font-family="DejaVu Sans, sans-serif">47.4%</text>
+<text x="1057.0" y="541" text-anchor="end" font-weight="400" font-size="16" fill="#102f46" font-family="DejaVu Sans, sans-serif">458</text>
+<text x="30.0" y="598" text-anchor="start" font-weight="400" font-size="15" fill="#435e72" font-family="DejaVu Sans, sans-serif">Each pair contains one return and one other outcome. Multiple pairs reuse the same measurements.</text>
+<text x="30.0" y="623" text-anchor="start" font-weight="400" font-size="15" fill="#435e72" font-family="DejaVu Sans, sans-serif">Only two pairs inform the RNA row. The three-term ranking was selected from 11,540 candidates.</text>
+</svg>
