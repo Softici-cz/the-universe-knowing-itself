@@ -36,7 +36,7 @@ The [two ages in a flat cosmological model](05-does-humanity-already-have-enough
 | [17 · Why Seven?](17-why-seven.md) | Why do longer games select a sequence of higher dimensions? | Recurrence, two million starts and a geometry check |
 | [18 · Four Constants from One Game](18-four-constants.md) | What can a duration and one bit tell us about π, e, C and D? | Identities, limits, a counterexample and certified finite searches |
 | [19 · Two Different Histories, One Snapshot](19-matching-snapshots.md) | When can a frequently redrawn property look perfectly preserved? | Convergence proof and a two-step test |
-| [20 · Counting Crossings in Filtered Noise](20-counting-crossings.md) | How many upward crossings disappear under a bandwidth cutoff? | Gaussian prediction and two synthetic checks |
+| [20 · Counting Crossings in Filtered Noise](20-counting-crossings.md) | How many upward crossings disappear under a bandwidth cutoff? | Relative and fixed thresholds, sampled predictions and paired simulations |
 | [21 · One Counter, Three Constants and Infinitely Many Questions](21-one-counter.md) | Why do 24 states suffice, and what can prime divisors reveal? | Exact scoring identities, a minimum-state proof and linear independence |
 | [22 · Can We Ever Run Out of Questions?](22-questions-over-time.md) | What changes when the set of questions grows with time? | Quantifiers, a counterexample and a rare-event limit |
 | [23 · Two Branching Worlds, One View from Inside](23-branching-worlds.md) | Can every pair of lineages agree while survival differs? | Proof, exhaustive enumeration and an interactive figure |

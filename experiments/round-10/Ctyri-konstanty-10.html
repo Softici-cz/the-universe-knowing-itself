@@ -136,15 +136,22 @@ footer{letter-spacing:.3px;border-top:1px solid var(--line);border-bottom:0;marg
 <input id="freq" type="range" min="100" max="5000" step="100" value="1000">
 <p class="small">Oba filtry mají shodnou vlastní frekvenci f₀.</p></div>
 <div class="ctrl"><label for="th"><span class="row">Práh <output id="thN" for="th"></output></span></label>
-<input id="th" type="range" min="0" max="3" step=".05" value="1">
-<p class="small">Násobek směrodatné odchylky po filtraci v příslušném pásmu.</p></div>
-<div class="ctrl wide"><button id="defaults">1 kHz a jedna odchylka</button></div>
+<input id="th" type="range" min="0" max="3" step=".05" value="1"></div>
+<div class="ctrl wide">
+<div class="options" role="group" aria-label="Vztažná hodnota prahu">
+<button id="relative" aria-pressed="true">Relativní práh (σ každého výstupu)</button>
+<button id="fixed" aria-pressed="false">Pevný práh (σ plného pásma)</button>
+</div>
+<p class="small" id="thresholdNote"></p></div>
+<div class="ctrl wide"><button id="defaults">Obnovit 1 kHz a relativní práh 1σ</button></div>
 </aside>
 <article>
 <h2>Kolikrát signál překročí práh?</h2>
 <p>Bílý gaussovský šum prochází dvěma dolními propustmi. Počítáme pouze vzestupná překročení. Co se stane, když odstraníme vše nad f₀?</p>
+<strong class="green">Předpověď spojitého modelu</strong>
 <div class="readout"><div class="row"><span>Celé pásmo</span><b id="whole"></b></div><div class="sc"><i id="barA"></i></div></div>
 <div class="readout"><div class="row"><span>Po oříznutí</span><b id="cut"></b></div><div class="sc"><i class="gold" id="barB"></i></div></div>
+<div class="readout row" aria-live="polite" aria-atomic="true"><span>Pokles počtu průchodů</span><b id="loss"></b></div>
 <small id="maxCross"></small>
 <div class="plot">
 <div class="axes"><span>Četnost vzestupných překročení</span><span>za sekundu</span></div>
@@ -159,9 +166,9 @@ footer{letter-spacing:.3px;border-top:1px solid var(--line);border-bottom:0;marg
 </div>
 <div class="important" id="match"></div>
 <details><summary>Kde přesně jsou všechna čtyři čísla?</summary>
-<p>Činitele jakosti jsou 1 a 1/√2. Po oříznutí závisí výsledek na ploše J a na prahu h v násobcích směrodatné odchylky.</p>
-<p class="formula">J = π/(4√2) + (13 − 8D)/30<br>V = 2C − π/2 + π/(2√2) − J<br>ν = f₀ √((C − J)/V) e<sup>−h²/2</sup></p>
-<p>Číslo D je přepisem příslušné plochy. Při změně prahu vstupuje e přes gaussovské rozdělení. Jde o předpověď pro spojitý model, nikoli odečet fyzického čidla. Každý práh je vztažen k odchylce v daném pásmu, a proto se jeho absolutní velikost může měnit.</p></details>
+<p>Činitele jakosti jsou 1 a 1/√2. Písmeno r označuje zachovaný podíl výkonu a u je práh vyjádřený v násobcích směrodatné odchylky po ořezu.</p>
+<p class="formula">J = π/(4√2) + (13 − 8D)/30<br>V = 2C − π/2 + π/(2√2) − J<br>r = V / (π/(2√2))<br>ν = f₀ √((C − J)/V) e<sup>−u²/2</sup></p>
+<p>Číslo D vstupuje do výpočtu plochy J a číslo e pochází z gaussovského rozdělení. Při nastavení posuvníku na h platí pro relativní práh u = h. Pevný práh má v obou pásmech stejnou absolutní hodnotu, takže po ořezu platí u = h/√r.</p></details>
 </article>
 </section>
 <section class="pane" id="pane3" hidden>
@@ -265,23 +272,42 @@ el('copy').onclick=()=>{precise=false;el('keep').value=100;cycles()};
 // Panel 3. Plochy jsou převzaté z panelu 1, exponenciála určuje změnu prahu.
 const pi=totPi[19],s=Math.SQRT2,J=pi/(4*s)+(13-8*D)/30,V=2*C-pi/2+pi/(2*s)-J;
 const whole=Math.sqrt(s-1),cut=Math.sqrt((C-J)/V);
+const powerRatio=V/(pi/(2*s));
+let fixedThreshold=false;
+// At 1 kHz and h = 0, 1, 2. Sampled loss (%), simulated cut rate ± SE, loss ± SE (%).
+const noiseChecks={
+ relative:[[15.25,545.66,1.03,15.19,.11],[15.25,332.09,1.17,15.33,.20],[15.24,74.91,.72,16.17,.65]],
+ fixed:[[15.25,545.66,1.03,15.19,.11],[19.63,314.95,1.17,19.70,.22],[31.45,61.22,.67,31.49,.61]]
+};
 function freq(){
  const f=+el('freq').value,h=+el('th').value;
- const change=x=>Math.exp(-x*x/2);
- const y=change(h);
+ const scale=fixedThreshold?1/Math.sqrt(powerRatio):1;
+ const before=x=>whole*Math.exp(-x*x/2);
+ const after=x=>cut*Math.exp(-((x*scale)**2)/2);
+ const a=before(h),b=after(h);
+ attr('relative','aria-pressed',!fixedThreshold);attr('fixed','aria-pressed',fixedThreshold);
  show('freqN',f+' Hz');show('thN',fmt(h,2)+' σ');
- show('whole',fmt(f*whole*y,2)+' / s');show('cut',fmt(f*cut*y,2)+' / s');
- show('maxCross','Rozsah pruhů a svislé osy grafu je 0 až '+fmt(f*whole,1)+' / s.');
- el('barA').style.width=100*y+'%';el('barB').style.width=100*y*cut/whole+'%';
- for(const [i,t] of [[1,whole],[2,cut]]){
-  attr('curve'+i,'d',line(Array.from({length:121},(_,j)=>t*change(j/40)),whole));
-  attr('dot'+i,'cx',180*h);attr('dot'+i,'cy',180-176*t*y/whole);
+ show('thresholdNote',fixedThreshold?
+  'Stejný absolutní práh odpovídá po ořezu '+fmt(h*scale,3)+' σ oříznutého signálu.':
+  'Každé pásmo má vlastní σ. Po ořezu se σ sníží o '+pct(1-Math.sqrt(powerRatio))+'.');
+ show('whole',fmt(f*a,2)+' / s');show('cut',fmt(f*b,2)+' / s');show('loss',pct(1-b/a));
+ show('maxCross','Výkon klesne o '+pct(1-powerRatio)+'. Rozsah pruhů a svislé osy je 0 až '+fmt(f*whole,1)+' / s.');
+ el('barA').style.width=100*a/whole+'%';el('barB').style.width=100*b/whole+'%';
+ for(const [i,rate] of [[1,before],[2,after]]){
+  attr('curve'+i,'d',line(Array.from({length:121},(_,j)=>rate(j/40)),whole));
+  attr('dot'+i,'cx',180*h);attr('dot'+i,'cy',180-176*rate(h)/whole);
  }
  attr('cursor','d','M'+(180*h)+' 0V183');
- show('match','Při stejném relativním prahu se oříznutím ztratí '+pct(1-cut/whole)+' překročení, přestože výkon klesne jen o '+pct(1-V/(pi/(2*s)))+'. '+(h===1&&f===1000?'Při této volbě vyšlo ve 32 nových simulovaných záznamech 332,09 ± 1,17 za sekundu po oříznutí. Uvedena je jedna směrodatná chyba.':'Pro srovnání s provedenou simulací nastav 1 kHz a jednu odchylku.'));
+ const check=noiseChecks[fixedThreshold?'fixed':'relative'][h];
+ if(f===1000&&check){
+  const [sampled,rate,se,drop,error]=check.map(x=>fmt(x,2));
+  show('match','Při vzorkování 64 kHz model předpovídá pokles o '+sampled+' %. Ve 32 dvojicích simulovaných záznamů vyšlo po ořezu '+rate+' ± '+se+' průchodů za sekundu a pokles o ('+drop+' ± '+error+') %. Uvádíme jednu směrodatnou chybu.');
+ }else show('match','Pro srovnání s modelem při vzorkování 64 kHz a 32 dvojicemi simulovaných záznamů nastav 1 kHz a práh 0, 1 nebo 2σ.');
 }
 el('freq').oninput=el('th').oninput=freq;
-el('defaults').onclick=()=>{el('freq').value=1000;el('th').value=1;freq()};
+el('relative').onclick=()=>{fixedThreshold=false;freq()};
+el('fixed').onclick=()=>{fixedThreshold=true;freq()};
+el('defaults').onclick=()=>{el('freq').value=1000;el('th').value=1;fixedThreshold=false;freq()};
 let third=false;
 function bit(){
  const m=+el('memory').value/100;

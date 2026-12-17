@@ -136,15 +136,22 @@ footer{letter-spacing:.3px;border-top:1px solid var(--line);border-bottom:0;marg
 <input id="freq" type="range" min="100" max="5000" step="100" value="1000">
 <p class="small">Both filters have natural frequency f₀.</p></div>
 <div class="ctrl"><label for="th"><span class="row">Threshold <output id="thN" for="th"></output></span></label>
-<input id="th" type="range" min="0" max="3" step=".05" value="1">
-<p class="small">In standard deviations of the output for each bandwidth.</p></div>
-<div class="ctrl wide"><button id="defaults">1 kHz and one deviation</button></div>
+<input id="th" type="range" min="0" max="3" step=".05" value="1"></div>
+<div class="ctrl wide">
+<div class="options" role="group" aria-label="Threshold reference">
+<button id="relative" aria-pressed="true">Relative threshold (each output’s σ)</button>
+<button id="fixed" aria-pressed="false">Fixed threshold (full-band σ)</button>
+</div>
+<p class="small" id="thresholdNote"></p></div>
+<div class="ctrl wide"><button id="defaults">Reset to 1 kHz, 1σ relative</button></div>
 </aside>
 <article>
 <h2>How often does the signal cross?</h2>
 <p>White Gaussian noise passes through two low-pass filters. Count only upward crossings. What changes if we remove everything above f₀?</p>
+<strong class="green">Continuous prediction</strong>
 <div class="readout"><div class="row"><span>Full band</span><b id="whole"></b></div><div class="sc"><i id="barA"></i></div></div>
 <div class="readout"><div class="row"><span>After cutoff</span><b id="cut"></b></div><div class="sc"><i class="gold" id="barB"></i></div></div>
+<div class="readout row" aria-live="polite" aria-atomic="true"><span>Drop in upcrossings</span><b id="loss"></b></div>
 <small id="maxCross"></small>
 <div class="plot">
 <div class="axes"><span>Upward crossings</span><span>per second</span></div>
@@ -159,9 +166,9 @@ footer{letter-spacing:.3px;border-top:1px solid var(--line);border-bottom:0;marg
 </div>
 <div class="important" id="match"></div>
 <details><summary>Where do the four numbers enter?</summary>
-<p>The quality factors are 1 and 1/√2. After the cutoff, the rate depends on area J and threshold h in standard deviations.</p>
-<p class="formula">J = π/(4√2) + (13 − 8D)/30<br>V = 2C − π/2 + π/(2√2) − J<br>ν = f₀ √((C − J)/V) e<sup>−h²/2</sup></p>
-<p>D rewrites the area J. The Gaussian law contributes e when the threshold changes. The curve predicts a continuous model. In each band we use its own standard deviation, so the absolute threshold can change.</p></details>
+<p>The quality factors are 1 and 1/√2. Write r for the retained fraction of power and u for the threshold in standard deviations of the cut signal.</p>
+<p class="formula">J = π/(4√2) + (13 − 8D)/30<br>V = 2C − π/2 + π/(2√2) − J<br>r = V / (π/(2√2))<br>ν = f₀ √((C − J)/V) e<sup>−u²/2</sup></p>
+<p>D rewrites the area J. The Gaussian law supplies e. With the slider at h, the relative setting uses u = h. The fixed setting keeps the same absolute threshold, so u = h/√r after the cutoff.</p></details>
 </article>
 </section>
 <section class="pane" id="pane3" hidden>
@@ -265,23 +272,42 @@ el('copy').onclick=()=>{precise=false;el('keep').value=100;cycles()};
 
 const pi=totPi[19],s=Math.SQRT2,J=pi/(4*s)+(13-8*D)/30,V=2*C-pi/2+pi/(2*s)-J;
 const whole=Math.sqrt(s-1),cut=Math.sqrt((C-J)/V);
+const powerRatio=V/(pi/(2*s));
+let fixedThreshold=false;
+// At 1 kHz and h = 0, 1, 2. Sampled loss (%), simulated cut rate ± SE, loss ± SE (%).
+const noiseChecks={
+ relative:[[15.25,545.66,1.03,15.19,.11],[15.25,332.09,1.17,15.33,.20],[15.24,74.91,.72,16.17,.65]],
+ fixed:[[15.25,545.66,1.03,15.19,.11],[19.63,314.95,1.17,19.70,.22],[31.45,61.22,.67,31.49,.61]]
+};
 function freq(){
  const f=+el('freq').value,h=+el('th').value;
- const change=x=>Math.exp(-x*x/2);
- const y=change(h);
+ const scale=fixedThreshold?1/Math.sqrt(powerRatio):1;
+ const before=x=>whole*Math.exp(-x*x/2);
+ const after=x=>cut*Math.exp(-((x*scale)**2)/2);
+ const a=before(h),b=after(h);
+ attr('relative','aria-pressed',!fixedThreshold);attr('fixed','aria-pressed',fixedThreshold);
  show('freqN',f+' Hz');show('thN',fmt(h,2)+' σ');
- show('whole',fmt(f*whole*y,2)+' / s');show('cut',fmt(f*cut*y,2)+' / s');
- show('maxCross','Both the bars and the vertical axis run from 0 to '+fmt(f*whole,1)+' / s.');
- el('barA').style.width=100*y+'%';el('barB').style.width=100*y*cut/whole+'%';
- for(const [i,t] of [[1,whole],[2,cut]]){
-  attr('curve'+i,'d',line(Array.from({length:121},(_,j)=>t*change(j/40)),whole));
-  attr('dot'+i,'cx',180*h);attr('dot'+i,'cy',180-176*t*y/whole);
+ show('thresholdNote',fixedThreshold?
+  'The same absolute threshold equals '+fmt(h*scale,3)+' σ of the output after cutoff.':
+  'Each band uses its own σ. The cutoff reduces σ by '+pct(1-Math.sqrt(powerRatio))+'.');
+ show('whole',fmt(f*a,2)+' / s');show('cut',fmt(f*b,2)+' / s');show('loss',pct(1-b/a));
+ show('maxCross','Power drops by '+pct(1-powerRatio)+'. The bars and vertical axis run from 0 to '+fmt(f*whole,1)+' / s.');
+ el('barA').style.width=100*a/whole+'%';el('barB').style.width=100*b/whole+'%';
+ for(const [i,rate] of [[1,before],[2,after]]){
+  attr('curve'+i,'d',line(Array.from({length:121},(_,j)=>rate(j/40)),whole));
+  attr('dot'+i,'cx',180*h);attr('dot'+i,'cy',180-176*rate(h)/whole);
  }
  attr('cursor','d','M'+(180*h)+' 0V183');
- show('match','At the same relative threshold the cutoff removes '+pct(1-cut/whole)+' of the crossings while power drops by '+pct(1-V/(pi/(2*s)))+'. '+(h===1&&f===1000?'With these settings, 32 fresh simulations gave 332.09 ± 1.17 crossings per second after the cutoff. The uncertainty is one standard error.':'Set 1 kHz and one standard deviation to compare against the simulation.'));
+ const check=noiseChecks[fixedThreshold?'fixed':'relative'][h];
+ if(f===1000&&check){
+  const [sampled,rate,se,drop,error]=check.map(x=>fmt(x,2));
+  show('match','At 64 kHz the sampled model predicts a drop of '+sampled+' %. Across 32 paired simulations, the rate after cutoff was '+rate+' ± '+se+' / s and the drop was ('+drop+' ± '+error+') %. Each uncertainty is one standard error.');
+ }else show('match','Set 1 kHz and 0, 1 or 2σ to compare with the 64 kHz model and 32 paired simulations.');
 }
 el('freq').oninput=el('th').oninput=freq;
-el('defaults').onclick=()=>{el('freq').value=1000;el('th').value=1;freq()};
+el('relative').onclick=()=>{fixedThreshold=false;freq()};
+el('fixed').onclick=()=>{fixedThreshold=true;freq()};
+el('defaults').onclick=()=>{el('freq').value=1000;el('th').value=1;fixedThreshold=false;freq()};
 let third=false;
 function bit(){
  const m=+el('memory').value/100;

@@ -126,7 +126,7 @@ python3 -m pip install -r experiments/round-09/requirements.txt
 
 ## Round 10
 
-Download **Four Constants** in [English](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/four-constants.html) or [Czech](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-10/Ctyri-konstanty-10.html) and open it offline. View the [English](four-constants.html) and [Czech](round-10/Ctyri-konstanty-10.html) sources. In **Cycle memory**, select the matching retention rate. In **Filtered noise**, try 1 kHz and one standard deviation. Sliders recompute theory. The sample values shown at the reference settings are saved observations from synthetic runs.
+Download **Four Constants** in [English](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/four-constants.html) or [Czech](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-10/Ctyri-konstanty-10.html) and open it offline. View the [English](four-constants.html) and [Czech](round-10/Ctyri-konstanty-10.html) sources. In **Cycle memory**, select the matching retention rate. In **Filtered noise**, keep 1 kHz and switch between **Relative threshold** and **Fixed threshold** at 1σ and 2σ. The full-band rate stays the same when you switch. At zero the two settings agree. The bars, graph and loss show continuous predictions. At 1 kHz and 0, 1 or 2σ, the panel below the plot compares the 64 kHz prediction with saved results from 32 paired simulations.
 
 ~~~sh
 python3 -m pip install -r experiments/round-10/requirements.txt
@@ -134,12 +134,13 @@ python3 -m pip install -r experiments/round-10/requirements.txt
   set -e
   cd experiments/round-10
   python3 -B spustit.py
+  python3 -B thresholds.py
   node test-en.cjs
   node test-cs.cjs
 )
 ~~~
 
-The [driver](round-10/spustit.py) runs eight checks. The output names below refer to `experiments/round-10/vystupy`.
+The [driver](round-10/spustit.py) runs the original eight checks. The separate threshold follow-up replays the original 32 noise pairs. The output names below refer to `experiments/round-10/vystupy`.
 
 | Script | What to compare |
 | --- | --- |
@@ -149,8 +150,11 @@ The [driver](round-10/spustit.py) runs eight checks. The output names below refe
 | [relace.py](round-10/relace.py) and [kvadraticke.py](round-10/kvadraticke.py) | `relace.txt` and `kvadraticke.txt` certify minima in the specified linear and quadratic searches with rational bounds. |
 | [porovnej.py](round-10/porovnej.py) | `porovnej.txt` reports the separate high-precision check. |
 | [filtr.py](round-10/filtr.py) and [druhy_filtr.py](round-10/druhy_filtr.py) | `filtr.csv` and `druhy-filtr-souhrn.csv` report the initial and follow-up simulations in [note 20](../research/20-counting-crossings.md). The original cubic discrepancy is retained. |
+| [thresholds.py](round-10/thresholds.py) | `threshold-counts.csv` holds integer upcrossing counts for each record. `thresholds.csv` compares the continuous, sampled and simulated rates per second and checks them against the [reference results](round-10/test/thresholds.csv). |
 
-Each round has a local `plan` directory. The hash files check integrity and have no external timestamp. The fourth reading in round 09 and the second noise experiment in round 10 are follow-ups. No observations of a previous cosmic cycle or bench measurements enter these tests.
+To reproduce the two larger checks, run `python3 -B thresholds.py --extended` in `experiments/round-10`. This writes both CSVs with all three runs. Seed child 2 replays the original inputs, child 4 gives 1,024 fresh time-domain pairs and children (5, 0) through (5, 7) give 4,096 pairs generated in the frequency domain. In the summary, `h` counts standard deviations, `se_loss_pp` is the paired standard error in percentage points and `z` compares the simulated loss with the sampled prediction in those units.
+
+Each round has a local `plan` directory. The hash files check integrity and have no external timestamp. The fourth reading in round 09, the second noise experiment in round 10 and the fixed-threshold comparison are follow-ups. No observations of a previous cosmic cycle or bench measurements enter these tests.
 
 ## Two universes
 

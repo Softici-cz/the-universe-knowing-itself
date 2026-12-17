@@ -33,11 +33,8 @@ const eq=evolution(special,16);assert(Math.max(...eq.y.map((y,i)=>Math.abs(y-eq.
 elems.reset.onclick();assert.equal(elems.ch.textContent,'13,333 %');
 elems.copy.onclick();assert.equal(elems.keep.value,100);
 elems.go2.onclick();assert(!elems.pane2.hidden);
-for(let f=100;f<=5000;f+=100)for(let i=0;i<=60;i++){
- elems.freq.value=f;elems.th.value=i/20;elems.freq.oninput();
- close(parseFloat(elems.cut.textContent.replace(',','.')),f*.54532630*Math.exp(-.5*(i/20)**2),.0051);
-}
-elems.defaults.onclick();assert.equal(elems.cut.textContent,'330,76 / s');
+require('./check-thresholds.cjs')(elems,',');
+assert.equal(elems.cut.textContent,'330,76 / s');
 elems.go3.onclick();assert(!elems.pane3.hidden&&elems.pane2.hidden);
 const theory=Object.fromEntries(read('hra').slice(1).map(r=>[r[0],Number(r[1])]));
 function readpct(k){return Number(elems[k].textContent.replace(' %','').replace(',','.'))/100}
@@ -50,4 +47,4 @@ for(let i=0;i<=100;i++){
 elems.half.onclick();close(readpct('altPct'),theory.pamet,5.1e-7);assert(elems.difference.textContent.includes('50 629'));
 elems.go0.onclick();assert(!elems.pane0.hidden);
 assert(!src.includes('fetch('));
-console.log('HTML ověřeno. Obě řady, obě limity, výběr přeživších, zvláštní přenos, 101 nastavení paměti a 3 050 nastavení filtru.');
+console.log('HTML ověřeno. Obě řady, obě limity, výběr přeživších, zvláštní přenos, 101 nastavení paměti a 6 100 nastavení filtru.');

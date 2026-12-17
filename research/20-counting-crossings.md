@@ -2,9 +2,9 @@
 
 *The Universe Knowing Itself · Research note 20 · Round 10 · 14 December 2026*
 
-Suppose an instrument counts upward crossings of a threshold. Removing the upper part of its bandwidth costs about 9.60% of the signal power in the model below. How many crossings disappear? Our prediction is **15.27%** at a fixed threshold relative to each output's own standard deviation.
+Suppose an instrument counts upward crossings of a threshold. Removing the upper part of its bandwidth costs about 9.60% of the signal power in the model below. How many crossings disappear? The continuous model predicts **15.27%** if we set the threshold to the same multiple of each output's own standard deviation. Holding the comparator at one or two full-band standard deviations raises the loss to **19.65%** or **31.48%**.
 
-Open [Four Constants](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/four-constants.html) and select **Filtered noise**. Raise the threshold. Compare the rate with and without the cutoff.
+Open [Four Constants](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/four-constants.html) and select **Filtered noise**. At 1 kHz, switch between **Relative threshold** and **Fixed threshold**. Try the zero, one and two deviation settings to compare the curves with the simulation.
 
 ## A deliberately chosen pair of filters
 
@@ -54,6 +54,45 @@ With $f_0=1$ kHz we used 32 new synthetic records of $2^{18}$ samples at 64 kHz.
 
 Cubing preserves all zero crossings but changes what one standard deviation means. For a standard normal $X$, $\mathbb E[X^6]=15$ so that threshold corresponds to $15^{1/6}$ before cubing. The final row was 2.98 standard errors high. We retained the result and ran a separate follow-up using 128 fresh records generated from complex frequency components. The cubic output gave **158.83 ± 0.48** against 158.85. The ordinary one-deviation rate gave **330.10 ± 0.52** against 330.71.
 
-A bench test would need a held-out calibration record, specified bandwidth and a definition of crossing that accounts for sampling and any comparator hysteresis. Both runs here were simulations.
+## Holding the comparator fixed
+
+*Follow-up · 16 December 2026*
+
+Let $r=V/V_{\mathrm{all}}=0.90400198\ldots$ be the retained fraction of power. The standard deviation after the cutoff is $\sigma_{\mathrm{cut}}=\sqrt r\,\sigma_{\mathrm{all}}$. A comparator left at $h\sigma_{\mathrm{all}}$ therefore sees a threshold of $h/\sqrt r\approx 1.05176h$ in units of the cut signal's standard deviation. Rice's formula gives
+
+$$
+\nu_{\mathrm{all}}(h)=f_0\sqrt{\sqrt2-1}\exp(-h^2/2),\qquad
+\nu_{\mathrm{cut}}(h)=f_0\sqrt{M/V}\exp(-h^2/(2r)).
+$$
+
+The fraction of upcrossings lost is
+
+$$
+1-\frac{\nu_{\mathrm{cut}}(h)}{\nu_{\mathrm{all}}(h)}
+=1-\sqrt{\frac{M/V}{\sqrt2-1}}\exp\left[-\frac{h^2}{2}\left(\frac1r-1\right)\right].
+$$
+
+For a relative threshold the two exponential factors cancel. Both settings agree at zero. At $f_0=1$ kHz and $h=2$, the continuous full-band rate is 87.10 per second. After the cutoff the relative setting gives 73.80 and the fixed setting gives 59.68.
+
+### Comparing predictions with paired counts
+
+We replayed the same 32 Gaussian records as above, filtering each draw both ways. For the **sampled** model, the finite spectrum gives standard deviations 0.18630626 and 0.17714355 in simulation units. Their squared ratio gives a slightly different retained power fraction of 0.90405692. We set the fixed threshold once from the full-band value and used it for both outputs on every record. The relative control uses the second value for the cut output. No record supplies its own calibration.
+
+At 64 kHz we count adjacent samples with $X_i<T\le X_{i+1}$, including the last-to-first pair on the periodic FFT grid. The sampled prediction is 64,000 times that probability under the bivariate Gaussian law with the spectrum's lag-one correlation. We checked it by both conditional and angular integration.
+
+| Fixed threshold | Model or data | Full band (/s) | After cutoff (/s) | Loss (%) |
+| --- | --- | ---: | ---: | ---: |
+| $1\sigma_{\mathrm{all}}$ | Continuous | 390.36 | 313.65 | 19.65 |
+| | Sampled | 390.20 | 313.61 | 19.63 |
+| | 32 paired records | 392.23 ± 1.06 | 314.95 ± 1.17 | 19.70 ± 0.22 |
+| $2\sigma_{\mathrm{all}}$ | Continuous | 87.10 | 59.68 | 31.48 |
+| | Sampled | 87.02 | 59.66 | 31.45 |
+| | 32 paired records | 89.36 ± 0.65 | 61.22 ± 0.67 | 31.49 ± 0.61 |
+
+For paired rates $a_i,b_i$ before and after the cutoff, write $q=\bar b/\bar a$. We report $100(1-q)$ with one paired standard error $100\,\mathrm{SE}(b_i-q a_i)/\bar a$ in percentage points (delta method).
+
+The original full-band rate at $2\sigma$ was 3.56 standard errors above the sampled prediction. We kept those records and ran two further checks. With 1,024 fresh pairs the fixed losses were **19.715 ± 0.035%** and **31.427 ± 0.094%**. The first is 2.45 standard errors high. Generating 4,096 pairs directly from independent Gaussian frequency components gave **19.634 ± 0.018%** and **31.386 ± 0.046%**. The [reference table](../experiments/round-10/test/thresholds.csv) includes both modes and the zero-threshold control for each run.
+
+A bench test would need a held-out calibration record, specified bandwidth and a definition of crossing that accounts for sampling and any comparator hysteresis. All records here were simulated.
 
 [Reproduce round 10](../experiments/README.md#round-10) · [Index](README.md) · [CC BY-SA 4.0](../LICENSE)
