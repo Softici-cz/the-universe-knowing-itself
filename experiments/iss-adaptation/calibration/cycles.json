@@ -1,0 +1,283 @@
+{
+  "seed": 180613,
+  "clips_per_size": 6000,
+  "weight": 0.6,
+  "conflict_graphs": [
+    {
+      "channels": 3,
+      "roles": 2,
+      "strict_conflicts": 1,
+      "min_integer_margin": 8,
+      "bits_zero_loss": 1
+    },
+    {
+      "channels": 4,
+      "roles": 6,
+      "strict_conflicts": 15,
+      "min_integer_margin": 2,
+      "bits_zero_loss": 3
+    },
+    {
+      "channels": 5,
+      "roles": 24,
+      "strict_conflicts": 276,
+      "min_integer_margin": 2,
+      "bits_zero_loss": 5
+    },
+    {
+      "channels": 6,
+      "roles": 120,
+      "strict_conflicts": 7140,
+      "min_integer_margin": 2,
+      "bits_zero_loss": 7
+    }
+  ],
+  "trials": {
+    "3": {
+      "5": {
+        "full": {
+          "accuracy": 0.9106666666666666,
+          "ties": 0,
+          "se": 0.0036825364891580475
+        },
+        "one_bit": {
+          "accuracy": 0.9106666666666666,
+          "ties": 0,
+          "se": 0.0036825364891580475
+        },
+        "hidden": {
+          "accuracy": 0.5,
+          "ties": 6000,
+          "se": 0.0
+        },
+        "decisions_differ": 0,
+        "loss": 0.0,
+        "paired_se": 0.0
+      },
+      "16": {
+        "full": {
+          "accuracy": 0.997,
+          "ties": 0,
+          "se": 0.000706104168790175
+        },
+        "one_bit": {
+          "accuracy": 0.997,
+          "ties": 0,
+          "se": 0.000706104168790175
+        },
+        "hidden": {
+          "accuracy": 0.5,
+          "ties": 6000,
+          "se": 0.0
+        },
+        "decisions_differ": 0,
+        "loss": 0.0,
+        "paired_se": 0.0
+      },
+      "64": {
+        "full": {
+          "accuracy": 1.0,
+          "ties": 0,
+          "se": 0.0
+        },
+        "one_bit": {
+          "accuracy": 1.0,
+          "ties": 0,
+          "se": 0.0
+        },
+        "hidden": {
+          "accuracy": 0.5,
+          "ties": 6000,
+          "se": 0.0
+        },
+        "decisions_differ": 0,
+        "loss": 0.0,
+        "paired_se": 0.0
+      },
+      "256": {
+        "full": {
+          "accuracy": 1.0,
+          "ties": 0,
+          "se": 0.0
+        },
+        "one_bit": {
+          "accuracy": 1.0,
+          "ties": 0,
+          "se": 0.0
+        },
+        "hidden": {
+          "accuracy": 0.5,
+          "ties": 6000,
+          "se": 0.0
+        },
+        "decisions_differ": 0,
+        "loss": 0.0,
+        "paired_se": 0.0
+      }
+    },
+    "4": {
+      "5": {
+        "full": {
+          "accuracy": 0.934,
+          "ties": 0,
+          "se": 0.0032055752399171348
+        },
+        "one_bit": {
+          "accuracy": 0.8676666666666667,
+          "ties": 0,
+          "se": 0.0043749354715736976
+        },
+        "hidden": {
+          "accuracy": 0.5,
+          "ties": 6000,
+          "se": 0.0
+        },
+        "decisions_differ": 580,
+        "loss": 0.06633333333333333,
+        "paired_se": 0.003921775445683623
+      },
+      "16": {
+        "full": {
+          "accuracy": 0.9986666666666667,
+          "ties": 0,
+          "se": 0.0004711294087041092
+        },
+        "one_bit": {
+          "accuracy": 0.9945,
+          "ties": 0,
+          "se": 0.0009548701287751848
+        },
+        "hidden": {
+          "accuracy": 0.5,
+          "ties": 6000,
+          "se": 0.0
+        },
+        "decisions_differ": 25,
+        "loss": 0.004166666666666667,
+        "paired_se": 0.0008316647182768607
+      },
+      "64": {
+        "full": {
+          "accuracy": 1.0,
+          "ties": 0,
+          "se": 0.0
+        },
+        "one_bit": {
+          "accuracy": 1.0,
+          "ties": 0,
+          "se": 0.0
+        },
+        "hidden": {
+          "accuracy": 0.5,
+          "ties": 6000,
+          "se": 0.0
+        },
+        "decisions_differ": 0,
+        "loss": 0.0,
+        "paired_se": 0.0
+      },
+      "256": {
+        "full": {
+          "accuracy": 1.0,
+          "ties": 0,
+          "se": 0.0
+        },
+        "one_bit": {
+          "accuracy": 1.0,
+          "ties": 0,
+          "se": 0.0
+        },
+        "hidden": {
+          "accuracy": 0.5,
+          "ties": 6000,
+          "se": 0.0
+        },
+        "decisions_differ": 0,
+        "loss": 0.0,
+        "paired_se": 0.0
+      }
+    },
+    "5": {
+      "5": {
+        "full": {
+          "accuracy": 0.961,
+          "ties": 0,
+          "se": 0.002499508203002372
+        },
+        "one_bit": {
+          "accuracy": 0.8243333333333334,
+          "ties": 0,
+          "se": 0.004913112176617262
+        },
+        "hidden": {
+          "accuracy": 0.5,
+          "ties": 6000,
+          "se": 0.0
+        },
+        "decisions_differ": 1022,
+        "loss": 0.13666666666666666,
+        "paired_se": 0.005027935886869781
+      },
+      "16": {
+        "full": {
+          "accuracy": 0.9998333333333334,
+          "ties": 0,
+          "se": 0.00016666666666666663
+        },
+        "one_bit": {
+          "accuracy": 0.994,
+          "ties": 0,
+          "se": 0.0009970785797931779
+        },
+        "hidden": {
+          "accuracy": 0.5,
+          "ties": 6000,
+          "se": 0.0
+        },
+        "decisions_differ": 35,
+        "loss": 0.005833333333333334,
+        "paired_se": 0.0009832151568197195
+      },
+      "64": {
+        "full": {
+          "accuracy": 1.0,
+          "ties": 0,
+          "se": 0.0
+        },
+        "one_bit": {
+          "accuracy": 1.0,
+          "ties": 0,
+          "se": 0.0
+        },
+        "hidden": {
+          "accuracy": 0.5,
+          "ties": 6000,
+          "se": 0.0
+        },
+        "decisions_differ": 0,
+        "loss": 0.0,
+        "paired_se": 0.0
+      },
+      "256": {
+        "full": {
+          "accuracy": 1.0,
+          "ties": 0,
+          "se": 0.0
+        },
+        "one_bit": {
+          "accuracy": 1.0,
+          "ties": 0,
+          "se": 0.0
+        },
+        "hidden": {
+          "accuracy": 0.5,
+          "ties": 6000,
+          "se": 0.0
+        },
+        "decisions_differ": 0,
+        "loss": 0.0,
+        "paired_se": 0.0
+      }
+    }
+  }
+}
