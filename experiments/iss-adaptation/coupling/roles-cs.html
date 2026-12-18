@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Šipka času a skryté role</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f7;color:#142e40;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1120px,94%);margin:0 auto;padding:36px 0}
+h1,h2,p{margin:0} h1{font-size:clamp(28px,4vw,47px);line-height:1.13;letter-spacing:-.03em}
+h2{font-size:20px;line-height:1.25}p{margin-top:10px;max-width:84ch}
+.kicker{font-size:12px;letter-spacing:.14em;color:#006e68;font-weight:750;margin:0 0 12px}
+.buttons{display:flex;flex-wrap:wrap;gap:8px;margin:21px 0}
+button{color:#143651;font:600 14px system-ui;background:white;border:1px solid #8a9eae;
+padding:9px 16px;border-radius:20px;cursor:pointer}
+button[aria-pressed=true]{color:white;background:#143651;border-color:#143651}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #1177cd;outline-offset:3px}
+section{display:grid;grid-template-columns:37% 1fr;border:1px solid #d5dfe5;border-radius:15px;
+background:white;box-shadow:0 4px 20px #053c5210}
+aside,article{padding:26px}aside{border-right:1px solid #dae2e7}
+label{display:flex;justify-content:space-between;font-weight:650;gap:12px;margin:20px 0 8px}
+output,strong{font-variant-numeric:tabular-nums}output{color:#005d58;white-space:nowrap}
+input{display:block;width:100%;margin:0;accent-color:#00756e;cursor:pointer;min-height:26px}
+small,.note{display:block;color:#465f70;font-size:14px;line-height:1.45}
+svg{display:block;width:100%;overflow:visible;margin:10px 0 2px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:12px}
+.stats div{border-top:3px solid;padding:7px 0 3px}
+.stats b{font-size:13px}.stats strong{font-size:27px;display:block}
+#gap{background:#e8f4f2;margin:16px 0 0;padding:14px;border-radius:9px;font-weight:600}
+details{margin-top:20px;border-top:1px solid #cad6db;padding-top:16px}
+summary{cursor:pointer;font-weight:650}footer{margin-top:16px;font-size:13px;color:#465f70}
+@media(max-width:820px){section{display:block}aside{border-right:0;border-bottom:1px solid #dae2e7}
+aside,article{padding:18px}main{padding-top:22px}label{margin-top:14px}}
+@media(max-width:480px){body{font-size:15px}.stats strong{font-size:23px}.stats{gap:9px}
+aside,article{padding:15px}.stats b{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">VÝZKUM ŠIPKY ČASU  /  08</p>
+<h1>Co prozradí jméno kanálu?</h1>
+<p>Dostaneš záznam dvou veličin. Někdo hodil mincí, jestli ho pustí pozpátku, a znovu, jestli zamění názvy veličin. Máš určit směr přehrávání. Jak moc ti pomůže nápověda o záměně?</p>
+<div class="buttons" aria-label="Příklady">
+<button type="button" data-values="100 75 75">Největší rozdíl</button>
+<button type="button" data-values="90 50 75">Bez názvů jen náhoda</button>
+<button type="button" data-values="85 85 75">Názvy nic nepřidají</button>
+</div>
+<section>
+<aside>
+<h2>Co už umíme poznat</h2>
+<label for="known">Směr se známými rolemi <output id="knownVal" for="known"></output></label>
+<input id="known" type="range" min="50" max="100" step="1" value="100">
+<small>Nejlepší možná úspěšnost při správném označení obou kanálů.</small>
+<label for="hidden">Směr bez názvů <output id="hiddenVal" for="hidden"></output></label>
+<input id="hidden" type="range" min="50" max="100" step="1" value="75">
+<small>Tato hodnota může dosáhnout nejvýše úspěšnosti se známými rolemi.</small>
+<label for="cue">Spolehlivost nápovědy <output id="cueVal" for="cue"></output></label>
+<input id="cue" type="range" min="50" max="100" step="1" value="75">
+<small>Jak často bychom správně určili záměnu pouze z nápovědy. Při chybějící odpovědi hádáme.</small>
+<p id="gap" role="status"></p>
+</aside>
+<article>
+<h2>Možná úspěšnost určení směru</h2>
+<div class="stats">
+<div style="color:#ac431b"><b>Dolní mez</b><strong id="lower"></strong><small>Stálá chybovost v mezním příkladu</small></div>
+<div style="color:#2054ad"><b>Horní mez</b><strong id="upper"></strong><small>Jistá odpověď, nebo žádná</small></div>
+</div>
+<svg viewBox="0 0 530 245" role="img" aria-labelledby="plotTitle plotDesc">
+<title id="plotTitle">Meze úspěšnosti v závislosti na spolehlivosti nápovědy</title>
+<desc id="plotDesc">Svislá čára ukazuje zvolené nastavení. Přesná čísla jsou uvedena nad grafem.</desc>
+<g id="axes"></g>
+<polygon id="band" fill="#dceafe"/>
+<polyline id="hiLine" fill="none" stroke="#2054ad" stroke-width="3.5"/>
+<polyline id="loLine" fill="none" stroke="#ac431b" stroke-width="3.5" stroke-dasharray="7 4"/>
+<line id="cut" y1="16" y2="188" stroke="#162d3c" stroke-dasharray="3 4"/>
+<circle id="hiDot" r="5" stroke="white" fill="#2054ad"/>
+<circle id="loDot" r="5" stroke="white" fill="#ac431b"/>
+</svg>
+<p id="example" class="note"></p>
+</article>
+</section>
+<details open>
+<summary>Jak číst výsledky</summary>
+<p>Obě meze platí pro nejlepší možné rozhodování se znalostí statistického modelu. Jsou dosažitelné napříč všemi modely se zadanými třemi úspěšnostmi. U konkrétního záznamu může být interval užší. Nápověda smí záviset jen na záměně kanálů.</p>
+<p>Každou úspěšnost p mezi 0,5 a 1 převeď na výhodu 2p − 1. Označ výhody se známými rolemi, bez názvů a pro samotnou nápovědu jako L, H a C. Výhoda při určování směru s nápovědou leží mezi max(H, LC) a H + C(L − H). Je-li H = 0, obě meze dávají stejný výsledek.</p>
+<p>V příkladu s největším rozdílem lze podle samotného záznamu určit směr v 75 % případů. Stejně spolehlivá nezávislá nápověda může při neshodě vést k remíze. Pokud ale polovinu času víme role jistě a polovinu času se spoléháme na záznam, průměr je (100 % + 75 %) / 2 = 87,5 %.</p>
+</details>
+<footer>Výpočet používá odvozené pravděpodobnostní meze. Hodnoty v příkladech jsou modelové. Stránka funguje bez připojení.</footer>
+</main>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const fmt = x => x.toLocaleString("cs-CZ",{maximumFractionDigits:2});
+const pct = x => fmt(x) + " %";
+const x = q => 63+(q-50)*9, y = p => 188-(p-50)*3.44;
+for (let t=50;t<=100;t+=10) {
+  el("axes").innerHTML += '<line stroke="#d6e0e6" x1="63" x2="513" y1="'+y(t)+'" y2="'+y(t)+'"/>'+
+    '<text text-anchor="end" x="52" y="'+(y(t)+5)+'">'+t+' %</text>'+
+    '<text text-anchor="middle" x="'+x(t)+'" y="209">'+t+' %</text>';
+}
+el("axes").innerHTML += '<text text-anchor="middle" x="288" y="240">Spolehlivost nápovědy</text>';
+el("axes").setAttribute("fill","#365165");
+el("axes").setAttribute("font-size","15");
+function update() {
+  const l = +el("known").value;
+  el("hidden").max = l;
+  const h = +el("hidden").value, c = +el("cue").value;
+  const low = q => Math.max(h,50+(l-50)*(q-50)/50);
+  const high = q => h+(l-h)*(q-50)/50;
+  for (const id of ["known","hidden","cue"]) {
+    el(id+"Val").textContent = pct(+el(id).value);
+    el(id).setAttribute("aria-valuetext",pct(+el(id).value));
+  }
+  el("lower").textContent = pct(low(c));
+  el("upper").textContent = pct(high(c));
+  el("gap").textContent = high(c)-low(c)<1e-10 ? "Obě meze splývají." :
+    "Rozdíl mezi mezemi činí "+fmt(high(c)-low(c))+" p. b.";
+  const change = l===50 ? 50 : 50+50*(h-50)/(l-50);
+  const points = (f,qs) => qs.map(q=>x(q)+","+y(f(q))).join(" ");
+  el("hiLine").setAttribute("points",points(high,[50,100]));
+  el("loLine").setAttribute("points",points(low,[50,change,100]));
+  el("band").setAttribute("points",points(high,[50,100])+" "+points(low,[change]));
+  for (const [id,f] of [["hiDot",high],["loDot",low]]) {
+    el(id).setAttribute("cx",x(c));
+    el(id).setAttribute("cy",y(f(c)));
+  }
+  for(const key of ["x1","x2"]) el("cut").setAttribute(key,x(c));
+  el("example").textContent = "Přerušovaná čára ukazuje dolní mez. V příkladu, který jí dosahuje, přijde odpověď vždy a v "+
+    pct(100-c)+" případů je chybná. Plná čára odpovídá jisté odpovědi v "+pct(2*c-100)+" případů a mlčení ve zbytku.";
+  document.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.values===[l,h,c].join(" ")));
+}
+document.querySelectorAll("input").forEach(s=>s.addEventListener("input", update));
+document.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{
+  const vals=b.dataset.values.split(" ");
+  el("known").value=vals[0];
+  el("hidden").max=vals[0];
+  el("hidden").value=vals[1];
+  el("cue").value=vals[2];
+  update();
+}));
+update();
+</script>
+</body>
+</html>

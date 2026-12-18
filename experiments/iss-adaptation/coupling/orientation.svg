@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="574" viewBox="0 0 1180 574" role="img" aria-labelledby="title desc">
+<title id="title">Which way was the film played?</title>
+<desc id="desc">The optimal Gaussian rule drops to chance at retention 0.6 when roles are hidden. Two clues with equal role accuracy can differ by 12.5 percentage points in optimal playback accuracy.</desc>
+<rect width="1180" height="574" fill="white"/>
+<text x="32.00" y="38.00" text-anchor="start" font-size="23" fill="#112c3e" font-family="DejaVu Sans,sans-serif" font-weight="700">A   Hidden roles can erase the arrow</text>
+<text x="621.00" y="38.00" text-anchor="start" font-size="23" fill="#112c3e" font-family="DejaVu Sans,sans-serif" font-weight="700">B   Two ways to learn the roles</text>
+<text x="32.00" y="74.00" text-anchor="start" font-size="17" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">Playback accuracy for a known two-channel model</text>
+<text x="621.00" y="74.00" text-anchor="start" font-size="17" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">Optimal playback accuracy for a pair of pulse trains</text>
+<line x1="590.00" y1="18.00" x2="590.00" y2="551.00" stroke="#dce6ed" stroke-width="1.0" stroke-dasharray="none"/>
+<line x1="38.00" y1="109.00" x2="66.00" y2="109.00" stroke="#112c3e" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="74.00" y="114.00" text-anchor="start" font-size="15" fill="#112c3e" font-family="DejaVu Sans,sans-serif" font-weight="700">Known, 16</text>
+<line x1="206.00" y1="109.00" x2="234.00" y2="109.00" stroke="#2357b7" stroke-width="3" stroke-dasharray="none"/>
+<text x="242.00" y="114.00" text-anchor="start" font-size="15" fill="#2357b7" font-family="DejaVu Sans,sans-serif" font-weight="700">Hidden, 16</text>
+<line x1="374.00" y1="109.00" x2="402.00" y2="109.00" stroke="#007570" stroke-width="3" stroke-dasharray="none"/>
+<text x="410.00" y="114.00" text-anchor="start" font-size="15" fill="#007570" font-family="DejaVu Sans,sans-serif" font-weight="700">Hidden, 256</text>
+<line x1="634.00" y1="109.00" x2="662.00" y2="109.00" stroke="#2357b7" stroke-width="3" stroke-dasharray="none"/>
+<text x="670.00" y="114.00" text-anchor="start" font-size="15" fill="#2357b7" font-family="DejaVu Sans,sans-serif" font-weight="700">Sometimes certain</text>
+<line x1="902.00" y1="109.00" x2="930.00" y2="109.00" stroke="#b94720" stroke-width="3" stroke-dasharray="none"/>
+<text x="938.00" y="114.00" text-anchor="start" font-size="15" fill="#b94720" font-family="DejaVu Sans,sans-serif" font-weight="700">Fixed error rate</text>
+<line x1="88.00" y1="410.00" x2="539.00" y2="410.00" stroke="#425d6c" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="76.00" y="415.00" text-anchor="end" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">50%</text>
+<line x1="680.00" y1="410.00" x2="1131.00" y2="410.00" stroke="#425d6c" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="668.00" y="415.00" text-anchor="end" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">50%</text>
+<text x="88.00" y="437.00" text-anchor="middle" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">0</text>
+<text x="680.00" y="437.00" text-anchor="middle" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">50%</text>
+<line x1="88.00" y1="359.00" x2="539.00" y2="359.00" stroke="#dce6ed" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="76.00" y="364.00" text-anchor="end" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">60%</text>
+<line x1="680.00" y1="359.00" x2="1131.00" y2="359.00" stroke="#dce6ed" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="668.00" y="364.00" text-anchor="end" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">60%</text>
+<text x="178.20" y="437.00" text-anchor="middle" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">0.2</text>
+<text x="770.20" y="437.00" text-anchor="middle" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">60%</text>
+<line x1="88.00" y1="308.00" x2="539.00" y2="308.00" stroke="#dce6ed" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="76.00" y="313.00" text-anchor="end" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">70%</text>
+<line x1="680.00" y1="308.00" x2="1131.00" y2="308.00" stroke="#dce6ed" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="668.00" y="313.00" text-anchor="end" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">70%</text>
+<text x="268.40" y="437.00" text-anchor="middle" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">0.4</text>
+<text x="860.40" y="437.00" text-anchor="middle" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">70%</text>
+<line x1="88.00" y1="257.00" x2="539.00" y2="257.00" stroke="#dce6ed" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="76.00" y="262.00" text-anchor="end" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">80%</text>
+<line x1="680.00" y1="257.00" x2="1131.00" y2="257.00" stroke="#dce6ed" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="668.00" y="262.00" text-anchor="end" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">80%</text>
+<text x="358.60" y="437.00" text-anchor="middle" font-size="15" fill="#b94720" font-family="DejaVu Sans,sans-serif" font-weight="700">0.6</text>
+<text x="950.60" y="437.00" text-anchor="middle" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">80%</text>
+<line x1="88.00" y1="206.00" x2="539.00" y2="206.00" stroke="#dce6ed" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="76.00" y="211.00" text-anchor="end" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">90%</text>
+<line x1="680.00" y1="206.00" x2="1131.00" y2="206.00" stroke="#dce6ed" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="668.00" y="211.00" text-anchor="end" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">90%</text>
+<text x="448.80" y="437.00" text-anchor="middle" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">0.8</text>
+<text x="1040.80" y="437.00" text-anchor="middle" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">90%</text>
+<line x1="88.00" y1="155.00" x2="539.00" y2="155.00" stroke="#dce6ed" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="76.00" y="160.00" text-anchor="end" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">100%</text>
+<line x1="680.00" y1="155.00" x2="1131.00" y2="155.00" stroke="#dce6ed" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="668.00" y="160.00" text-anchor="end" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">100%</text>
+<text x="539.00" y="437.00" text-anchor="middle" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">1</text>
+<text x="1131.00" y="437.00" text-anchor="middle" font-size="15" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">100%</text>
+<line x1="358.60" y1="160.10" x2="358.60" y2="410.00" stroke="#b94720" stroke-width="1.5" stroke-dasharray="3 5"/>
+<polyline points="133.10,161.37 245.85,161.29 313.50,160.27 358.60,159.67 403.70,160.44 471.35,161.20 516.45,162.57" stroke="#112c3e" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="5 4" fill="none"/>
+<circle cx="133.10" cy="161.37" r="4.3" stroke="#112c3e" fill="white" stroke-width="2.5"/>
+<circle cx="245.85" cy="161.29" r="4.3" stroke="#112c3e" fill="white" stroke-width="2.5"/>
+<circle cx="313.50" cy="160.27" r="4.3" stroke="#112c3e" fill="white" stroke-width="2.5"/>
+<circle cx="358.60" cy="159.67" r="4.3" stroke="#112c3e" fill="white" stroke-width="2.5"/>
+<circle cx="403.70" cy="160.44" r="4.3" stroke="#112c3e" fill="white" stroke-width="2.5"/>
+<circle cx="471.35" cy="161.20" r="4.3" stroke="#112c3e" fill="white" stroke-width="2.5"/>
+<circle cx="516.45" cy="162.57" r="4.3" stroke="#112c3e" fill="white" stroke-width="2.5"/>
+<polyline points="133.10,155.00 245.85,163.50 313.50,243.23 358.60,410.00 403.70,241.53 471.35,157.47 516.45,155.08" stroke="#007570" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<circle cx="133.10" cy="155.00" r="4.3" stroke="#007570" fill="white" stroke-width="2.5"/>
+<circle cx="245.85" cy="163.50" r="4.3" stroke="#007570" fill="white" stroke-width="2.5"/>
+<circle cx="313.50" cy="243.23" r="4.3" stroke="#007570" fill="white" stroke-width="2.5"/>
+<circle cx="358.60" cy="410.00" r="4.3" stroke="#007570" fill="white" stroke-width="2.5"/>
+<circle cx="403.70" cy="241.53" r="4.3" stroke="#007570" fill="white" stroke-width="2.5"/>
+<circle cx="471.35" cy="157.47" r="4.3" stroke="#007570" fill="white" stroke-width="2.5"/>
+<circle cx="516.45" cy="155.08" r="4.3" stroke="#007570" fill="white" stroke-width="2.5"/>
+<polyline points="133.10,249.44 245.85,318.54 313.50,367.84 358.60,410.00 403.70,368.94 471.35,300.35 516.45,251.65" stroke="#2357b7" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<circle cx="133.10" cy="249.44" r="4.3" stroke="#2357b7" fill="white" stroke-width="2.5"/>
+<circle cx="245.85" cy="318.54" r="4.3" stroke="#2357b7" fill="white" stroke-width="2.5"/>
+<circle cx="313.50" cy="367.84" r="4.3" stroke="#2357b7" fill="white" stroke-width="2.5"/>
+<circle cx="358.60" cy="410.00" r="4.3" stroke="#2357b7" fill="white" stroke-width="2.5"/>
+<circle cx="403.70" cy="368.94" r="4.3" stroke="#2357b7" fill="white" stroke-width="2.5"/>
+<circle cx="471.35" cy="300.35" r="4.3" stroke="#2357b7" fill="white" stroke-width="2.5"/>
+<circle cx="516.45" cy="251.65" r="4.3" stroke="#2357b7" fill="white" stroke-width="2.5"/>
+<text x="313.50" y="470.00" text-anchor="middle" font-size="17" fill="#112c3e" font-family="DejaVu Sans,sans-serif" font-weight="700">Driver retention per step</text>
+<polygon points="680.00,282.50 1131.00,155.00 905.50,282.50" fill="#e4effc"/>
+<polyline points="680.00,282.50 684.51,281.23 689.02,279.95 693.53,278.67 698.04,277.40 702.55,276.12 707.06,274.85 711.57,273.57 716.08,272.30 720.59,271.02 725.10,269.75 729.61,268.47 734.12,267.20 738.63,265.93 743.14,264.65 747.65,263.38 752.16,262.10 756.67,260.83 761.18,259.55 765.69,258.27 770.20,257.00 774.71,255.72 779.22,254.45 783.73,253.18 788.24,251.90 792.75,250.62 797.26,249.35 801.77,248.07 806.28,246.80 810.79,245.53 815.30,244.25 819.81,242.97 824.32,241.70 828.83,240.42 833.34,239.15 837.85,237.88 842.36,236.60 846.87,235.32 851.38,234.05 855.89,232.78 860.40,231.50 864.91,230.22 869.42,228.95 873.93,227.68 878.44,226.40 882.95,225.12 887.46,223.85 891.97,222.58 896.48,221.30 900.99,220.02 905.50,218.75 910.01,217.48 914.52,216.20 919.03,214.92 923.54,213.65 928.05,212.38 932.56,211.10 937.07,209.82 941.58,208.55 946.09,207.28 950.60,206.00 955.11,204.72 959.62,203.45 964.13,202.18 968.64,200.90 973.15,199.62 977.66,198.35 982.17,197.08 986.68,195.80 991.19,194.53 995.70,193.25 1000.21,191.97 1004.72,190.70 1009.23,189.43 1013.74,188.15 1018.25,186.88 1022.76,185.60 1027.27,184.32 1031.78,183.05 1036.29,181.78 1040.80,180.50 1045.31,179.22 1049.82,177.95 1054.33,176.67 1058.84,175.40 1063.35,174.12 1067.86,172.85 1072.37,171.57 1076.88,170.30 1081.39,169.03 1085.90,167.75 1090.41,166.47 1094.92,165.20 1099.43,163.93 1103.94,162.65 1108.45,161.37 1112.96,160.10 1117.47,158.83 1121.98,157.55 1126.49,156.27 1131.00,155.00" stroke="#2357b7" stroke-width="3.0" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<polyline points="680.00,282.50 684.51,282.50 689.02,282.50 693.53,282.50 698.04,282.50 702.55,282.50 707.06,282.50 711.57,282.50 716.08,282.50 720.59,282.50 725.10,282.50 729.61,282.50 734.12,282.50 738.63,282.50 743.14,282.50 747.65,282.50 752.16,282.50 756.67,282.50 761.18,282.50 765.69,282.50 770.20,282.50 774.71,282.50 779.22,282.50 783.73,282.50 788.24,282.50 792.75,282.50 797.26,282.50 801.77,282.50 806.28,282.50 810.79,282.50 815.30,282.50 819.81,282.50 824.32,282.50 828.83,282.50 833.34,282.50 837.85,282.50 842.36,282.50 846.87,282.50 851.38,282.50 855.89,282.50 860.40,282.50 864.91,282.50 869.42,282.50 873.93,282.50 878.44,282.50 882.95,282.50 887.46,282.50 891.97,282.50 896.48,282.50 900.99,282.50 905.50,282.50 910.01,279.95 914.52,277.40 919.03,274.85 923.54,272.30 928.05,269.75 932.56,267.20 937.07,264.65 941.58,262.10 946.09,259.55 950.60,257.00 955.11,254.45 959.62,251.90 964.13,249.35 968.64,246.80 973.15,244.25 977.66,241.70 982.17,239.15 986.68,236.60 991.19,234.05 995.70,231.50 1000.21,228.95 1004.72,226.40 1009.23,223.85 1013.74,221.30 1018.25,218.75 1022.76,216.20 1027.27,213.65 1031.78,211.10 1036.29,208.55 1040.80,206.00 1045.31,203.45 1049.82,200.90 1054.33,198.35 1058.84,195.80 1063.35,193.25 1067.86,190.70 1072.37,188.15 1076.88,185.60 1081.39,183.05 1085.90,180.50 1090.41,177.95 1094.92,175.40 1099.43,172.85 1103.94,170.30 1108.45,167.75 1112.96,165.20 1117.47,162.65 1121.98,160.10 1126.49,157.55 1131.00,155.00" stroke="#b94720" stroke-width="3.0" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<line x1="905.50" y1="410.00" x2="905.50" y2="282.50" stroke="#425d6c" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="905.50" y1="282.50" x2="905.50" y2="218.75" stroke="#112c3e" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="905.50" cy="282.50" r="4.3" stroke="#b94720" fill="white" stroke-width="2.5"/>
+<circle cx="905.50" cy="218.75" r="4.3" stroke="#2357b7" fill="white" stroke-width="2.5"/>
+<text x="895.50" y="206.75" text-anchor="end" font-size="16" fill="#2357b7" font-family="DejaVu Sans,sans-serif" font-weight="700">87.5%</text>
+<text x="895.50" y="305.50" text-anchor="end" font-size="16" fill="#b94720" font-family="DejaVu Sans,sans-serif" font-weight="700">75%</text>
+<text x="893.50" y="255.62" text-anchor="end" font-size="16" fill="#112c3e" font-family="DejaVu Sans,sans-serif" font-weight="700">12.5 pp</text>
+<text x="905.50" y="470.00" text-anchor="middle" font-size="17" fill="#112c3e" font-family="DejaVu Sans,sans-serif" font-weight="700">Accuracy of the role clue</text>
+<text x="32.00" y="511.00" text-anchor="start" font-size="16" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">Each point uses 6,000 clips of 16 or 256 frames.</text>
+<text x="32.00" y="538.00" text-anchor="start" font-size="16" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">At 0.6, even unlimited frames give 50% with hidden roles.</text>
+<text x="621.00" y="511.00" text-anchor="start" font-size="16" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">At 75%, revealing the role on half the trials beats a clue</text>
+<text x="621.00" y="538.00" text-anchor="start" font-size="16" fill="#425d6c" font-family="DejaVu Sans,sans-serif" font-weight="400">that is wrong one time in four. The gap is the exact limit.</text>
+</svg>

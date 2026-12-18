@@ -1,0 +1,76 @@
+{
+  "grid": 1200,
+  "blind_including_uncoupled": 220,
+  "max_abs_errors": {
+    "D": 7.016609515630989e-14,
+    "reverse_precision": 1.1146639167236572e-13,
+    "reverse_cross": 6.661338147750939e-15,
+    "tc_gap": 2.4452662117369073e-14,
+    "determinant": 1.6653345369377348e-13,
+    "lag1_delta": 8.881784197001252e-16,
+    "gap_above_D": 0.0,
+    "subsample_covariance": 1.5631940186722204e-13,
+    "subsample_reversal": 1.4210854715202004e-14,
+    "information_balance": 2.8227420401094605e-14,
+    "power_offdiag": 3.730349362740526e-14,
+    "gap_above_log_bound": 0.0
+  },
+  "stride_two_positive_retentions_nonblind": {
+    "positive": 192,
+    "negative": 160,
+    "zero": 0
+  },
+  "autonomous_checks": 312,
+  "smallest_gap_in_second_grid": 7.903100390087785e-10,
+  "blind_curve": [
+    {
+      "D": 0.001,
+      "computed_D": 0.001000000000000334,
+      "a": 0.6,
+      "b": 0.5994005994005994,
+      "orbit_distance": 5.579961583164766e-16
+    },
+    {
+      "D": 0.01,
+      "computed_D": 0.009999999999999787,
+      "a": 0.6,
+      "b": 0.594059405940594,
+      "orbit_distance": 6.800587582107566e-16
+    },
+    {
+      "D": 0.1,
+      "computed_D": 0.09999999999999987,
+      "a": 0.6,
+      "b": 0.5454545454545454,
+      "orbit_distance": 9.439969315555727e-16
+    },
+    {
+      "D": 1.0,
+      "computed_D": 1.0,
+      "a": 0.6,
+      "b": 0.3,
+      "orbit_distance": 7.25321886084846e-16
+    },
+    {
+      "D": 10.0,
+      "computed_D": 9.999999999999996,
+      "a": 0.6,
+      "b": 0.05454545454545454,
+      "orbit_distance": 1.0147168553434135e-15
+    },
+    {
+      "D": 100.0,
+      "computed_D": 99.99999999999994,
+      "a": 0.6,
+      "b": 0.005940594059405941,
+      "orbit_distance": 6.818853546041947e-16
+    },
+    {
+      "D": 1000.0,
+      "computed_D": 1000.0000000000002,
+      "a": 0.6,
+      "b": 0.0005994005994005994,
+      "orbit_distance": 9.109297091819527e-16
+    }
+  ]
+}
