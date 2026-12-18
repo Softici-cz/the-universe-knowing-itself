@@ -1,0 +1,289 @@
+{
+  "seed": 182603,
+  "rank_check": {
+    "4": {
+      "residual_df": 0,
+      "enough": false
+    },
+    "5": {
+      "residual_df": 1,
+      "enough": false
+    },
+    "8": {
+      "residual_df": 4,
+      "enough": true
+    },
+    "10": {
+      "residual_df": 6,
+      "enough": true
+    }
+  },
+  "tables": {
+    "first_eight": {
+      "independent": {
+        "log2": {
+          "valid": 105,
+          "excluded": 0,
+          "correct": 62,
+          "wrong": 43,
+          "ties": 0,
+          "accuracy": 0.5904761904761905
+        },
+        "raw": {
+          "valid": 105,
+          "excluded": 0,
+          "correct": 61,
+          "wrong": 44,
+          "ties": 0,
+          "accuracy": 0.580952380952381
+        },
+        "omit_one": {
+          "Sodium": 0.6153846153846154,
+          "Potassium": 0.6263736263736264,
+          "Chloride": 0.5714285714285714,
+          "Creatinine": 0.5824175824175825,
+          "Glucose": 0.5714285714285714,
+          "Osmolality": 0.5824175824175825,
+          "Calcium": 0.5934065934065934,
+          "Phosphate": 0.6153846153846154,
+          "Cortisol": 0.5604395604395604,
+          "Angiotensin I": 0.5934065934065934,
+          "Aldosterone": 0.5604395604395604,
+          "ACTH": 0.5824175824175825,
+          "Insulin": 0.6043956043956044,
+          "HGH": 0.6043956043956044,
+          "PTH": 0.5934065934065934
+        },
+        "common_orders": {
+          "trials": 2000,
+          "mean": 0.5012285714285714,
+          "central_95": [
+            0.38095238095238093,
+            0.6190476190476191
+          ],
+          "at_least_as_high": 150
+        }
+      },
+      "autonomous": {
+        "log2": {
+          "valid": 105,
+          "excluded": 0,
+          "correct": 50,
+          "wrong": 55,
+          "ties": 0,
+          "accuracy": 0.47619047619047616
+        },
+        "raw": {
+          "valid": 105,
+          "excluded": 0,
+          "correct": 45,
+          "wrong": 60,
+          "ties": 0,
+          "accuracy": 0.4285714285714286
+        },
+        "omit_one": {
+          "Sodium": 0.46153846153846156,
+          "Potassium": 0.46153846153846156,
+          "Chloride": 0.46153846153846156,
+          "Creatinine": 0.4945054945054945,
+          "Glucose": 0.4945054945054945,
+          "Osmolality": 0.4725274725274725,
+          "Calcium": 0.4835164835164835,
+          "Phosphate": 0.5164835164835165,
+          "Cortisol": 0.46153846153846156,
+          "Angiotensin I": 0.45054945054945056,
+          "Aldosterone": 0.46153846153846156,
+          "ACTH": 0.5164835164835165,
+          "Insulin": 0.46153846153846156,
+          "HGH": 0.46153846153846156,
+          "PTH": 0.4835164835164835
+        },
+        "common_orders": {
+          "trials": 2000,
+          "mean": 0.4985952380952381,
+          "central_95": [
+            0.3904761904761905,
+            0.6095238095238096
+          ],
+          "at_least_as_high": 1385
+        }
+      }
+    },
+    "1989": {
+      "independent": {
+        "log2": {
+          "valid": 91,
+          "excluded": 0,
+          "correct": 53,
+          "wrong": 38,
+          "ties": 0,
+          "accuracy": 0.5824175824175825
+        },
+        "raw": {
+          "valid": 91,
+          "excluded": 0,
+          "correct": 49,
+          "wrong": 42,
+          "ties": 0,
+          "accuracy": 0.5384615384615384
+        },
+        "omit_one": {
+          "Sodium": 0.5641025641025641,
+          "Potassium": 0.6025641025641025,
+          "Chloride": 0.5641025641025641,
+          "Creatinine": 0.6025641025641025,
+          "Glucose": 0.5384615384615384,
+          "Osmolality": 0.5641025641025641,
+          "Calcium": 0.5769230769230769,
+          "Phosphate": 0.6153846153846154,
+          "Cortisol": 0.5641025641025641,
+          "Angiotensin I": 0.6282051282051282,
+          "Aldosterone": 0.5769230769230769,
+          "Insulin": 0.5769230769230769,
+          "HGH": 0.5641025641025641,
+          "PTH": 0.6153846153846154
+        },
+        "common_orders": {
+          "trials": 2000,
+          "mean": 0.49947802197802194,
+          "central_95": [
+            0.3516483516483516,
+            0.6483516483516484
+          ],
+          "at_least_as_high": 362
+        }
+      },
+      "autonomous": {
+        "log2": {
+          "valid": 91,
+          "excluded": 0,
+          "correct": 46,
+          "wrong": 45,
+          "ties": 0,
+          "accuracy": 0.5054945054945055
+        },
+        "raw": {
+          "valid": 91,
+          "excluded": 0,
+          "correct": 48,
+          "wrong": 43,
+          "ties": 0,
+          "accuracy": 0.5274725274725275
+        },
+        "omit_one": {
+          "Sodium": 0.5128205128205128,
+          "Potassium": 0.5128205128205128,
+          "Chloride": 0.47435897435897434,
+          "Creatinine": 0.48717948717948717,
+          "Glucose": 0.5,
+          "Osmolality": 0.5256410256410257,
+          "Calcium": 0.48717948717948717,
+          "Phosphate": 0.5128205128205128,
+          "Cortisol": 0.5384615384615384,
+          "Angiotensin I": 0.5384615384615384,
+          "Aldosterone": 0.47435897435897434,
+          "Insulin": 0.5128205128205128,
+          "HGH": 0.5,
+          "PTH": 0.5
+        },
+        "common_orders": {
+          "trials": 2000,
+          "mean": 0.49952197802197806,
+          "central_95": [
+            0.3846153846153846,
+            0.6153846153846154
+          ],
+          "at_least_as_high": 1003
+        }
+      }
+    },
+    "1974": {
+      "independent": {
+        "log2": {
+          "valid": 91,
+          "excluded": 0,
+          "correct": 51,
+          "wrong": 40,
+          "ties": 0,
+          "accuracy": 0.5604395604395604
+        },
+        "raw": {
+          "valid": 91,
+          "excluded": 0,
+          "correct": 50,
+          "wrong": 41,
+          "ties": 0,
+          "accuracy": 0.5494505494505495
+        },
+        "omit_one": {
+          "Sodium": 0.5384615384615384,
+          "Potassium": 0.5769230769230769,
+          "Chloride": 0.5512820512820513,
+          "Creatinine": 0.5641025641025641,
+          "Glucose": 0.5128205128205128,
+          "Osmolality": 0.5384615384615384,
+          "Calcium": 0.5512820512820513,
+          "Phosphate": 0.5769230769230769,
+          "Cortisol": 0.5512820512820513,
+          "Angiotensin I": 0.6153846153846154,
+          "Aldosterone": 0.5512820512820513,
+          "ACTH": 0.5769230769230769,
+          "HGH": 0.5512820512820513,
+          "PTH": 0.5897435897435898
+        },
+        "common_orders": {
+          "trials": 2000,
+          "mean": 0.5002225274725275,
+          "central_95": [
+            0.34065934065934067,
+            0.6483516483516484
+          ],
+          "at_least_as_high": 559
+        }
+      },
+      "autonomous": {
+        "log2": {
+          "valid": 91,
+          "excluded": 0,
+          "correct": 43,
+          "wrong": 48,
+          "ties": 0,
+          "accuracy": 0.4725274725274725
+        },
+        "raw": {
+          "valid": 91,
+          "excluded": 0,
+          "correct": 44,
+          "wrong": 47,
+          "ties": 0,
+          "accuracy": 0.4835164835164835
+        },
+        "omit_one": {
+          "Sodium": 0.46153846153846156,
+          "Potassium": 0.47435897435897434,
+          "Chloride": 0.4358974358974359,
+          "Creatinine": 0.46153846153846156,
+          "Glucose": 0.46153846153846156,
+          "Osmolality": 0.5,
+          "Calcium": 0.46153846153846156,
+          "Phosphate": 0.47435897435897434,
+          "Cortisol": 0.5128205128205128,
+          "Angiotensin I": 0.5,
+          "Aldosterone": 0.4358974358974359,
+          "ACTH": 0.5128205128205128,
+          "HGH": 0.46153846153846156,
+          "PTH": 0.46153846153846156
+        },
+        "common_orders": {
+          "trials": 2000,
+          "mean": 0.4995302197802198,
+          "central_95": [
+            0.37362637362637363,
+            0.6153846153846154
+          ],
+          "at_least_as_high": 1428
+        }
+      }
+    }
+  }
+}
