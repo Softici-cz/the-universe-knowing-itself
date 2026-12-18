@@ -1,0 +1,182 @@
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[margin=22mm,top=23mm,bottom=23mm,headheight=15pt,headsep=13pt,footskip=25pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype,fancyhdr,xcolor}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdfauthor={The Universe Knowing Itself contributors},pdftitle={Quadratic waiting time for a fixed finite-state test of a slowly switching binary chain}]{hyperref}
+\definecolor{ink}{HTML}{153348}
+\definecolor{teal}{HTML}{006961}
+\definecolor{shade}{HTML}{EBF5F3}
+\definecolor{muted}{HTML}{476173}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.7pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{3pt}
+\setlength{\emergencystretch}{1.2em}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\TV}{\operatorname{TV}}
+\newcommand{\parthead}[1]{\par\addvspace{5pt}{\large\sffamily\bfseries\color{teal}#1\par}\nobreak}
+\newcommand{\pagehead}[1]{{\sffamily\bfseries\color{ink}\fontsize{20}{22}\selectfont #1\par}\vspace{3pt}}
+\newcommand{\boxnote}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{shade}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\par\endgroup}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{teal}RESEARCH NOTE 26 \enspace / \enspace PREPRINT V1}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}18 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}The Universe Knowing Itself\enspace / \enspace Statistical inference with limited memory}
+\fancyfoot[R]{\small\sffamily\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\hypersetup{pdfsubject={Finite-state sequential testing, stationary two-state Markov chains}}
+\begin{document}
+\pagehead{Quadratic waiting time for a fixed finite-state\\test of a slowly switching binary chain}
+
+{\sffamily\color{muted}\textbf{The Universe Knowing Itself contributors}\hfill Research Note 26}
+
+\textbf{Abstract.} How much longer must an observer watch a signal when the signal repeats itself? We study a two-state Markov chain whose sign is refreshed with probability $q$ per observation. The task is to distinguish three stationary biases with error at most $5\%$ in each class. As $q$ tends to zero, every fixed finite-state test needs at least quadratic time in $1/q$. We prove this by coupling the states reached after entire runs of identical signs. A deterministic test attains this order by classifying each run as a singleton or longer and counting votes. With an unbounded counter or a calibrated sampling probability, the optimal order drops to linear.
+
+\parthead{Model and theorem}
+A binary source keeps its last sign with probability $1-q$ and otherwise draws a fresh sign with plus probability $p$. The refresh flag is hidden. In the order $-,+$, its stationary law and transition matrix are
+\[
+  \pi_p=(1-p,p),\qquad P_{p,q}=(1-q)I+q\mathbf 1\pi_p,\qquad
+  p\in\{1/4,1/2,3/4\},\quad 0<q\le 1 .
+\]
+Start in stationarity. Observe every sign $X_t$. A controller starts independently of the source and has finitely many states, including three absorbing verdicts. On reading sign $x$ it updates by a fixed stochastic matrix $T_x$, using only its current state, the sign and fresh independent randomness. Its initial law and both matrices are independent of $p,q$ and time. It has no external clock. It must stop almost surely at $\tau\ge1$ with verdict $Y$ and satisfy $\PP_{p,q}(Y\ne p)\le 0.05$ for every $p,q$.
+
+\boxnote{\textbf{Theorem.} For each such controller $M$ there are $c_M,q_M>0$ such that
+$\E_{p,q}\tau\ge c_M q^{-2}$ for all three classes and $0<q<q_M$. A single deterministic finite controller attains $O(q^{-2})$ in all three. The exponent is sharp. The constant need not be uniform over controllers.}
+
+\parthead{Why knowing the scale matters}
+The lag-$k$ correlation of the signs is $(1-q)^k$, since a single refresh makes the new sign independent of the starting sign. Thus the correlation time $\tau_c=-1/\log(1-q)$ for $0<q<1$ satisfies $\tau_c\sim 1/q$. The table gives the best achievable order of the mean number of raw observations as $q\downarrow0$.
+
+\begin{center}
+\small
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+Observer & Information supplied & Order\\
+\midrule
+One fixed finite controller & Signs alone & $\Theta(\tau_c^2)$\\
+Fixed state count, adjustable sampling coin & Signs and $q$ & $\Theta(\tau_c)$\\
+Unbounded counter & Signs alone & $\Theta(\tau_c)$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+The quantifiers matter. In the first row one controller must work on the whole interval $0<q\le1$. In the second row a different coin probability is allowed for each $q$. A constant in the first lower bound may depend on every entry of the controller matrices.
+
+\textbf{Interpretation.} The chain satisfies detailed balance. Reversing the order of the signs alone leaves its law unchanged. For an odd observable such as a signed displacement, reversing the sequence and flipping every sign interchanges $p$ and $1-p$. Only with that convention does the test distinguish opposite orientations of a current.
+\newpage
+\pagehead{Why a long run conveys little to a fixed test}
+\parthead{1\quad Lower bound by coupling complete runs}
+Fix adjacent classes $p,p'$ at the same $q$, so $\Delta=|p-p'|=1/4$. Given its sign $x$, a run has geometric length on $\{1,2,\ldots\}$ with switch probability $r=qp$ from minus and $r=q(1-p)$ from plus. This includes the first observed run. Keep verdicts absorbing through the end of each run. Its controller kernel is
+\[
+ K_x(r)=\sum_{\ell\ge1}r(1-r)^{\ell-1}T_x^\ell=rT_x[I-(1-r)T_x]^{-1}.
+\]
+Each entry is a bounded rational function of $r$ on $(0,1)$, so any singularity at zero is removable and the derivative is bounded near zero. There are finitely many entries. Thus for either sign the run kernels under $p,p'$ differ in row total variation by at most $C_Mq$ for some $C_M>0$ and all sufficiently small $q$.
+
+Start both controllers in the same randomly drawn state. Maximally couple the first signs, which disagree with probability $\Delta$. On agreement the run signs alternate together. While the states still agree and are live, maximally couple the next run's end states. They disagree with probability at most $C_Mq$. Draw the lengths and internal trajectories conditionally on the respective end states. This preserves both marginal laws even though run lengths may differ.
+
+Let $R$ count runs through the stopping run under $p$. Reaching run $j$ together while live implies $R\ge j$. If no discrepancy occurs, the verdicts agree. Summing the probabilities of a first discrepancy and using $\sum_{j\ge1}\PP_{p,q}(R\ge j)=\E_{p,q}R$ gives
+\[
+ 0.90\le\TV(\mathcal L_{p,q}(Y),\mathcal L_{p',q}(Y))
+ \le \Delta + C_M q\,\E_{p,q}R
+ \le \Delta + C_M q(1+q\,\E_{p,q}\tau).
+\]
+The lower bound on total variation follows by testing the event $Y=p$, whose two probabilities are at least $0.95$ and at most $0.05$, respectively. For the last inequality use
+\[
+ R=1+\sum_{t\ge1}\mathbf 1_{\{\tau>t\}}\mathbf 1_{\{X_{t+1}\ne X_t\}}.
+\]
+In the original process $\{\tau>t\}$ is known after $t$ observations, and conditional on that history the switch probability is at most $q$. Taking expectations proves the inequality without synchronising raw time.
+
+Hence $\E_{p,q}\tau\ge 0.65/(C_Mq^2)-1/q$. Each class has a neighbour, so the bound holds separately for each. Any fixed error below $3/8$ would leave a positive gap in this proof.
+
+\parthead{2\quad The linear benchmark for arbitrary memory}
+Even with unlimited memory and known $q$, couple the same two classes using shared refresh flags, maximally coupled fresh signs and identical test randomness. Disagreement has probability $\Delta$ initially and at most $q\Delta$ at each further step while the tests agree and continue. Thus
+\[
+ 0.90\le\Delta\,[1+q(\E_{p,q}\tau-1)],\qquad \E_{p,q}\tau\ge 1+2.6/q .
+\]
+For known $q$, retain each sign independently with probability $s=q/8192$. Apply the thresholds of Section 3 directly to the first 64 retained signs. The first is stationary. Averaging persistence over a geometric gap, each later sign copies its predecessor with probability $\rho=s(1-q)/[q+s(1-q)]\le1/8192$ and otherwise uses a fresh draw. Coupling to 64 independent draws gives success at least $0.96723424-63/8192>0.95$ by Section 3. The mean is $64/s$ observations. The state count stays fixed, but the sampling coin depends on $q$.
+\newpage
+\pagehead{A deterministic test that attains the bound}
+
+\parthead{3\quad Classify each run by a single bit}
+Pair the observed runs in order, starting with the first. Given either starting sign, the plus and minus lengths in each pair are independent geometric variables with parameters $a$ and $b$ respectively. Set
+\[
+  a=q(1-p),\qquad b=qp,\qquad d=p(1-p).
+\]
+By the strong Markov property, the pairs indexed by sign are independent and identically distributed. Only the order within each pair depends on the first sign.
+
+\boxnote{\textbf{Voting rule.} For each run remember only whether its length is one. If exactly one run in a pair has length one, vote for the sign of the longer run. Otherwise skip that pair. Stop after 64 votes. With $k$ plus votes, report $1/4$ if $k\le23$, $1/2$ if $24\le k\le40$, and $3/4$ if $k\ge41$.}
+
+The switch ending a pair starts the next. Store the sign, the first run's status (pending, short or long), one length flag and two bounded counts (votes, plus votes). This finite test needs no clock or randomness.
+
+The probabilities of a plus and a minus vote are $(1-a)b$ and $a(1-b)$. Thus the chance $w$ of casting a vote and the chance $\theta$ that a cast vote is positive satisfy
+\[
+ w=a+b-2ab=q(1-2qd),\qquad
+ \theta=\frac{(1-a)b}{w},\qquad
+ \theta-p=\frac{qd(2p-1)}{1-2qd}.
+\]
+Thus $\theta=1/2$ at neutrality, $\theta\le1/4$ in the low class and $\theta\ge3/4$ in the high class. The accepted votes are independent and $w>0$. With $B_u\sim\mathrm{Binomial}(64,u)$ the worst class probabilities are bounded below by the following exact binomial sums, shown to eight places.
+\[
+ \PP(B_{1/4}\le23)=\PP(B_{3/4}\ge41)=0.98193957\ldots,\qquad
+ \PP(24\le B_{1/2}\le40)=0.96723424\ldots .
+\]
+Monotonicity of the binomial tails proves the guarantee for every $q$.
+
+\parthead{4\quad Count all observations, including skipped pairs}
+A pair has mean length $1/a+1/b=1/(qd)$. We need $64/w$ pairs on average. Reaching a given pair depends only on earlier pairs, so its mean length still applies despite dependence between its length and vote. One extra sign reveals the final switch. Thus
+\[
+ \boxed{\displaystyle \E_{p,q}\tau_{\mathrm{fixed}}=1+\frac{64}{q^2d(1-2qd)}.}
+\]
+Thus $q^2\E\tau_{\mathrm{fixed}}$ tends to $256$ in the middle class and $1024/3$ in the other two. This proves the matching order. The constants need not be optimal.
+
+\parthead{5\quad What changes with an unbounded counter?}
+Compare the full lengths in each pair and vote for the longer one unless they tie. Summing over the common prefix gives the factor $\sum_{j\ge0}[(1-a)(1-b)]^j=1/(q-ab)$. The plus and minus probabilities are now $(1-a)b/(q-ab)$ and $a(1-b)/(q-ab)$. The vote law given acceptance is unchanged. More pairs now vote, giving
+\[
+ \E_{p,q}\tau_{\mathrm{counter}}
+ =1+(q-ab)(\E_{p,q}\tau_{\mathrm{fixed}}-1)
+ =1+\frac{64(1-qd)}{qd(1-2qd)}.
+\]
+Even with $q$ unknown, an unbounded counter reduces the order to $q^{-1}$.
+\newpage
+\pagehead{Verification and related work}
+\parthead{6\quad Exact arithmetic check}
+The companion script \texttt{check\_quadratic.py} solves a 12-state linear system in exact fractions for the single-vote probability and mean duration of the fixed test. Each transition consumes one raw sign. The state records the sign, the first-run status and whether the current run is still a singleton. The grid consists of $j/20$ for $j=1,\ldots,20$ and $10^{-2},\ldots,10^{-6}$. All 150 combinations of $q$, class and starting sign agree with the formulas.
+
+Run the script with Python 3.8 or later and assertions enabled. It uses only the standard library. The table shows $p=3/4$. The last two columns converge to the same constant under different rescalings.
+
+\begin{center}
+\small
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+$q$ & Correct probability & $q^2\E\tau_{\mathrm{fixed}}$ & $q\E\tau_{\mathrm{counter}}$\\
+\midrule
+$10^{-1}$ & 0.98887272 & 354.6420 & 348.0827\\
+$10^{-2}$ & 0.98273399 & 342.6183 & 341.9857\\
+$10^{-3}$ & 0.98202005 & 341.4614 & 341.3984\\
+$10^{-6}$ & 0.98193965 & 341.3335 & 341.3334\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+The calculation checks the explicit construction. The lower bound for arbitrary fixed controllers follows from the coupling in Section 1.
+
+\parthead{Relation to earlier work}
+Koplowitz [1] considers dependent samples with time-varying memory rules. Lov\'asz and Winkler [2, p.~9] give a two-state example of exact stationary sampling with increasing step ranges. Our deterministic test uses the same fixed run classification at every step and allows a small decision error. Its retained votes generally have bias $\theta\ne p$.
+
+Berg, Ordentlich and Shayevitz [3] review statistical inference with limited memory. Sethi et al.\ [4] analyse sequential Markov tests in the limit of vanishing error. Here the error tolerance stays fixed while switching becomes rare. We make no claim of historical priority.
+
+\parthead{References}
+\begingroup\small
+\newcommand{\entry}[2]{\par\hangindent=1.65em\hangafter=1\noindent\makebox[1.65em][l]{[#1]}#2}
+\entry{1}{J. Koplowitz (1979). \href{https://dblp.org/rec/journals/tit/Koplowitz79}{Finite memory hypothesis testing with dependent samples}. \emph{IEEE Transactions on Information Theory} \textbf{25}(2), 210--213.}
+\entry{2}{L. Lov\'asz and P. Winkler (1995). \href{https://doi.org/10.37236/1209}{Exact mixing in an unknown Markov chain}. \emph{The Electronic Journal of Combinatorics} \textbf{2}(1), R15.}
+\entry{3}{T. Berg, O. Ordentlich and O. Shayevitz (2024). \href{https://doi.org/10.1109/JSAIT.2024.3481296}{Statistical inference with limited memory: A survey}. \emph{IEEE Journal on Selected Areas in Information Theory} \textbf{5}, 623--644.}
+\entry{4}{A. Sethi, K. S. Sagar, S. Agrawal, D. Basu and P. N. Karthik (2026). \href{https://proceedings.mlr.press/v306/sethi26a.html}{Asymptotically optimal sequential testing with Markovian data}. \emph{Proceedings of the 43rd International Conference on Machine Learning}, PMLR \textbf{306}, 109294--109330.}
+\endgroup
+
+\bigskip
+\boxnote{\small\textbf{Preprint v1.} Published on 18 December 2026 by The Universe Knowing Itself contributors. This work was developed with AI assistance and has not undergone peer review.\\[4pt]
+\href{https://github.com/Softici-cz/the-universe-knowing-itself/tree/main/research/quadratic-waiting}{Article, source and verification files}\enspace $\cdot$ \enspace
+\href{https://creativecommons.org/licenses/by-sa/4.0/}{CC BY-SA 4.0}}
+\end{document}

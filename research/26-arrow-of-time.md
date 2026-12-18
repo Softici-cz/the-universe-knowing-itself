@@ -22,6 +22,8 @@ How much memory must the observer carry between observations? In a [separate hea
 
 For the film we also find the shortest observation time. Even an observer that redesigns its question after every answer needs **ten steps** to reach 95% accuracy.
 
+What if a signal keeps repeating? The [companion preprint](quadratic-waiting/) studies a stationary binary chain with an unknown probability of refreshing its sign. For the three biases $1/4$, $1/2$ and $3/4$, one fixed finite-state test can attain 95% reliability per class in mean time proportional to the **square of the correlation time**. The [proof](quadratic-waiting/quadratic-waiting.pdf) shows why no such test improves the exponent and how knowing the refresh probability or using an unbounded counter brings the order down to linear. Reversing this chain alone preserves its law. Interpreting opposite biases as opposite currents also requires reversing the signs.
+
 The first experiment infers a change in the entropy of two gases. The second classifies the orientation of a reversible operation. The third compares probability laws for a movie and its reversal. Confusing these tasks would make the conclusion much stronger than the evidence.
 
 ## 1. Can a thermometer that only compares reveal an arrow?
