@@ -2,6 +2,21 @@
 
 Run from the repository root. Earlier rounds use Python 3.10 or later unless otherwise indicated. For round 13 use Python 3.12 with the versions below. Round 13 prints results to the terminal. Check the instructions for earlier rounds before regenerating files. Earlier checks have saved examples below. The curve, ordered-event and missing-bit checks use only the standard library.
 
+## Block order and hyperbolic volume
+
+[Research note 27](../research/27-block-order.md) · [Reproduction guide](issue-17-entropy-volume/density/) · [English PDF](../research/block-order-en.pdf) · [České PDF](../research/block-order-cs.pdf)
+
+The quick checks use the Python 3.12 standard library. The first two words below have the same counts and number of switches. Their certified density intervals are disjoint.
+
+```sh
+cd experiments/issue-17-entropy-volume/density
+make quick
+python3 predict.py 11221122
+python3 predict.py 11211222
+```
+
+See the guide for the full check over all 28-block windows and the two numerical extrapolations.
+
 ## Round 13
 
 [Research note 26](../research/26-arrow-of-time.md) · [Expansion and BAO](../research/arrow-of-time-cosmology.md) · [Physical scope and experimental rates](../research/arrow-of-time-physics.md) · [Memory and the second law](../research/arrow-of-time-memory.md) · [Download One Bit and the Arrow of Time](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/round-13/arrow-of-time.html) · [HTML source](round-13/arrow-of-time.html)

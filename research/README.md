@@ -43,6 +43,7 @@ The [two ages in a flat cosmological model](05-does-humanity-already-have-enough
 | [24 · What Can a World Learn from Its Descendants?](24-learning-from-descendants.md) | What can a creator learn from a source it cannot trust? | Controlled comparisons, verification costs and observational equivalence |
 | [25 · When Randomness Depends on the Observer](25-when-randomness-depends-on-the-observer.md) | How can a normal number yield a million correct predictions from 28 digits? | Proofs, six experiments and an offline predictor |
 | [26 · Can an Observer Discover the Arrow of Time with One Bit?](26-arrow-of-time.md) | Which part of the evidence for an arrow survives a one-bit record? | Entropy identity, exact decision tests, simulations and a [cosmological check](arrow-of-time-cosmology.md) |
+| [27 · Block Order and Hyperbolic Volume](27-block-order.md) | What can counts, switches and volume tell us about the source? | Sharp inequalities, a unique minimum and [reproducible checks](../experiments/issue-17-entropy-volume/density/) · [PDF](block-order-en.pdf) · [Česky](block-order-cs.pdf) |
 
 ## Reading the evidence
 
