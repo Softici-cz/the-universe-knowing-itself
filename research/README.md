@@ -1,6 +1,6 @@
 # Research notes
 
-*The Universe Knowing Itself · 16 December 2026*
+*The Universe Knowing Itself · 18 December 2026*
 
 What could we learn by asking a different question of the same observations?
 
@@ -51,5 +51,7 @@ The first four notes concern mathematical models. Their conclusions depend on wh
 [Note 25](25-when-randomness-depends-on-the-observer.md) compares fixed and growing memory for predicting digits of a normal number. The [six experiments](../experiments/normal-digits/README.md) test where the prediction rule succeeds and where it fails.
 
 [Note 26](26-arrow-of-time.md) separates the direction of heat flow, the sign of a reversible operation and the direction of a recorded film. Its [companion calculation](arrow-of-time-cosmology.md) tests expansion histories against the 13 measurements from note 05. The [interactive experiment](../experiments/README.md#round-13) uses synthetic data. No result here establishes a new law of physics.
+
+The [mathematical preprint accompanying note 26](quadratic-waiting/) asks how long a fixed finite-state test must watch a slowly switching binary signal. It proves a quadratic waiting time in the correlation time, gives a matching test and explains when linear time suffices. [PDF](quadratic-waiting/quadratic-waiting.pdf) · [Exact calculation](../experiments/round-13/check_quadratic.py)
 
 [Try the experiments](../experiments/README.md) · [Opening essay](../README.md) · [Credit and reuse](../README.md#credit-and-reuse)

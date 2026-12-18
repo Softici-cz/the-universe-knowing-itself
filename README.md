@@ -1,6 +1,6 @@
 # The Universe Knowing Itself
 
-*An open research journal on mathematics, observation and intelligence · 16 December 2026*
+*An open research journal on mathematics, observation and intelligence · 18 December 2026*
 
 > What if humanity already has the information needed to discover a fundamental law of nature, but has yet to build an intelligence capable of putting it together?
 
@@ -80,6 +80,7 @@ $$
 | [Can a normal decimal be predicted?](research/25-when-randomness-depends-on-the-observer.md) | Every fixed suffix rule scores 10% in the limit. A growing window gives 34 errors on the first million digits of $X_{3,7}$ and approaches 100% accuracy. |
 | [Can a descendant help its creator?](research/24-learning-from-descendants.md) | In the nine-place model a useful hint cuts the verifier's mean cost from **5.35 to 3.89** readings. Even a bad hint can be checked. The sender's work is additional. |
 | [Can one bit reveal the direction of a film?](research/26-arrow-of-time.md) | On a three-site ring, watching one site gives **50%** accuracy. Watching the sites in turn gives **96.08%** after twelve steps. Both observers save one bit per frame. |
+| [How long must an observer watch a repeating signal?](research/quadratic-waiting/) | In a slowly switching binary chain, the best waiting time for one fixed finite-state test grows as the **square of the correlation time**. Knowing the refresh rate reduces the order to linear. [Read the proof (PDF)](research/quadratic-waiting/quadratic-waiting.pdf) |
 
 **[Can a world identify its creator?](research/24-learning-from-descendants.md#could-a-response-identify-the-creator)** If two mechanisms give the same conditional responses to every available action, even a learner that adapts its questions cannot distinguish them. A new intervention can change the answer.
 
