@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="578" viewBox="0 0 1180 578" role="img" aria-labelledby="title description">
+<title id="title">Two limits on the arrow of time</title>
+<desc id="description">More samples can identify time direction with a fixed role bit in driven rings. In the worst case the fraction of advantage retained by a small calibration message falls like the inverse square root of the number of assignments.</desc>
+<rect width="1180" height="578" fill="#ffffff"/>
+<text x="32.00" y="38.00" font-family="DejaVu Sans,sans-serif" fill="#142e40" font-size="23" font-weight="700" text-anchor="start">A   More time with one role bit</text>
+<text x="621.00" y="38.00" font-family="DejaVu Sans,sans-serif" fill="#142e40" font-size="23" font-weight="700" text-anchor="start">B   The worst case for a fixed budget</text>
+<text x="32.00" y="74.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="17" font-weight="400" text-anchor="start">Playback accuracy when one ring has a drive</text>
+<text x="621.00" y="74.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="17" font-weight="400" text-anchor="start">Fraction of the labeled advantage that can be retained</text>
+<line x1="590.00" y1="21.00" x2="590.00" y2="552.00" stroke="#d9e3ea" stroke-width="1.0"/>
+<line x1="87.00" y1="410.00" x2="539.00" y2="410.00" stroke="#425d6c" stroke-width="1.0"/>
+<text x="75.00" y="415.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">50%</text>
+<text x="87.00" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<line x1="87.00" y1="359.00" x2="539.00" y2="359.00" stroke="#d9e3ea" stroke-width="1.0"/>
+<text x="75.00" y="364.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">60%</text>
+<text x="177.40" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">20</text>
+<line x1="87.00" y1="308.00" x2="539.00" y2="308.00" stroke="#d9e3ea" stroke-width="1.0"/>
+<text x="75.00" y="313.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">70%</text>
+<text x="267.80" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">40</text>
+<line x1="87.00" y1="257.00" x2="539.00" y2="257.00" stroke="#d9e3ea" stroke-width="1.0"/>
+<text x="75.00" y="262.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">80%</text>
+<text x="358.20" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">60</text>
+<line x1="87.00" y1="206.00" x2="539.00" y2="206.00" stroke="#d9e3ea" stroke-width="1.0"/>
+<text x="75.00" y="211.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">90%</text>
+<text x="448.60" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">80</text>
+<line x1="87.00" y1="155.00" x2="539.00" y2="155.00" stroke="#d9e3ea" stroke-width="1.0"/>
+<text x="75.00" y="160.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">100%</text>
+<text x="539.00" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">100</text>
+<line x1="678.00" y1="410.00" x2="1130.00" y2="410.00" stroke="#425d6c" stroke-width="1.0"/>
+<text x="666.00" y="415.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">0%</text>
+<text x="678.00" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">16</text>
+<line x1="678.00" y1="367.50" x2="1130.00" y2="367.50" stroke="#d9e3ea" stroke-width="1.0"/>
+<text x="666.00" y="372.50" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">10%</text>
+<text x="753.33" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">32</text>
+<line x1="678.00" y1="325.00" x2="1130.00" y2="325.00" stroke="#d9e3ea" stroke-width="1.0"/>
+<text x="666.00" y="330.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">20%</text>
+<text x="828.67" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">64</text>
+<line x1="678.00" y1="282.50" x2="1130.00" y2="282.50" stroke="#d9e3ea" stroke-width="1.0"/>
+<text x="666.00" y="287.50" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">30%</text>
+<text x="904.00" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">128</text>
+<line x1="678.00" y1="240.00" x2="1130.00" y2="240.00" stroke="#d9e3ea" stroke-width="1.0"/>
+<text x="666.00" y="245.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">40%</text>
+<text x="979.33" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">256</text>
+<line x1="678.00" y1="197.50" x2="1130.00" y2="197.50" stroke="#d9e3ea" stroke-width="1.0"/>
+<text x="666.00" y="202.50" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">50%</text>
+<text x="1054.67" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">512</text>
+<line x1="678.00" y1="155.00" x2="1130.00" y2="155.00" stroke="#d9e3ea" stroke-width="1.0"/>
+<text x="666.00" y="160.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="end">60%</text>
+<text x="1130.00" y="437.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="15" font-weight="400" text-anchor="middle">1024</text>
+<line x1="48.00" y1="109.00" x2="75.00" y2="109.00" stroke="#007570" stroke-width="3.0"/>
+<text x="84.00" y="114.00" font-family="DejaVu Sans,sans-serif" fill="#007570" font-size="15" font-weight="700" text-anchor="start">4 rings</text>
+<polyline points="123.16,266.76 159.32,217.84 231.64,175.32 376.28,157.11 520.92,155.17" fill="none" stroke="#007570" stroke-width="3.0" stroke-linejoin="round"/>
+<circle cx="123.16" cy="266.76" r="4.3" stroke="#007570" stroke-width="2.4" fill="white"><title>4 rings, 8 steps, 78.09%</title></circle>
+<circle cx="159.32" cy="217.84" r="4.3" stroke="#007570" stroke-width="2.4" fill="white"><title>4 rings, 16 steps, 87.68%</title></circle>
+<circle cx="231.64" cy="175.32" r="4.3" stroke="#007570" stroke-width="2.4" fill="white"><title>4 rings, 32 steps, 96.02%</title></circle>
+<circle cx="376.28" cy="157.11" r="4.3" stroke="#007570" stroke-width="2.4" fill="white"><title>4 rings, 64 steps, 99.59%</title></circle>
+<circle cx="520.92" cy="155.17" r="4.3" stroke="#007570" stroke-width="2.4" fill="white"><title>4 rings, 96 steps, 99.97%</title></circle>
+<line x1="208.00" y1="109.00" x2="235.00" y2="109.00" stroke="#2357b7" stroke-width="3.0"/>
+<text x="244.00" y="114.00" font-family="DejaVu Sans,sans-serif" fill="#2357b7" font-size="15" font-weight="700" text-anchor="start">64 rings</text>
+<polyline points="123.16,366.57 159.32,325.84 231.64,248.56 376.28,173.74 520.92,157.65" fill="none" stroke="#2357b7" stroke-width="3.0" stroke-linejoin="round"/>
+<circle cx="123.16" cy="366.57" r="4.3" stroke="#2357b7" stroke-width="2.4" fill="white"><title>64 rings, 8 steps, 58.52%</title></circle>
+<circle cx="159.32" cy="325.84" r="4.3" stroke="#2357b7" stroke-width="2.4" fill="white"><title>64 rings, 16 steps, 66.50%</title></circle>
+<circle cx="231.64" cy="248.56" r="4.3" stroke="#2357b7" stroke-width="2.4" fill="white"><title>64 rings, 32 steps, 81.65%</title></circle>
+<circle cx="376.28" cy="173.74" r="4.3" stroke="#2357b7" stroke-width="2.4" fill="white"><title>64 rings, 64 steps, 96.32%</title></circle>
+<circle cx="520.92" cy="157.65" r="4.3" stroke="#2357b7" stroke-width="2.4" fill="white"><title>64 rings, 96 steps, 99.48%</title></circle>
+<line x1="368.00" y1="109.00" x2="395.00" y2="109.00" stroke="#b94720" stroke-width="3.0"/>
+<text x="404.00" y="114.00" font-family="DejaVu Sans,sans-serif" fill="#b94720" font-size="15" font-weight="700" text-anchor="start">4,096 rings</text>
+<polyline points="123.16,404.54 159.32,396.99 231.64,360.93 376.28,249.26 520.92,183.23" fill="none" stroke="#b94720" stroke-width="3.0" stroke-linejoin="round"/>
+<circle cx="123.16" cy="404.54" r="4.3" stroke="#b94720" stroke-width="2.4" fill="white"><title>4096 rings, 8 steps, 51.07%</title></circle>
+<circle cx="159.32" cy="396.99" r="4.3" stroke="#b94720" stroke-width="2.4" fill="white"><title>4096 rings, 16 steps, 52.55%</title></circle>
+<circle cx="231.64" cy="360.93" r="4.3" stroke="#b94720" stroke-width="2.4" fill="white"><title>4096 rings, 32 steps, 59.62%</title></circle>
+<circle cx="376.28" cy="249.26" r="4.3" stroke="#b94720" stroke-width="2.4" fill="white"><title>4096 rings, 64 steps, 81.52%</title></circle>
+<circle cx="520.92" cy="183.23" r="4.3" stroke="#b94720" stroke-width="2.4" fill="white"><title>4096 rings, 96 steps, 94.46%</title></circle>
+<line x1="655.00" y1="109.00" x2="682.00" y2="109.00" stroke="#b94720" stroke-width="3.0"/>
+<text x="691.00" y="114.00" font-family="DejaVu Sans,sans-serif" fill="#b94720" font-size="15" font-weight="700" text-anchor="start">1 bit</text>
+<polyline points="678.00,325.22 680.35,326.14 682.71,327.04 685.06,327.93 687.42,328.82 689.77,329.69 692.12,330.56 694.48,331.41 696.83,332.26 699.19,333.10 701.54,333.93 703.90,334.75 706.25,335.56 708.60,336.36 710.96,337.15 713.31,337.94 715.67,338.71 718.02,339.48 720.38,340.24 722.73,340.99 725.08,341.74 727.44,342.47 729.79,343.20 732.15,343.92 734.50,344.63 736.85,345.33 739.21,346.03 741.56,346.72 743.92,347.40 746.27,348.08 748.62,348.74 750.98,349.40 753.33,350.05 755.69,350.70 758.04,351.34 760.40,351.97 762.75,352.60 765.10,353.21 767.46,353.83 769.81,354.43 772.17,355.03 774.52,355.62 776.88,356.21 779.23,356.79 781.58,357.36 783.94,357.93 786.29,358.49 788.65,359.04 791.00,359.59 793.35,360.14 795.71,360.67 798.06,361.20 800.42,361.73 802.77,362.25 805.12,362.76 807.48,363.27 809.83,363.78 812.19,364.27 814.54,364.77 816.90,365.25 819.25,365.74 821.60,366.21 823.96,366.68 826.31,367.15 828.67,367.61 831.02,368.07 833.38,368.52 835.73,368.97 838.08,369.41 840.44,369.85 842.79,370.28 845.15,370.71 847.50,371.13 849.85,371.55 852.21,371.96 854.56,372.37 856.92,372.78 859.27,373.18 861.62,373.58 863.98,373.97 866.33,374.36 868.69,374.74 871.04,375.12 873.40,375.50 875.75,375.87 878.10,376.24 880.46,376.60 882.81,376.96 885.17,377.31 887.52,377.67 889.88,378.02 892.23,378.36 894.58,378.70 896.94,379.04 899.29,379.37 901.65,379.70 904.00,380.03 906.35,380.35 908.71,380.67 911.06,380.99 913.42,381.30 915.77,381.61 918.12,381.91 920.48,382.22 922.83,382.52 925.19,382.81 927.54,383.10 929.90,383.39 932.25,383.68 934.60,383.96 936.96,384.24 939.31,384.52 941.67,384.80 944.02,385.07 946.38,385.34 948.73,385.60 951.08,385.86 953.44,386.12 955.79,386.38 958.15,386.64 960.50,386.89 962.85,387.14 965.21,387.38 967.56,387.63 969.92,387.87 972.27,388.11 974.62,388.34 976.98,388.58 979.33,388.81 981.69,389.03 984.04,389.26 986.40,389.48 988.75,389.70 991.10,389.92 993.46,390.14 995.81,390.35 998.17,390.57 1000.52,390.77 1002.88,390.98 1005.23,391.19 1007.58,391.39 1009.94,391.59 1012.29,391.79 1014.65,391.98 1017.00,392.18 1019.35,392.37 1021.71,392.56 1024.06,392.75 1026.42,392.93 1028.77,393.12 1031.12,393.30 1033.48,393.48 1035.83,393.66 1038.19,393.83 1040.54,394.01 1042.90,394.18 1045.25,394.35 1047.60,394.52 1049.96,394.69 1052.31,394.85 1054.67,395.01 1057.02,395.18 1059.38,395.33 1061.73,395.49 1064.08,395.65 1066.44,395.80 1068.79,395.96 1071.15,396.11 1073.50,396.26 1075.85,396.41 1078.21,396.55 1080.56,396.70 1082.92,396.84 1085.27,396.98 1087.62,397.12 1089.98,397.26 1092.33,397.40 1094.69,397.53 1097.04,397.67 1099.40,397.80 1101.75,397.93 1104.10,398.06 1106.46,398.19 1108.81,398.32 1111.17,398.44 1113.52,398.57 1115.88,398.69 1118.23,398.81 1120.58,398.93 1122.94,399.05 1125.29,399.17 1127.65,399.29 1130.00,399.40" fill="none" stroke="#b94720" stroke-width="2.7" stroke-linejoin="round"/>
+<g><title>16 roles, 2 messages, 19.037% to 21.416%</title>
+<line x1="678.00" y1="329.09" x2="678.00" y2="318.98" stroke="#b94720" stroke-width="2"/>
+<line x1="674.00" y1="329.09" x2="682.00" y2="329.09" stroke="#b94720" stroke-width="2"/>
+<line x1="674.00" y1="318.98" x2="682.00" y2="318.98" stroke="#b94720" stroke-width="2"/>
+</g>
+<g><title>32 roles, 2 messages, 13.778% to 14.639%</title>
+<line x1="753.33" y1="351.44" x2="753.33" y2="347.78" stroke="#b94720" stroke-width="2"/>
+<line x1="749.33" y1="351.44" x2="757.33" y2="351.44" stroke="#b94720" stroke-width="2"/>
+<line x1="749.33" y1="347.78" x2="757.33" y2="347.78" stroke="#b94720" stroke-width="2"/>
+</g>
+<g><title>64 roles, 2 messages, 9.857% to 10.165%</title>
+<line x1="828.67" y1="368.11" x2="828.67" y2="366.80" stroke="#b94720" stroke-width="2"/>
+<line x1="824.67" y1="368.11" x2="832.67" y2="368.11" stroke="#b94720" stroke-width="2"/>
+<line x1="824.67" y1="366.80" x2="832.67" y2="366.80" stroke="#b94720" stroke-width="2"/>
+</g>
+<g><title>128 roles, 2 messages, 7.011% to 7.121%</title>
+<line x1="904.00" y1="380.20" x2="904.00" y2="379.74" stroke="#b94720" stroke-width="2"/>
+<line x1="900.00" y1="380.20" x2="908.00" y2="380.20" stroke="#b94720" stroke-width="2"/>
+<line x1="900.00" y1="379.74" x2="908.00" y2="379.74" stroke="#b94720" stroke-width="2"/>
+</g>
+<g><title>256 roles, 2 messages, 4.972% to 5.011%</title>
+<line x1="979.33" y1="388.87" x2="979.33" y2="388.70" stroke="#b94720" stroke-width="2"/>
+<line x1="975.33" y1="388.87" x2="983.33" y2="388.87" stroke="#b94720" stroke-width="2"/>
+<line x1="975.33" y1="388.70" x2="983.33" y2="388.70" stroke="#b94720" stroke-width="2"/>
+</g>
+<g><title>512 roles, 2 messages, 3.521% to 3.535%</title>
+<line x1="1054.67" y1="395.04" x2="1054.67" y2="394.98" stroke="#b94720" stroke-width="2"/>
+<line x1="1050.67" y1="395.04" x2="1058.67" y2="395.04" stroke="#b94720" stroke-width="2"/>
+<line x1="1050.67" y1="394.98" x2="1058.67" y2="394.98" stroke="#b94720" stroke-width="2"/>
+</g>
+<g><title>1024 roles, 2 messages, 2.492% to 2.496%</title>
+<line x1="1130.00" y1="399.41" x2="1130.00" y2="399.39" stroke="#b94720" stroke-width="2"/>
+<line x1="1126.00" y1="399.41" x2="1134.00" y2="399.41" stroke="#b94720" stroke-width="2"/>
+<line x1="1126.00" y1="399.39" x2="1134.00" y2="399.39" stroke="#b94720" stroke-width="2"/>
+</g>
+<line x1="812.00" y1="109.00" x2="839.00" y2="109.00" stroke="#2357b7" stroke-width="3.0"/>
+<text x="848.00" y="114.00" font-family="DejaVu Sans,sans-serif" fill="#2357b7" font-size="15" font-weight="700" text-anchor="start">2 bits</text>
+<polyline points="678.00,263.16 680.35,264.75 682.71,266.31 685.06,267.86 687.42,269.39 689.77,270.90 692.12,272.40 694.48,273.89 696.83,275.35 699.19,276.80 701.54,278.24 703.90,279.66 706.25,281.06 708.60,282.45 710.96,283.82 713.31,285.18 715.67,286.53 718.02,287.86 720.38,289.17 722.73,290.47 725.08,291.76 727.44,293.04 729.79,294.30 732.15,295.54 734.50,296.77 736.85,297.99 739.21,299.20 741.56,300.39 743.92,301.58 746.27,302.74 748.62,303.90 750.98,305.04 753.33,306.17 755.69,307.29 758.04,308.40 760.40,309.49 762.75,310.57 765.10,311.64 767.46,312.70 769.81,313.75 772.17,314.79 774.52,315.81 776.88,316.83 779.23,317.83 781.58,318.83 783.94,319.81 786.29,320.78 788.65,321.74 791.00,322.69 793.35,323.63 795.71,324.56 798.06,325.48 800.42,326.39 802.77,327.29 805.12,328.18 807.48,329.07 809.83,329.94 812.19,330.80 814.54,331.65 816.90,332.50 819.25,333.33 821.60,334.16 823.96,334.97 826.31,335.78 828.67,336.58 831.02,337.37 833.38,338.16 835.73,338.93 838.08,339.70 840.44,340.45 842.79,341.20 845.15,341.94 847.50,342.68 849.85,343.40 852.21,344.12 854.56,344.83 856.92,345.53 859.27,346.22 861.62,346.91 863.98,347.59 866.33,348.26 868.69,348.93 871.04,349.59 873.40,350.24 875.75,350.88 878.10,351.52 880.46,352.15 882.81,352.77 885.17,353.39 887.52,354.00 889.88,354.60 892.23,355.20 894.58,355.79 896.94,356.37 899.29,356.95 901.65,357.52 904.00,358.09 906.35,358.65 908.71,359.20 911.06,359.75 913.42,360.29 915.77,360.82 918.12,361.35 920.48,361.88 922.83,362.39 925.19,362.91 927.54,363.41 929.90,363.92 932.25,364.41 934.60,364.90 936.96,365.39 939.31,365.87 941.67,366.35 944.02,366.82 946.38,367.28 948.73,367.74 951.08,368.20 953.44,368.65 955.79,369.09 958.15,369.53 960.50,369.97 962.85,370.40 965.21,370.83 967.56,371.25 969.92,371.67 972.27,372.08 974.62,372.49 976.98,372.89 979.33,373.29 981.69,373.69 984.04,374.08 986.40,374.46 988.75,374.85 991.10,375.23 993.46,375.60 995.81,375.97 998.17,376.34 1000.52,376.70 1002.88,377.06 1005.23,377.41 1007.58,377.77 1009.94,378.11 1012.29,378.46 1014.65,378.80 1017.00,379.13 1019.35,379.46 1021.71,379.79 1024.06,380.12 1026.42,380.44 1028.77,380.76 1031.12,381.07 1033.48,381.39 1035.83,381.69 1038.19,382.00 1040.54,382.30 1042.90,382.60 1045.25,382.89 1047.60,383.19 1049.96,383.47 1052.31,383.76 1054.67,384.04 1057.02,384.32 1059.38,384.60 1061.73,384.87 1064.08,385.14 1066.44,385.41 1068.79,385.68 1071.15,385.94 1073.50,386.20 1075.85,386.45 1078.21,386.71 1080.56,386.96 1082.92,387.21 1085.27,387.45 1087.62,387.69 1089.98,387.94 1092.33,388.17 1094.69,388.41 1097.04,388.64 1099.40,388.87 1101.75,389.10 1104.10,389.32 1106.46,389.55 1108.81,389.77 1111.17,389.98 1113.52,390.20 1115.88,390.41 1118.23,390.62 1120.58,390.83 1122.94,391.04 1125.29,391.24 1127.65,391.45 1130.00,391.65" fill="none" stroke="#2357b7" stroke-width="2.7" stroke-linejoin="round"/>
+<g><title>16 roles, 4 messages, 32.308% to 37.692%</title>
+<line x1="678.00" y1="272.69" x2="678.00" y2="249.81" stroke="#2357b7" stroke-width="2"/>
+<line x1="674.00" y1="272.69" x2="682.00" y2="272.69" stroke="#2357b7" stroke-width="2"/>
+<line x1="674.00" y1="249.81" x2="682.00" y2="249.81" stroke="#2357b7" stroke-width="2"/>
+</g>
+<g><title>32 roles, 4 messages, 23.619% to 25.587%</title>
+<line x1="753.33" y1="309.62" x2="753.33" y2="301.25" stroke="#2357b7" stroke-width="2"/>
+<line x1="749.33" y1="309.62" x2="757.33" y2="309.62" stroke="#2357b7" stroke-width="2"/>
+<line x1="749.33" y1="301.25" x2="757.33" y2="301.25" stroke="#2357b7" stroke-width="2"/>
+</g>
+<g><title>64 roles, 4 messages, 16.985% to 17.693%</title>
+<line x1="828.67" y1="337.81" x2="828.67" y2="334.81" stroke="#2357b7" stroke-width="2"/>
+<line x1="824.67" y1="337.81" x2="832.67" y2="337.81" stroke="#2357b7" stroke-width="2"/>
+<line x1="824.67" y1="334.81" x2="832.67" y2="334.81" stroke="#2357b7" stroke-width="2"/>
+</g>
+<g><title>128 roles, 4 messages, 12.112% to 12.364%</title>
+<line x1="904.00" y1="358.52" x2="904.00" y2="357.45" stroke="#2357b7" stroke-width="2"/>
+<line x1="900.00" y1="358.52" x2="908.00" y2="358.52" stroke="#2357b7" stroke-width="2"/>
+<line x1="900.00" y1="357.45" x2="908.00" y2="357.45" stroke="#2357b7" stroke-width="2"/>
+</g>
+<g><title>256 roles, 4 messages, 8.601% to 8.690%</title>
+<line x1="979.33" y1="373.45" x2="979.33" y2="373.07" stroke="#2357b7" stroke-width="2"/>
+<line x1="975.33" y1="373.45" x2="983.33" y2="373.45" stroke="#2357b7" stroke-width="2"/>
+<line x1="975.33" y1="373.07" x2="983.33" y2="373.07" stroke="#2357b7" stroke-width="2"/>
+</g>
+<g><title>512 roles, 4 messages, 6.095% to 6.126%</title>
+<line x1="1054.67" y1="384.10" x2="1054.67" y2="383.96" stroke="#2357b7" stroke-width="2"/>
+<line x1="1050.67" y1="384.10" x2="1058.67" y2="384.10" stroke="#2357b7" stroke-width="2"/>
+<line x1="1050.67" y1="383.96" x2="1058.67" y2="383.96" stroke="#2357b7" stroke-width="2"/>
+</g>
+<g><title>1024 roles, 4 messages, 4.314% to 4.325%</title>
+<line x1="1130.00" y1="391.67" x2="1130.00" y2="391.62" stroke="#2357b7" stroke-width="2"/>
+<line x1="1126.00" y1="391.67" x2="1134.00" y2="391.67" stroke="#2357b7" stroke-width="2"/>
+<line x1="1126.00" y1="391.62" x2="1134.00" y2="391.62" stroke="#2357b7" stroke-width="2"/>
+</g>
+<line x1="969.00" y1="109.00" x2="996.00" y2="109.00" stroke="#007570" stroke-width="3.0"/>
+<text x="1005.00" y="114.00" font-family="DejaVu Sans,sans-serif" fill="#007570" font-size="15" font-weight="700" text-anchor="start">3 bits</text>
+<polyline points="678.00,185.71 680.35,188.12 682.71,190.51 685.06,192.88 687.42,195.22 689.77,197.53 692.12,199.82 694.48,202.08 696.83,204.32 699.19,206.54 701.54,208.73 703.90,210.90 706.25,213.04 708.60,215.16 710.96,217.26 713.31,219.34 715.67,221.39 718.02,223.42 720.38,225.43 722.73,227.42 725.08,229.39 727.44,231.33 729.79,233.26 732.15,235.16 734.50,237.05 736.85,238.91 739.21,240.75 741.56,242.57 743.92,244.38 746.27,246.16 748.62,247.93 750.98,249.67 753.33,251.40 755.69,253.11 758.04,254.80 760.40,256.47 762.75,258.12 765.10,259.76 767.46,261.38 769.81,262.98 772.17,264.56 774.52,266.13 776.88,267.68 779.23,269.21 781.58,270.73 783.94,272.23 786.29,273.71 788.65,275.18 791.00,276.63 793.35,278.07 795.71,279.49 798.06,280.90 800.42,282.29 802.77,283.66 805.12,285.02 807.48,286.37 809.83,287.70 812.19,289.02 814.54,290.32 816.90,291.61 819.25,292.89 821.60,294.15 823.96,295.40 826.31,296.63 828.67,297.85 831.02,299.06 833.38,300.26 835.73,301.44 838.08,302.61 840.44,303.76 842.79,304.91 845.15,306.04 847.50,307.16 849.85,308.27 852.21,309.36 854.56,310.45 856.92,311.52 859.27,312.58 861.62,313.63 863.98,314.67 866.33,315.70 868.69,316.71 871.04,317.72 873.40,318.71 875.75,319.69 878.10,320.67 880.46,321.63 882.81,322.58 885.17,323.52 887.52,324.45 889.88,325.38 892.23,326.29 894.58,327.19 896.94,328.08 899.29,328.96 901.65,329.84 904.00,330.70 906.35,331.55 908.71,332.40 911.06,333.24 913.42,334.06 915.77,334.88 918.12,335.69 920.48,336.49 922.83,337.28 925.19,338.06 927.54,338.84 929.90,339.61 932.25,340.36 934.60,341.11 936.96,341.86 939.31,342.59 941.67,343.32 944.02,344.04 946.38,344.75 948.73,345.45 951.08,346.14 953.44,346.83 955.79,347.51 958.15,348.19 960.50,348.85 962.85,349.51 965.21,350.16 967.56,350.81 969.92,351.44 972.27,352.07 974.62,352.70 976.98,353.32 979.33,353.93 981.69,354.53 984.04,355.13 986.40,355.72 988.75,356.30 991.10,356.88 993.46,357.45 995.81,358.02 998.17,358.58 1000.52,359.13 1002.88,359.68 1005.23,360.22 1007.58,360.76 1009.94,361.29 1012.29,361.82 1014.65,362.33 1017.00,362.85 1019.35,363.36 1021.71,363.86 1024.06,364.36 1026.42,364.85 1028.77,365.33 1031.12,365.81 1033.48,366.29 1035.83,366.76 1038.19,367.23 1040.54,367.69 1042.90,368.14 1045.25,368.59 1047.60,369.04 1049.96,369.48 1052.31,369.92 1054.67,370.35 1057.02,370.78 1059.38,371.20 1061.73,371.62 1064.08,372.03 1066.44,372.44 1068.79,372.84 1071.15,373.24 1073.50,373.64 1075.85,374.03 1078.21,374.42 1080.56,374.80 1082.92,375.18 1085.27,375.56 1087.62,375.93 1089.98,376.30 1092.33,376.66 1094.69,377.02 1097.04,377.37 1099.40,377.72 1101.75,378.07 1104.10,378.42 1106.46,378.76 1108.81,379.09 1111.17,379.43 1113.52,379.76 1115.88,380.08 1118.23,380.40 1120.58,380.72 1122.94,381.04 1125.29,381.35 1127.65,381.66 1130.00,381.96" fill="none" stroke="#007570" stroke-width="2.7" stroke-linejoin="round"/>
+<g><title>16 roles, 8 messages, 46.667% to 60.000%</title>
+<line x1="678.00" y1="211.67" x2="678.00" y2="155.00" stroke="#007570" stroke-width="2"/>
+<line x1="674.00" y1="211.67" x2="682.00" y2="211.67" stroke="#007570" stroke-width="2"/>
+<line x1="674.00" y1="155.00" x2="682.00" y2="155.00" stroke="#007570" stroke-width="2"/>
+</g>
+<g><title>32 roles, 8 messages, 35.039% to 40.044%</title>
+<line x1="753.33" y1="261.08" x2="753.33" y2="239.81" stroke="#007570" stroke-width="2"/>
+<line x1="749.33" y1="261.08" x2="757.33" y2="261.08" stroke="#007570" stroke-width="2"/>
+<line x1="749.33" y1="239.81" x2="757.33" y2="239.81" stroke="#007570" stroke-width="2"/>
+</g>
+<g><title>64 roles, 8 messages, 25.563% to 27.389%</title>
+<line x1="828.67" y1="301.36" x2="828.67" y2="293.59" stroke="#007570" stroke-width="2"/>
+<line x1="824.67" y1="301.36" x2="832.67" y2="301.36" stroke="#007570" stroke-width="2"/>
+<line x1="824.67" y1="293.59" x2="832.67" y2="293.59" stroke="#007570" stroke-width="2"/>
+</g>
+<g><title>128 roles, 8 messages, 18.365% to 19.020%</title>
+<line x1="904.00" y1="331.95" x2="904.00" y2="329.16" stroke="#007570" stroke-width="2"/>
+<line x1="900.00" y1="331.95" x2="908.00" y2="331.95" stroke="#007570" stroke-width="2"/>
+<line x1="900.00" y1="329.16" x2="908.00" y2="329.16" stroke="#007570" stroke-width="2"/>
+</g>
+<g><title>256 roles, 8 messages, 13.089% to 13.323%</title>
+<line x1="979.33" y1="354.37" x2="979.33" y2="353.38" stroke="#007570" stroke-width="2"/>
+<line x1="975.33" y1="354.37" x2="983.33" y2="354.37" stroke="#007570" stroke-width="2"/>
+<line x1="975.33" y1="353.38" x2="983.33" y2="353.38" stroke="#007570" stroke-width="2"/>
+</g>
+<g><title>512 roles, 8 messages, 9.292% to 9.375%</title>
+<line x1="1054.67" y1="370.51" x2="1054.67" y2="370.15" stroke="#007570" stroke-width="2"/>
+<line x1="1050.67" y1="370.51" x2="1058.67" y2="370.51" stroke="#007570" stroke-width="2"/>
+<line x1="1050.67" y1="370.15" x2="1058.67" y2="370.15" stroke="#007570" stroke-width="2"/>
+</g>
+<g><title>1024 roles, 8 messages, 6.584% to 6.613%</title>
+<line x1="1130.00" y1="382.02" x2="1130.00" y2="381.89" stroke="#007570" stroke-width="2"/>
+<line x1="1126.00" y1="382.02" x2="1134.00" y2="382.02" stroke="#007570" stroke-width="2"/>
+<line x1="1126.00" y1="381.89" x2="1134.00" y2="381.89" stroke="#007570" stroke-width="2"/>
+</g>
+<text x="313.00" y="470.00" font-family="DejaVu Sans,sans-serif" fill="#142e40" font-size="17" font-weight="700" text-anchor="middle">Observed transitions</text>
+<text x="904.00" y="470.00" font-family="DejaVu Sans,sans-serif" fill="#142e40" font-size="17" font-weight="700" text-anchor="middle">Possible role assignments</text>
+<text x="32.00" y="511.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="16" font-weight="400" text-anchor="start">Each point averages 5,000 simulated records. The bit</text>
+<text x="32.00" y="537.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="16" font-weight="400" text-anchor="start">stores the drive sign. The observer must find its effect.</text>
+<text x="621.00" y="511.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="16" font-weight="400" text-anchor="start">The lines show the large-system prediction. Bars bound</text>
+<text x="621.00" y="537.00" font-family="DejaVu Sans,sans-serif" fill="#425d6c" font-size="16" font-weight="400" text-anchor="start">the finite optimum when hidden roles erase the arrow.</text>
+</svg>

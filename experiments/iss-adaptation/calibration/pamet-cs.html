@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kolik paměti potřebujeme k rozpoznání směru času?</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#152e43;--text:#3f5868;--green:#00695e;--blue:#2451a6;--edge:#dce4e5;--paper:#f3f6f5}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{width:min(920px,94%);margin:40px auto}
+header,footer{padding:0 10px}
+h1,h2,p{margin:0 0 .75rem}
+h1{font-size:clamp(28px,5vw,43px);max-width:760px;letter-spacing:-.04em;line-height:1.13}
+h2{font-size:clamp(21px,3vw,27px);line-height:1.25;letter-spacing:-.02em}
+p{color:var(--text);max-width:78ch}
+.kicker{font-size:13px;font-weight:750;color:var(--green);letter-spacing:.09em;text-transform:uppercase}
+section{background:white;border:1px solid var(--edge);border-radius:18px;padding:clamp(16px,3vw,30px);margin:26px 0}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+label{font-size:14px;display:grid;align-content:start;flex:1 1 152px;gap:6px;color:var(--text)}
+select{min-width:0;width:100%;font:inherit;font-weight:650;font-size:16px;color:var(--ink);background:white;border-radius:8px;border:1px solid #879ba4;padding:10px 6px}
+select:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+#lab{flex-grow:1.6}
+.small,footer,summary{font-size:14px;color:var(--text)}
+#context{color:var(--green);font-weight:650}
+.bars{margin:16px 0;display:grid;gap:9px;font-size:15px}
+.bar{display:grid;grid-template-columns:45px 1fr 78px;align-items:center;gap:10px;font-variant-numeric:tabular-nums}
+.track{background:#e8efef;border-radius:5px;height:20px;overflow:hidden}
+.fill{display:block;height:100%;background:var(--green)}
+.bar b{text-align:right;font-size:15px}
+.scale{font-size:13px;color:var(--text)}
+.scale span:nth-child(2){display:flex;justify-content:space-between}
+details{border-top:1px solid var(--edge);padding-top:12px;margin-top:16px}
+summary{cursor:pointer;font-weight:650}
+details p{font-size:14px;margin:8px 0 0}
+#exact{color:var(--blue)}
+.answer{background:#f2f6fe;border-radius:12px;display:flex;align-items:center;gap:14px 28px;padding:18px;flex-wrap:wrap;margin-bottom:15px}
+.answer strong{color:var(--blue);font-size:clamp(28px,5vw,38px);font-weight:750;white-space:nowrap;line-height:1.2}
+.answer span{flex:1 1 260px}
+footer{margin-bottom:40px}
+@media(max-width:500px){main{margin:24px auto}.bar{grid-template-columns:36px 1fr 66px;gap:6px}.bar b{font-size:14px}.scale{font-size:12px}.row{gap:9px}#lab{flex-basis:100%}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="kicker">Výzkum směru času · 18. prosince 2026</p>
+<h1>Kolik si musíme pamatovat, abychom poznali směr času?</h1>
+<p>Dostaneme krátký film. Někdo ho s pravděpodobností ½ pustil pozpátku. Neznáme počáteční stav. Předem jsme si ale mohli uložit několik bitů o zapojení systému. Kolik nám pomohou?</p>
+</header>
+<noscript>Pro výpočty zapněte JavaScript. Stránka funguje bez připojení k internetu.</noscript>
+<section>
+<p class="kicker">01 &nbsp; Simulace</p>
+<h2>Jeden aktivní zdroj mezi neutrálními</h2>
+<p>Jediný zdroj má trvalou směrovou závislost. První bit říká, jaký směr u něj odpovídá běžnému chodu. Každá další dvojice bitů zúží výběr na čtvrtinu zdrojů. Ukázka používá počty, které jsme přímo simulovali.</p>
+<div class="row">
+<label id="lab">Druh záznamu<select id="model">
+<option value="walk">Kruh se třemi místy</option>
+<option value="rotating">Kruh se střídavou sondou</option>
+<option value="intermittent">Kruh s přestávkami</option>
+<option value="copy">Zpožděná kopie se šumem</option>
+</select></label>
+<label>Počet zdrojů<select id="count"><option>1</option><option>4</option><option>16</option><option selected>64</option><option>256</option></select></label>
+<label>Uložené bity<select id="bits"></select></label>
+</div>
+<p class="small" id="description"></p>
+<div aria-live="polite">
+<p id="context"></p>
+<div class="bars">
+<div class="bar scale"><span>Kroky</span><span><span>50 %</span><span>75 %</span><span>100 %</span></span><b>Úspěch</b></div>
+<div id="rows" class="bars" style="margin:0"></div>
+</div>
+<p class="small" id="error"></p>
+</div>
+<details><summary>Jak číst výsledky</summary>
+<p>Sloupce začínají na úrovni náhody. Směr přehrání a směr pohonu losujeme nezávisle. Bez uložené orientace se dvě možnosti přesně vyrovnají. S uloženou orientací sčítáme věrohodnosti všech zbývajících možností. Každý sloupec ukazuje průměr pravděpodobnosti správné volby při znalosti modelu přes 5 000 pokusů.</p>
+<p>U více bitů jsme použili jednoduché dělení do stejně velkých skupin. Jiné kódování může v krátkém filmu dopadnout lépe. Bity v nastavení popisují zapojení. Paměť pro zpracování celého filmu zde neomezujeme.</p>
+</details>
+</section>
+<section>
+<p class="kicker" id="exact">02 &nbsp; Přesná mez</p>
+<h2>Co lze zaručit i v nejtěžším případě?</h2>
+<p>Teď připustíme libovolný model s daným počtem stejně pravděpodobných přiřazení rolí. Při úplné znalosti rolí poznáme směr vždy. Bez nich jen hádáme. Jaká nejnižší úspěšnost zbude, když pro každý model vybereme nejlepší možné kódování?</p>
+<div class="row">
+<label>Možná přiřazení rolí<select id="roles"><option>2</option><option>3</option><option>4</option><option>5</option><option selected>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label>Uložené bity<select id="budget"></select></label>
+</div>
+<div class="answer" aria-live="polite"><strong id="acc"></strong><span id="retained"></span></div>
+<p class="small">Hodnota vychází z přesného výpočtu. Existuje i model, který této meze dosáhne. U šesti přiřazení a jednoho bitu vychází 67,14 %. Pokud navíc tvoří přiřazení tři přesně opačné dvojice, zaručená úspěšnost stoupne na 75 %.</p>
+</section>
+<footer>Výpočty vycházejí ze souborů trials.json a general.json. Jde o teoretické modely a simulace. Na fyziologických záznamech astronautů tento princip zatím ověřený nemáme.</footer>
+</main>
+<script id="data" type="application/json">{"models":{"walk":{"8":{"1":[0.9312315186232064,0.001913081849598324],"4":[0.7808577033804217,0.002057325313523927],"16":[0.660731839759027,0.0014891448046865298],"64":[0.5851565670007977,0.0008665716000118186],"256":[0.542726251084684,0.0004490048692830089]},"16":{"1":[0.9819260206538111,0.001059420052189858],"4":[0.8767752482835917,0.001955976724740694],"16":[0.7613862439877394,0.0019972746248193935],"64":[0.665027470655056,0.001566906632274699],"256":[0.593087745447282,0.0009897942425123216]},"32":{"1":[0.9991693595830591,0.00021391247568454839],"4":[0.9601652517681286,0.0013209135463881833],"16":[0.8960852740477593,0.001905569242996],"64":[0.816544827482409,0.0021259974146962805],"256":[0.7269997756028086,0.002041060753804397]},"64":{"1":[0.9999994277952983,3.874870164582025e-07],"4":[0.9958592028783165,0.00044943864733601306],"16":[0.9850334648723401,0.0008663558335738456],"64":[0.9632493074907718,0.0013107737401727923],"256":[0.9279999141633365,0.0017295709912812014]},"96":{"1":[0.9999999996095499,3.7641775636480087e-10],"4":[0.9996706948081093,9.131232372076449e-05],"16":[0.9985025285227577,0.00026435482737963216],"64":[0.9948101377099778,0.0004990234149567899],"256":[0.9862251297575921,0.0008205518121426658]}},"intermittent":{"8":{"1":[0.9359961028642724,0.001875388790576372],"4":[0.7736896318447454,0.00204851158068228],"16":[0.6498049677404101,0.001425804082866108],"64":[0.5793247834256947,0.0008230985981352759],"256":[0.5400631981541694,0.0004267416893903999]},"16":{"1":[0.9848651006675391,0.0009473426746539354],"4":[0.8797729786955119,0.0019492853128778378],"16":[0.7558182327553813,0.0019802111244301692],"64":[0.6518794152656894,0.0014590884328569056],"256":[0.585479484292743,0.0009051626195571775]},"32":{"1":[0.999080552299814,0.0001992948855792695],"4":[0.9652745115092908,0.0012359650508694012],"16":[0.9039980023212196,0.0018639907774738904],"64":[0.8190169866976836,0.00210312217449158],"256":[0.7267092313922975,0.0019636927545058276]},"64":{"1":[0.9999996184970729,2.7907125424694e-07],"4":[0.9981301780660374,0.0002871902169143375],"16":[0.991576834415558,0.0006059786178389847],"64":[0.9725637588340542,0.001105946569308367],"256":[0.9397993710018447,0.0015607744866494736]},"96":{"1":[0.9999999695162487,3.047851195916546e-08],"4":[0.9998907663581443,5.0516462783964445e-05],"16":[0.9990393035830785,0.00020481534147709753],"64":[0.9965611046603353,0.0004107659380662734],"256":[0.9905151301690411,0.0006671060458088695]}},"copy":{"8":{"1":[0.8443909613412317,0.002143351290557157],"4":[0.7353442372855434,0.0019692074883950516],"16":[0.6391904402197409,0.0014023051306814268],"64":[0.5767857473248957,0.0008493814447302916],"256":[0.5420398856299571,0.00046793398903825957]},"16":{"1":[0.9228661546913223,0.0017354210860283678],"4":[0.8420333713263226,0.0021042723649081323],"16":[0.7448328146880933,0.0019839516108539866],"64":[0.6557122393140895,0.0015503257585315845],"256":[0.5908216061710562,0.001066531092638359]},"32":{"1":[0.9796700828963821,0.0009682369164959869],"4":[0.9487961888639748,0.0014760601993323824],"16":[0.8901634980688692,0.0019397449654612168],"64":[0.8100713131973631,0.002143144817101252],"256":[0.7245053336733422,0.00204966192301417]},"64":{"1":[0.9989170922510257,0.00017989971995994628],"4":[0.9956298621903894,0.00043451063439768937],"16":[0.9861410387847891,0.000775122596157399],"64":[0.9636868677093373,0.0012764747848940789],"256":[0.9295757320531309,0.0016815634063589264]},"96":{"1":[0.9997479001050619,0.00010872859090864297],"4":[0.9995078737235661,0.00013530817050267242],"16":[0.9985811242432872,0.00022180225016384364],"64":[0.9954221994277938,0.00046226028995516316],"256":[0.9886411863992369,0.0007150809071335827]}},"rotating":{"8":{"1":[0.9298168996564377,0.0015020557204429709],"4":[0.7623355816421951,0.0020092970612121744],"16":[0.6490568122232347,0.0013774702792425054],"64":[0.5769172018559214,0.000779680261179487],"256":[0.5389137140042123,0.0004138082912472475]},"16":{"1":[0.9834003777248909,0.0008124456605664209],"4":[0.8691725276702309,0.0019783259709940737],"16":[0.748711169318429,0.001985356836903303],"64":[0.6537225307446304,0.0014776410435514825],"256":[0.5869959650270242,0.0009121631179200723]},"32":{"1":[0.9987884657669293,0.00022228069598778994],"4":[0.9561192102332232,0.0013867822945077444],"16":[0.8908051530351644,0.0019622828327216153],"64":[0.8093795101881895,0.0021457455528882613],"256":[0.7242836734046979,0.0020068827441734774]},"64":{"1":[0.9999990003135802,8.250776989415725e-07],"4":[0.9951276281545599,0.0004822814120323591],"16":[0.9846948822887902,0.0008339294306169271],"64":[0.9618977650336624,0.0012876665102900357],"256":[0.923668319865834,0.0017727717077561783]},"96":{"1":[0.999999999980921,1.4140841534179426e-11],"4":[0.9995428257229109,0.0001781847670098136],"16":[0.9983463342732856,0.0002930393266340904],"64":[0.9946027977722606,0.0005167751506200376],"256":[0.9859306245654159,0.0008165277892037037]}}},"guarantee":{"2":{"1":"0","2":"1"},"3":{"1":"0","2":"2/3","4":"1"},"4":{"1":"0","2":"1/2","4":"1"},"5":{"1":"0","2":"2/5","4":"4/5","8":"1"},"6":{"1":"0","2":"12/35","4":"37/55","8":"1"},"7":{"1":"0","2":"12/35","4":"3/5","8":"1"},"8":{"1":"0","2":"36/119","4":"61/112","8":"1"},"9":{"1":"0","2":"2/7","4":"53/105","8":"8/9","16":"1"},"10":{"1":"0","2":"20/77","4":"11/23","8":"33/40","16":"1"}}}</script>
+<script>
+"use strict";
+const get = id => document.getElementById(id);
+const results = JSON.parse(get("data").textContent);
+const fmt = x => x.toLocaleString("cs-CZ",{minimumFractionDigits:2,maximumFractionDigits:2});
+const descriptions = {
+  walk: "Na každém kruhu vidíme všechny skoky. Poháněný kruh skáče v jednom směru se 75% pravděpodobností, ostatní mají oba směry stejně pravděpodobné.",
+  rotating: "Na každém kruhu se po každém skoku zeptáme, zda je částice na vybraném místě. Místa střídáme v pořadí 0, 1, 2. Jeden bit na snímek a kruh je navíc k uloženým bitům o rolích.",
+  intermittent: "Přibližně v 35,5 % kroků částice skočí. Jinak zůstane stát. Při skoku preferuje poháněná částice jeden směr s pravděpodobností 90 %.",
+  copy: "Každý zdroj má dvě řady hodnot. Jen u aktivního zdroje druhá řada s odstupem jednoho kroku částečně kopíruje první. Ostatní řady jsou nezávislý šum."
+};
+function choices(id, allowed) {
+  const box = get(id), previous = box.value === "" ? 1 : Number(box.value);
+  box.replaceChildren(...allowed.map(v => new Option(String(v),String(v))));
+  box.value = String(allowed.includes(previous) ? previous : allowed.at(-1));
+}
+function observed() {
+  const name = get("model").value, b = Number(get("bits").value), q = Number(get("count").value);
+  const m = b ? q / 2**(b-1) : q;
+  get("description").textContent = descriptions[name];
+  get("context").textContent = b ? "Počet kandidátů po přečtení zprávy je "+m+" z "+q+"." : "Bez zprávy o orientaci zůstávají oba směry stejně pravděpodobné.";
+  const rows = get("rows");
+  rows.replaceChildren();
+  let se = 0;
+  for (const [n, data] of Object.entries(results.models[name])) {
+    const [p, e] = b ? data[m] : [0.5, 0];
+    se = Math.max(se, e);
+    const line = document.createElement("div");
+    line.className = "bar";
+    line.innerHTML = '<span>'+n+'</span><span class="track"><span class="fill" style="width:'+((p-.5)*200)+'%"></span></span><b>'+fmt(p*100)+' %</b>';
+    rows.append(line);
+  }
+  get("error").textContent = b ? "Nejvyšší odhad standardní chyby v grafu je "+fmt(100*se)+" procentního bodu. Osa začíná na 50 %." : "Tento výsledek platí přesně pro libovolnou délku filmu.";
+}
+function sources() {
+  const levels = Math.round(Math.log(Number(get("count").value))/Math.log(4));
+  choices("bits", [0,...Array.from({length:levels+1},(_,i) => 2*i+1)]);
+  observed();
+}
+function bound() {
+  const b = Number(get("budget").value), ratio = results.guarantee[get("roles").value][2**b];
+  const [a,d=1] = ratio.split("/").map(Number);
+  get("acc").textContent = fmt(50*(1+a/d))+" %";
+  get("retained").textContent = "Podíl zachované výhody nad náhodou je "+ratio+". Přesnost získáme tak, že k 50 % přičteme tento podíl ze zbývajících 50 procentních bodů.";
+}
+function roles() {
+  choices("budget", Object.keys(results.guarantee[get("roles").value]).map(k => Math.log2(Number(k))));
+  bound();
+}
+get("count").onchange = sources;
+get("model").onchange = get("bits").onchange = observed;
+get("roles").onchange = roles;
+get("budget").onchange = bound;
+sources();
+roles();
+</script>
+</body>
+</html>

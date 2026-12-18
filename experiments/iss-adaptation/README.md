@@ -2,6 +2,8 @@
 
 [Issue #8](https://github.com/Softici-cz/the-universe-knowing-itself/issues/8) · 16 December 2026 · [Reproduce the analysis](#reproduce-the-analysis) · [Numerical results](results.json)
 
+**[Can a longer recording replace a bit of memory?](calibration/README.md)** · 18 December 2026. A five-channel cycle needs five bits to preserve the full decision accuracy at any finite length of at least five frames. One bit reached 99.4% in 16 frames. We derive [worst-case guarantees](calibration/THEORY.md) and a [time scale for finding a hidden drive](calibration/TIME.md).
+
 **[Can we find the arrow without knowing which signal drives which?](coupling/README.md)** · 18 December 2026. A hidden exchange of roles can make an arbitrarily strong time asymmetry undetectable. We derive [sharp bounds](coupling/THEORY.md) for what an independent clue can restore and test them on continuous and discrete systems.
 
 **[Can we tell which way time runs without a baseline?](arrow/README.md)** · A stationary model gave 50% accuracy from the response alone and 70.9% from changes in both input and response. The fixed rule for slowing changes scored 50.8% across eight ISS tables. The [derivation](arrow/DERIVATION.md) relates the effect to adaptation speed and local memory under explicit assumptions.

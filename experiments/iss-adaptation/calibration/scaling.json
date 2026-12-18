@@ -1,0 +1,282 @@
+[
+  {
+    "roles": 16,
+    "messages": 2,
+    "balanced_code_lower": 0.19036519036519037,
+    "balanced_process_upper": 0.21416083916083917,
+    "leading": 0.19947114020071635,
+    "lower_over_leading": 0.9543495373497981,
+    "upper_over_leading": 1.073643229518523,
+    "paired_guarantee": 0.2734375
+  },
+  {
+    "roles": 16,
+    "messages": 4,
+    "balanced_code_lower": 0.3230769230769231,
+    "balanced_process_upper": 0.3769230769230769,
+    "leading": 0.3454941494713355,
+    "lower_over_leading": 0.9351154674291459,
+    "upper_over_leading": 1.0909680453340034,
+    "paired_guarantee": 0.421875
+  },
+  {
+    "roles": 16,
+    "messages": 8,
+    "balanced_code_lower": 0.4666666666666667,
+    "balanced_process_upper": 0.6,
+    "leading": 0.527751030705594,
+    "lower_over_leading": 0.8842553391942056,
+    "upper_over_leading": 1.1368997218211214,
+    "paired_guarantee": 0.625
+  },
+  {
+    "roles": 16,
+    "messages": 16,
+    "balanced_code_lower": 1.0,
+    "balanced_process_upper": 1.0,
+    "leading": 0.7725484040463791,
+    "lower_over_leading": 1.2944172750371328,
+    "upper_over_leading": 1.2944172750371328,
+    "paired_guarantee": 1.0
+  },
+  {
+    "roles": 32,
+    "messages": 2,
+    "balanced_code_lower": 0.13778265166827353,
+    "balanced_process_upper": 0.14639406739754063,
+    "leading": 0.14104739588693907,
+    "lower_over_leading": 0.9768535661496189,
+    "upper_over_leading": 1.0379069140339703,
+    "paired_guarantee": 0.196380615234375
+  },
+  {
+    "roles": 32,
+    "messages": 4,
+    "balanced_code_lower": 0.23618835743418612,
+    "balanced_process_upper": 0.25587072055370164,
+    "leading": 0.24430125595145996,
+    "lower_over_leading": 0.9667914170736569,
+    "upper_over_leading": 1.0473573684964617,
+    "paired_guarantee": 0.29052734375
+  },
+  {
+    "roles": 32,
+    "messages": 8,
+    "balanced_code_lower": 0.3503893214682981,
+    "balanced_process_upper": 0.40044493882091214,
+    "leading": 0.3731763325901154,
+    "lower_over_leading": 0.9389376840603506,
+    "upper_over_leading": 1.073071638926115,
+    "paired_guarantee": 0.421875
+  },
+  {
+    "roles": 32,
+    "messages": 16,
+    "balanced_code_lower": 0.4838709677419355,
+    "balanced_process_upper": 0.6129032258064516,
+    "leading": 0.5462742152960396,
+    "lower_over_leading": 0.8857657092230022,
+    "upper_over_leading": 1.1219698983491362,
+    "paired_guarantee": 0.625
+  },
+  {
+    "roles": 64,
+    "messages": 2,
+    "balanced_code_lower": 0.09857385024316076,
+    "balanced_process_upper": 0.10165428306325953,
+    "leading": 0.09973557010035818,
+    "lower_over_leading": 0.9883520006349947,
+    "upper_over_leading": 1.0192380006548383,
+    "paired_guarantee": 0.13994993409141898
+  },
+  {
+    "roles": 64,
+    "messages": 4,
+    "balanced_code_lower": 0.16984933658629225,
+    "balanced_process_upper": 0.17692639227738777,
+    "leading": 0.17274707473566775,
+    "lower_over_leading": 0.9832255443178443,
+    "upper_over_leading": 1.0241932753310878,
+    "paired_guarantee": 0.20251750946044922
+  },
+  {
+    "roles": 64,
+    "messages": 8,
+    "balanced_code_lower": 0.255634687348175,
+    "balanced_process_upper": 0.27389430787304464,
+    "leading": 0.263875515352797,
+    "lower_over_leading": 0.9687700164465651,
+    "upper_over_leading": 1.0379678747641767,
+    "paired_guarantee": 0.29052734375
+  },
+  {
+    "roles": 64,
+    "messages": 16,
+    "balanced_code_lower": 0.3629976580796253,
+    "balanced_process_upper": 0.41139734582357534,
+    "leading": 0.3862742020231896,
+    "lower_over_leading": 0.939740878832579,
+    "upper_over_leading": 1.0650396626769227,
+    "paired_guarantee": 0.421875
+  },
+  {
+    "roles": 128,
+    "messages": 2,
+    "balanced_code_lower": 0.07011170229779964,
+    "balanced_process_upper": 0.07120719764620276,
+    "leading": 0.07052369794346953,
+    "lower_over_leading": 0.9941580538502088,
+    "upper_over_leading": 1.0096917734416182,
+    "paired_guarantee": 0.09934675374796689
+  },
+  {
+    "roles": 128,
+    "messages": 4,
+    "balanced_code_lower": 0.12112132077938079,
+    "balanced_process_upper": 0.12364468162895122,
+    "leading": 0.12215062797572998,
+    "lower_over_leading": 0.9915734596423548,
+    "upper_over_leading": 1.0122312400515705,
+    "paired_guarantee": 0.1421366518115974
+  },
+  {
+    "roles": 128,
+    "messages": 8,
+    "balanced_code_lower": 0.18364599903844187,
+    "balanced_process_upper": 0.19020478471838623,
+    "leading": 0.1865881662950577,
+    "lower_over_leading": 0.9842317585566317,
+    "upper_over_leading": 1.019382892790797,
+    "paired_guarantee": 0.20251750946044922
+  },
+  {
+    "roles": 128,
+    "messages": 16,
+    "balanced_code_lower": 0.2647202510288915,
+    "balanced_process_upper": 0.2823682677641509,
+    "leading": 0.2731371076480198,
+    "lower_over_leading": 0.969184499712962,
+    "upper_over_leading": 1.033796799693826,
+    "paired_guarantee": 0.29052734375
+  },
+  {
+    "roles": 256,
+    "messages": 2,
+    "balanced_code_lower": 0.049721903676283374,
+    "balanced_process_upper": 0.05011035604875434,
+    "leading": 0.04986778505017909,
+    "lower_over_leading": 0.9970746369876079,
+    "upper_over_leading": 1.0048642825890737,
+    "paired_guarantee": 0.07038609217001514
+  },
+  {
+    "roles": 256,
+    "messages": 4,
+    "balanced_code_lower": 0.08600881060494979,
+    "balanced_process_upper": 0.08690473571541801,
+    "leading": 0.08637353736783387,
+    "lower_over_leading": 0.9957773321088976,
+    "upper_over_leading": 1.0061500126516987,
+    "paired_guarantee": 0.10012290026162289
+  },
+  {
+    "roles": 256,
+    "messages": 8,
+    "balanced_code_lower": 0.13089291432404476,
+    "balanced_process_upper": 0.133230287794117,
+    "leading": 0.1319377576763985,
+    "lower_over_leading": 0.9920807858890826,
+    "upper_over_leading": 1.0097965142085306,
+    "paired_guarantee": 0.1421366518115974
+  },
+  {
+    "roles": 256,
+    "messages": 16,
+    "balanced_code_lower": 0.19013233437091687,
+    "balanced_process_upper": 0.1964700788499474,
+    "leading": 0.1931371010115948,
+    "lower_over_leading": 0.9844423126114048,
+    "upper_over_leading": 1.0172570563651182,
+    "paired_guarantee": 0.20251750946044922
+  },
+  {
+    "roles": 512,
+    "messages": 2,
+    "balanced_code_lower": 0.035210233850006205,
+    "balanced_process_upper": 0.035347773825982795,
+    "leading": 0.03526184897173477,
+    "lower_over_leading": 0.998536233259636,
+    "upper_over_leading": 1.0024367654208066,
+    "paired_guarantee": 0.04981910993614015
+  },
+  {
+    "roles": 512,
+    "messages": 4,
+    "balanced_code_lower": 0.060946223478244535,
+    "balanced_process_upper": 0.06126365172552706,
+    "leading": 0.06107531398786499,
+    "lower_over_leading": 0.9978863717402074,
+    "upper_over_leading": 1.003083696593021,
+    "paired_guarantee": 0.07066103784255426
+  },
+  {
+    "roles": 512,
+    "messages": 8,
+    "balanced_code_lower": 0.09292389668478025,
+    "balanced_process_upper": 0.0937535743337515,
+    "leading": 0.09329408314752885,
+    "lower_over_leading": 0.9960320477970376,
+    "upper_over_leading": 1.0049251910809396,
+    "paired_guarantee": 0.10012290026162289
+  },
+  {
+    "roles": 512,
+    "messages": 16,
+    "balanced_code_lower": 0.13550153008981808,
+    "balanced_process_upper": 0.13775988892464838,
+    "leading": 0.1365685538240099,
+    "lower_over_leading": 0.9921869002466933,
+    "upper_over_leading": 1.0087233485841383,
+    "paired_guarantee": 0.1421366518115974
+  },
+  {
+    "roles": 1024,
+    "messages": 2,
+    "balanced_code_lower": 0.024915637097436674,
+    "balanced_process_upper": 0.024964300451142608,
+    "leading": 0.024933892525089544,
+    "lower_over_leading": 0.9992678468620774,
+    "upper_over_leading": 1.00121954187548,
+    "paired_guarantee": 0.03524463548583874
+  },
+  {
+    "roles": 1024,
+    "messages": 4,
+    "balanced_code_lower": 0.04314110382604434,
+    "balanced_process_upper": 0.04325345045059133,
+    "leading": 0.04318676868391694,
+    "lower_over_leading": 0.9989426192497332,
+    "upper_over_leading": 1.001544032320696,
+    "paired_guarantee": 0.04991641288523418
+  },
+  {
+    "roles": 1024,
+    "messages": 8,
+    "balanced_code_lower": 0.06583786414226575,
+    "balanced_process_upper": 0.06613178317861515,
+    "leading": 0.06596887883819925,
+    "lower_over_leading": 0.9980139923818496,
+    "upper_over_leading": 1.0024694119906972,
+    "paired_guarantee": 0.07066103784255426
+  },
+  {
+    "roles": 1024,
+    "messages": 16,
+    "balanced_code_lower": 0.09619051507863637,
+    "balanced_process_upper": 0.09699210270429168,
+    "leading": 0.0965685505057974,
+    "lower_over_leading": 0.9960853153000538,
+    "upper_over_leading": 1.0043860262608877,
+    "paired_guarantee": 0.10012290026162289
+  }
+]

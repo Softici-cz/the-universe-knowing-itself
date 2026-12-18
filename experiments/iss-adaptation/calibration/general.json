@@ -1,0 +1,3567 @@
+[
+  {
+    "n": 2,
+    "k": 1,
+    "hidden_ratio": "0",
+    "retained": "0",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          2
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "0"
+    ],
+    "direct": {
+      "films": 12,
+      "partitions": 1,
+      "value": "0"
+    }
+  },
+  {
+    "n": 2,
+    "k": 1,
+    "hidden_ratio": "1/2",
+    "retained": "1/2",
+    "witness": [
+      [
+        1,
+        "0",
+        "1/2"
+      ],
+      [
+        1,
+        "1",
+        "1/2"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          2
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 24,
+      "partitions": 1,
+      "value": "1/2"
+    }
+  },
+  {
+    "n": 2,
+    "k": 1,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          2
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 12,
+      "partitions": 1,
+      "value": "1"
+    }
+  },
+  {
+    "n": 2,
+    "k": 2,
+    "hidden_ratio": "0",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 12,
+      "partitions": 2,
+      "value": "1"
+    }
+  },
+  {
+    "n": 2,
+    "k": 2,
+    "hidden_ratio": "1/2",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "0",
+        "1/2"
+      ],
+      [
+        1,
+        "1",
+        "1/2"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 24,
+      "partitions": 2,
+      "value": "1"
+    }
+  },
+  {
+    "n": 2,
+    "k": 2,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 12,
+      "partitions": 2,
+      "value": "1"
+    }
+  },
+  {
+    "n": 3,
+    "k": 1,
+    "hidden_ratio": "0",
+    "retained": "0",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          3
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "0"
+    ],
+    "direct": {
+      "films": 18,
+      "partitions": 1,
+      "value": "0"
+    }
+  },
+  {
+    "n": 3,
+    "k": 1,
+    "hidden_ratio": "1/2",
+    "retained": "1/2",
+    "witness": [
+      [
+        1,
+        "1",
+        "1/4"
+      ],
+      [
+        2,
+        "1/3",
+        "3/4"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          3
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 36,
+      "partitions": 1,
+      "value": "1/2"
+    }
+  },
+  {
+    "n": 3,
+    "k": 1,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          3
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 18,
+      "partitions": 1,
+      "value": "1"
+    }
+  },
+  {
+    "n": 3,
+    "k": 2,
+    "hidden_ratio": "0",
+    "retained": "2/3",
+    "witness": [
+      [
+        2,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          2
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "2/3",
+      "-1/3"
+    ],
+    "direct": {
+      "films": 18,
+      "partitions": 4,
+      "value": "2/3"
+    }
+  },
+  {
+    "n": 3,
+    "k": 2,
+    "hidden_ratio": "1/2",
+    "retained": "2/3",
+    "witness": [
+      [
+        1,
+        "1",
+        "1/4"
+      ],
+      [
+        2,
+        "1/3",
+        "3/4"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          2
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1/3",
+      "2/3"
+    ],
+    "direct": {
+      "films": 36,
+      "partitions": 4,
+      "value": "2/3"
+    }
+  },
+  {
+    "n": 3,
+    "k": 2,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          3
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 18,
+      "partitions": 4,
+      "value": "1"
+    }
+  },
+  {
+    "n": 3,
+    "k": 4,
+    "hidden_ratio": "0",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 18,
+      "partitions": 5,
+      "value": "1"
+    }
+  },
+  {
+    "n": 3,
+    "k": 4,
+    "hidden_ratio": "1/2",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "0",
+        "1/2"
+      ],
+      [
+        1,
+        "1",
+        "1/2"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 36,
+      "partitions": 5,
+      "value": "1"
+    }
+  },
+  {
+    "n": 3,
+    "k": 4,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          3
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 18,
+      "partitions": 5,
+      "value": "1"
+    }
+  },
+  {
+    "n": 4,
+    "k": 1,
+    "hidden_ratio": "0",
+    "retained": "0",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          4
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "0"
+    ],
+    "direct": {
+      "films": 24,
+      "partitions": 1,
+      "value": "0"
+    }
+  },
+  {
+    "n": 4,
+    "k": 1,
+    "hidden_ratio": "1/2",
+    "retained": "1/2",
+    "witness": [
+      [
+        1,
+        "1",
+        "1/4"
+      ],
+      [
+        2,
+        "1/3",
+        "3/4"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          4
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 60,
+      "partitions": 1,
+      "value": "1/2"
+    }
+  },
+  {
+    "n": 4,
+    "k": 1,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          4
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 24,
+      "partitions": 1,
+      "value": "1"
+    }
+  },
+  {
+    "n": 4,
+    "k": 2,
+    "hidden_ratio": "0",
+    "retained": "1/2",
+    "witness": [
+      [
+        2,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          3
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1/2",
+      "-1/2"
+    ],
+    "direct": {
+      "films": 36,
+      "partitions": 8,
+      "value": "1/2"
+    }
+  },
+  {
+    "n": 4,
+    "k": 2,
+    "hidden_ratio": "1/2",
+    "retained": "5/8",
+    "witness": [
+      [
+        3,
+        "1/2",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          3
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1/4",
+      "3/4"
+    ],
+    "direct": {
+      "films": 24,
+      "partitions": 8,
+      "value": "5/8"
+    }
+  },
+  {
+    "n": 4,
+    "k": 2,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          2,
+          2
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 24,
+      "partitions": 8,
+      "value": "1"
+    }
+  },
+  {
+    "n": 4,
+    "k": 4,
+    "hidden_ratio": "0",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 24,
+      "partitions": 15,
+      "value": "1"
+    }
+  },
+  {
+    "n": 4,
+    "k": 4,
+    "hidden_ratio": "1/2",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1/2"
+      ],
+      [
+        2,
+        "0",
+        "1/2"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 60,
+      "partitions": 15,
+      "value": "1"
+    }
+  },
+  {
+    "n": 4,
+    "k": 4,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 24,
+      "partitions": 15,
+      "value": "1"
+    }
+  },
+  {
+    "n": 5,
+    "k": 1,
+    "hidden_ratio": "0",
+    "retained": "0",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          5
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "0"
+    ],
+    "direct": {
+      "films": 30,
+      "partitions": 1,
+      "value": "0"
+    }
+  },
+  {
+    "n": 5,
+    "k": 1,
+    "hidden_ratio": "1/2",
+    "retained": "1/2",
+    "witness": [
+      [
+        1,
+        "1",
+        "1/4"
+      ],
+      [
+        2,
+        "1/3",
+        "3/4"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          5
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 90,
+      "partitions": 1,
+      "value": "1/2"
+    }
+  },
+  {
+    "n": 5,
+    "k": 1,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          5
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 30,
+      "partitions": 1,
+      "value": "1"
+    }
+  },
+  {
+    "n": 5,
+    "k": 2,
+    "hidden_ratio": "0",
+    "retained": "2/5",
+    "witness": [
+      [
+        2,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          4
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "2/5",
+      "-3/5"
+    ],
+    "direct": {
+      "films": 60,
+      "partitions": 16,
+      "value": "2/5"
+    }
+  },
+  {
+    "n": 5,
+    "k": 2,
+    "hidden_ratio": "1/2",
+    "retained": "3/5",
+    "witness": [
+      [
+        1,
+        "1",
+        "5/44"
+      ],
+      [
+        3,
+        "1/2",
+        "8/11"
+      ],
+      [
+        4,
+        "1/7",
+        "7/44"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          4
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1/5",
+      "4/5"
+    ],
+    "direct": {
+      "films": 120,
+      "partitions": 16,
+      "value": "3/5"
+    }
+  },
+  {
+    "n": 5,
+    "k": 2,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          5
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 30,
+      "partitions": 16,
+      "value": "1"
+    }
+  },
+  {
+    "n": 5,
+    "k": 4,
+    "hidden_ratio": "0",
+    "retained": "4/5",
+    "witness": [
+      [
+        2,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          2
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "4/5",
+      "-1/5"
+    ],
+    "direct": {
+      "films": 60,
+      "partitions": 51,
+      "value": "4/5"
+    }
+  },
+  {
+    "n": 5,
+    "k": 4,
+    "hidden_ratio": "1/2",
+    "retained": "41/50",
+    "witness": [
+      [
+        3,
+        "1/5",
+        "1/4"
+      ],
+      [
+        4,
+        "3/5",
+        "3/4"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          2
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "18/25",
+      "1/5"
+    ],
+    "direct": {
+      "films": 90,
+      "partitions": 51,
+      "value": "41/50"
+    }
+  },
+  {
+    "n": 5,
+    "k": 4,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          5
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 30,
+      "partitions": 51,
+      "value": "1"
+    }
+  },
+  {
+    "n": 5,
+    "k": 8,
+    "hidden_ratio": "0",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 30,
+      "partitions": 52,
+      "value": "1"
+    }
+  },
+  {
+    "n": 5,
+    "k": 8,
+    "hidden_ratio": "1/2",
+    "retained": "1",
+    "witness": [
+      [
+        2,
+        "0",
+        "1/6"
+      ],
+      [
+        4,
+        "3/5",
+        "5/6"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 90,
+      "partitions": 52,
+      "value": "1"
+    }
+  },
+  {
+    "n": 5,
+    "k": 8,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          5
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 30,
+      "partitions": 52,
+      "value": "1"
+    }
+  },
+  {
+    "n": 6,
+    "k": 1,
+    "hidden_ratio": "0",
+    "retained": "0",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          6
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "0"
+    ],
+    "direct": {
+      "films": 36,
+      "partitions": 1,
+      "value": "0"
+    }
+  },
+  {
+    "n": 6,
+    "k": 1,
+    "hidden_ratio": "1/4",
+    "retained": "1/4",
+    "witness": [
+      [
+        1,
+        "1",
+        "5/32"
+      ],
+      [
+        5,
+        "1/9",
+        "27/32"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          6
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 72,
+      "partitions": 1,
+      "value": "1/4"
+    }
+  },
+  {
+    "n": 6,
+    "k": 1,
+    "hidden_ratio": "1/2",
+    "retained": "1/2",
+    "witness": [
+      [
+        1,
+        "1",
+        "7/16"
+      ],
+      [
+        5,
+        "1/9",
+        "9/16"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          6
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 72,
+      "partitions": 1,
+      "value": "1/2"
+    }
+  },
+  {
+    "n": 6,
+    "k": 1,
+    "hidden_ratio": "3/4",
+    "retained": "3/4",
+    "witness": [
+      [
+        1,
+        "1",
+        "23/32"
+      ],
+      [
+        5,
+        "1/9",
+        "9/32"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          6
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 72,
+      "partitions": 1,
+      "value": "3/4"
+    }
+  },
+  {
+    "n": 6,
+    "k": 1,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          6
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 36,
+      "partitions": 1,
+      "value": "1"
+    }
+  },
+  {
+    "n": 6,
+    "k": 2,
+    "hidden_ratio": "0",
+    "retained": "12/35",
+    "witness": [
+      [
+        2,
+        "0",
+        "4/7"
+      ],
+      [
+        3,
+        "0",
+        "3/7"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          2,
+          4
+        ],
+        "3/7"
+      ],
+      [
+        [
+          3,
+          3
+        ],
+        "4/7"
+      ]
+    ],
+    "line": [
+      "12/35",
+      "0"
+    ],
+    "direct": {
+      "films": 210,
+      "partitions": 32,
+      "value": "12/35"
+    }
+  },
+  {
+    "n": 6,
+    "k": 2,
+    "hidden_ratio": "1/4",
+    "retained": "57/140",
+    "witness": [
+      [
+        3,
+        "1/5",
+        "5/8"
+      ],
+      [
+        3,
+        "1/3",
+        "15/56"
+      ],
+      [
+        4,
+        "1/3",
+        "3/28"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          2,
+          4
+        ],
+        "3/7"
+      ],
+      [
+        [
+          3,
+          3
+        ],
+        "4/7"
+      ]
+    ],
+    "line": [
+      "12/35",
+      "9/35"
+    ],
+    "direct": {
+      "films": 330,
+      "partitions": 32,
+      "value": "57/140"
+    }
+  },
+  {
+    "n": 6,
+    "k": 2,
+    "hidden_ratio": "1/2",
+    "retained": "7/12",
+    "witness": [
+      [
+        3,
+        "1/2",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          5
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1/6",
+      "5/6"
+    ],
+    "direct": {
+      "films": 120,
+      "partitions": 32,
+      "value": "7/12"
+    }
+  },
+  {
+    "n": 6,
+    "k": 2,
+    "hidden_ratio": "3/4",
+    "retained": "19/24",
+    "witness": [
+      [
+        1,
+        "1",
+        "1/2"
+      ],
+      [
+        3,
+        "1/2",
+        "1/2"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          5
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1/6",
+      "5/6"
+    ],
+    "direct": {
+      "films": 156,
+      "partitions": 32,
+      "value": "19/24"
+    }
+  },
+  {
+    "n": 6,
+    "k": 2,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          6
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 36,
+      "partitions": 32,
+      "value": "1"
+    }
+  },
+  {
+    "n": 6,
+    "k": 4,
+    "hidden_ratio": "0",
+    "retained": "37/55",
+    "witness": [
+      [
+        2,
+        "0",
+        "6/11"
+      ],
+      [
+        3,
+        "0",
+        "5/11"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        "8/11"
+      ],
+      [
+        [
+          1,
+          1,
+          2,
+          2
+        ],
+        "3/11"
+      ]
+    ],
+    "line": [
+      "37/55",
+      "0"
+    ],
+    "direct": {
+      "films": 210,
+      "partitions": 187,
+      "value": "37/55"
+    }
+  },
+  {
+    "n": 6,
+    "k": 4,
+    "hidden_ratio": "1/4",
+    "retained": "7/10",
+    "witness": [
+      [
+        3,
+        "1/3",
+        "3/8"
+      ],
+      [
+        4,
+        "1/7",
+        "7/16"
+      ],
+      [
+        4,
+        "1/3",
+        "3/16"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        "8/11"
+      ],
+      [
+        [
+          1,
+          1,
+          2,
+          2
+        ],
+        "3/11"
+      ]
+    ],
+    "line": [
+      "37/55",
+      "6/55"
+    ],
+    "direct": {
+      "films": 300,
+      "partitions": 187,
+      "value": "7/10"
+    }
+  },
+  {
+    "n": 6,
+    "k": 4,
+    "hidden_ratio": "1/2",
+    "retained": "42/55",
+    "witness": [
+      [
+        4,
+        "1/3",
+        "9/44"
+      ],
+      [
+        4,
+        "3/5",
+        "35/66"
+      ],
+      [
+        5,
+        "3/7",
+        "35/132"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        "8/11"
+      ],
+      [
+        [
+          1,
+          1,
+          2,
+          2
+        ],
+        "3/11"
+      ]
+    ],
+    "line": [
+      "3/5",
+      "18/55"
+    ],
+    "direct": {
+      "films": 216,
+      "partitions": 187,
+      "value": "42/55"
+    }
+  },
+  {
+    "n": 6,
+    "k": 4,
+    "hidden_ratio": "3/4",
+    "retained": "7/8",
+    "witness": [
+      [
+        1,
+        "1",
+        "3/8"
+      ],
+      [
+        4,
+        "3/5",
+        "5/8"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1/2",
+      "1/2"
+    ],
+    "direct": {
+      "films": 126,
+      "partitions": 187,
+      "value": "7/8"
+    }
+  },
+  {
+    "n": 6,
+    "k": 4,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          6
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 36,
+      "partitions": 187,
+      "value": "1"
+    }
+  },
+  {
+    "n": 6,
+    "k": 8,
+    "hidden_ratio": "0",
+    "retained": "1",
+    "witness": [
+      [
+        3,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 120,
+      "partitions": 203,
+      "value": "1"
+    }
+  },
+  {
+    "n": 6,
+    "k": 8,
+    "hidden_ratio": "1/4",
+    "retained": "1",
+    "witness": [
+      [
+        3,
+        "1/2",
+        "5/14"
+      ],
+      [
+        5,
+        "1/9",
+        "9/14"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 156,
+      "partitions": 203,
+      "value": "1"
+    }
+  },
+  {
+    "n": 6,
+    "k": 8,
+    "hidden_ratio": "1/2",
+    "retained": "1",
+    "witness": [
+      [
+        3,
+        "1/2",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 120,
+      "partitions": 203,
+      "value": "1"
+    }
+  },
+  {
+    "n": 6,
+    "k": 8,
+    "hidden_ratio": "3/4",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1/2"
+      ],
+      [
+        3,
+        "1/2",
+        "1/2"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ],
+    "direct": {
+      "films": 156,
+      "partitions": 203,
+      "value": "1"
+    }
+  },
+  {
+    "n": 6,
+    "k": 8,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          6
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ],
+    "direct": {
+      "films": 36,
+      "partitions": 203,
+      "value": "1"
+    }
+  },
+  {
+    "n": 7,
+    "k": 1,
+    "hidden_ratio": "0",
+    "retained": "0",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          7
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "0"
+    ]
+  },
+  {
+    "n": 7,
+    "k": 1,
+    "hidden_ratio": "1/2",
+    "retained": "1/2",
+    "witness": [
+      [
+        1,
+        "1",
+        "9/20"
+      ],
+      [
+        2,
+        "1/11",
+        "11/20"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          7
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 7,
+    "k": 1,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          7
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 7,
+    "k": 2,
+    "hidden_ratio": "0",
+    "retained": "12/35",
+    "witness": [
+      [
+        2,
+        "0",
+        "3/5"
+      ],
+      [
+        3,
+        "0",
+        "2/5"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          3,
+          4
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "12/35",
+      "-3/35"
+    ]
+  },
+  {
+    "n": 7,
+    "k": 2,
+    "hidden_ratio": "1/2",
+    "retained": "4/7",
+    "witness": [
+      [
+        6,
+        "1/2",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          6
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1/7",
+      "6/7"
+    ]
+  },
+  {
+    "n": 7,
+    "k": 2,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          7
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 7,
+    "k": 4,
+    "hidden_ratio": "0",
+    "retained": "3/5",
+    "witness": [
+      [
+        3,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          4
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "3/5",
+      "-6/35"
+    ]
+  },
+  {
+    "n": 7,
+    "k": 4,
+    "hidden_ratio": "1/2",
+    "retained": "5/7",
+    "witness": [
+      [
+        1,
+        "1",
+        "1/16"
+      ],
+      [
+        5,
+        "3/7",
+        "7/16"
+      ],
+      [
+        6,
+        "1/2",
+        "1/2"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          4
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "3/7",
+      "4/7"
+    ]
+  },
+  {
+    "n": 7,
+    "k": 4,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          7
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 7,
+    "k": 8,
+    "hidden_ratio": "0",
+    "retained": "1",
+    "witness": [
+      [
+        2,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ]
+  },
+  {
+    "n": 7,
+    "k": 8,
+    "hidden_ratio": "1/2",
+    "retained": "1",
+    "witness": [
+      [
+        3,
+        "1/2",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ]
+  },
+  {
+    "n": 7,
+    "k": 8,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          7
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 8,
+    "k": 1,
+    "hidden_ratio": "0",
+    "retained": "0",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          8
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "0"
+    ]
+  },
+  {
+    "n": 8,
+    "k": 1,
+    "hidden_ratio": "1/2",
+    "retained": "1/2",
+    "witness": [
+      [
+        5,
+        "1/19",
+        "19/70"
+      ],
+      [
+        5,
+        "2/3",
+        "51/70"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          8
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 8,
+    "k": 1,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          8
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 8,
+    "k": 2,
+    "hidden_ratio": "0",
+    "retained": "36/119",
+    "witness": [
+      [
+        3,
+        "0",
+        "9/17"
+      ],
+      [
+        4,
+        "0",
+        "8/17"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          3,
+          5
+        ],
+        "12/17"
+      ],
+      [
+        [
+          4,
+          4
+        ],
+        "5/17"
+      ]
+    ],
+    "line": [
+      "36/119",
+      "-18/119"
+    ]
+  },
+  {
+    "n": 8,
+    "k": 2,
+    "hidden_ratio": "1/2",
+    "retained": "9/16",
+    "witness": [
+      [
+        3,
+        "1/2",
+        "5/6"
+      ],
+      [
+        6,
+        "1/2",
+        "1/6"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          7
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1/8",
+      "7/8"
+    ]
+  },
+  {
+    "n": 8,
+    "k": 2,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          8
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 8,
+    "k": 4,
+    "hidden_ratio": "0",
+    "retained": "61/112",
+    "witness": [
+      [
+        3,
+        "0",
+        "3/4"
+      ],
+      [
+        4,
+        "0",
+        "1/4"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          2,
+          4
+        ],
+        "5/16"
+      ],
+      [
+        [
+          1,
+          1,
+          3,
+          3
+        ],
+        "11/16"
+      ]
+    ],
+    "line": [
+      "61/112",
+      "-1/8"
+    ]
+  },
+  {
+    "n": 8,
+    "k": 4,
+    "hidden_ratio": "1/2",
+    "retained": "11/16",
+    "witness": [
+      [
+        6,
+        "1/2",
+        "11/24"
+      ],
+      [
+        7,
+        "3/11",
+        "143/1344"
+      ],
+      [
+        7,
+        "5/9",
+        "195/448"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          5
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "3/8",
+      "5/8"
+    ]
+  },
+  {
+    "n": 8,
+    "k": 4,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          8
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 8,
+    "k": 8,
+    "hidden_ratio": "0",
+    "retained": "1",
+    "witness": [
+      [
+        2,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ]
+  },
+  {
+    "n": 8,
+    "k": 8,
+    "hidden_ratio": "1/2",
+    "retained": "1",
+    "witness": [
+      [
+        4,
+        "0",
+        "1/14"
+      ],
+      [
+        5,
+        "7/13",
+        "13/14"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ]
+  },
+  {
+    "n": 8,
+    "k": 8,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          8
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 1,
+    "hidden_ratio": "0",
+    "retained": "0",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          9
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "0"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 1,
+    "hidden_ratio": "1/2",
+    "retained": "1/2",
+    "witness": [
+      [
+        1,
+        "1",
+        "29/60"
+      ],
+      [
+        4,
+        "1/31",
+        "31/60"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          9
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 1,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          9
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 2,
+    "hidden_ratio": "0",
+    "retained": "2/7",
+    "witness": [
+      [
+        4,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          3,
+          6
+        ],
+        "2/5"
+      ],
+      [
+        [
+          4,
+          5
+        ],
+        "3/5"
+      ]
+    ],
+    "line": [
+      "2/7",
+      "-4/105"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 2,
+    "hidden_ratio": "1/2",
+    "retained": "5/9",
+    "witness": [
+      [
+        1,
+        "1",
+        "1/8"
+      ],
+      [
+        5,
+        "3/7",
+        "7/8"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          8
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1/9",
+      "8/9"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 2,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          9
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 4,
+    "hidden_ratio": "0",
+    "retained": "53/105",
+    "witness": [
+      [
+        3,
+        "0",
+        "2/5"
+      ],
+      [
+        4,
+        "0",
+        "3/5"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          3,
+          4
+        ],
+        "9/10"
+      ],
+      [
+        [
+          1,
+          2,
+          2,
+          4
+        ],
+        "1/10"
+      ]
+    ],
+    "line": [
+      "53/105",
+      "-11/90"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 4,
+    "hidden_ratio": "1/2",
+    "retained": "2/3",
+    "witness": [
+      [
+        6,
+        "1/2",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          6
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1/3",
+      "2/3"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 4,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          9
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 8,
+    "hidden_ratio": "0",
+    "retained": "8/9",
+    "witness": [
+      [
+        4,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "8/9",
+      "-1/9"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 8,
+    "hidden_ratio": "1/2",
+    "retained": "49/54",
+    "witness": [
+      [
+        6,
+        "1/3",
+        "1/4"
+      ],
+      [
+        7,
+        "5/9",
+        "3/4"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "23/27",
+      "1/9"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 8,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          9
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 16,
+    "hidden_ratio": "0",
+    "retained": "1",
+    "witness": [
+      [
+        4,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 16,
+    "hidden_ratio": "1/2",
+    "retained": "1",
+    "witness": [
+      [
+        6,
+        "1/2",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ]
+  },
+  {
+    "n": 9,
+    "k": 16,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          9
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 1,
+    "hidden_ratio": "0",
+    "retained": "0",
+    "witness": [
+      [
+        1,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          10
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "0"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 1,
+    "hidden_ratio": "1/2",
+    "retained": "1/2",
+    "witness": [
+      [
+        3,
+        "4/11",
+        "55/106"
+      ],
+      [
+        7,
+        "11/17",
+        "51/106"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          10
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 1,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          10
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 2,
+    "hidden_ratio": "0",
+    "retained": "20/77",
+    "witness": [
+      [
+        4,
+        "0",
+        "6/11"
+      ],
+      [
+        5,
+        "0",
+        "5/11"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          4,
+          6
+        ],
+        "5/11"
+      ],
+      [
+        [
+          5,
+          5
+        ],
+        "6/11"
+      ]
+    ],
+    "line": [
+      "20/77",
+      "0"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 2,
+    "hidden_ratio": "1/2",
+    "retained": "11/20",
+    "witness": [
+      [
+        5,
+        "1/2",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          9
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1/10",
+      "9/10"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 2,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          10
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 4,
+    "hidden_ratio": "0",
+    "retained": "11/23",
+    "witness": [
+      [
+        3,
+        "0",
+        "5/23"
+      ],
+      [
+        4,
+        "0",
+        "15/23"
+      ],
+      [
+        5,
+        "0",
+        "3/23"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          4,
+          4
+        ],
+        "7/23"
+      ],
+      [
+        [
+          1,
+          3,
+          3,
+          3
+        ],
+        "16/23"
+      ]
+    ],
+    "line": [
+      "11/23",
+      "-22/69"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 4,
+    "hidden_ratio": "1/2",
+    "retained": "13/20",
+    "witness": [
+      [
+        6,
+        "1/2",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          7
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "3/10",
+      "7/10"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 4,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          10
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 8,
+    "hidden_ratio": "0",
+    "retained": "33/40",
+    "witness": [
+      [
+        4,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "33/40",
+      "-7/40"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 8,
+    "hidden_ratio": "1/2",
+    "retained": "704/815",
+    "witness": [
+      [
+        6,
+        "1/2",
+        "148/163"
+      ],
+      [
+        7,
+        "2/5",
+        "15/326"
+      ],
+      [
+        8,
+        "3/5",
+        "15/326"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "112/163"
+      ],
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "51/163"
+      ]
+    ],
+    "line": [
+      "629/815",
+      "30/163"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 8,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          10
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 16,
+    "hidden_ratio": "0",
+    "retained": "1",
+    "witness": [
+      [
+        4,
+        "0",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 16,
+    "hidden_ratio": "1/2",
+    "retained": "1",
+    "witness": [
+      [
+        9,
+        "1/2",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "1",
+      "0"
+    ]
+  },
+  {
+    "n": 10,
+    "k": 16,
+    "hidden_ratio": "1",
+    "retained": "1",
+    "witness": [
+      [
+        1,
+        "1",
+        "1"
+      ]
+    ],
+    "partition_strategy": [
+      [
+        [
+          10
+        ],
+        "1"
+      ]
+    ],
+    "line": [
+      "0",
+      "1"
+    ]
+  }
+]
