@@ -69,6 +69,42 @@ Poslední aproximace závisí na modelu. Jestliže do dalšího kroku zbývá v 
 | Změna časování | Poměr rozlišil součet a maximum intenzit v 1 189 z 1 200 dávek. | Při známém časovém měřítku stačil průměr délky kroku. |
 | Skutečné vstupy | U dvou záznamů s vlastním rostoucím oknem vycházely průměry 0,3370 a 0,3379. | Po 12 opakováních na scénu zůstávají k dispozici jen dvě scény. |
 
+## Reprodukční podklady
+
+Všechny tři archivy obsahují původní výpočty, dokumentaci, výstupy a vnitřní seznam SHA-256. Pro přímé čtení jsme z nich vedle archivů vybrali zprávy, registry, zdrojové soubory a kontrolní tabulky. Vnitřní cesty v jednotlivých návodech se vztahují k rozbaleným archivům.
+
+| Fáze | Zpráva | Data a kontrola | Úplný archiv |
+|---|---|---|---|
+| První dvě kola | [Hledani_konstanty.pdf](search/output/pdf/Hledani_konstanty.pdf) | [120 definic](search/Registr_struktur.csv) · [oddělení tříd](search/universality/audit/box_gaps.md) | [Reprodukce_vyzkumu.zip](search/Reprodukce_vyzkumu.zip) |
+| Nové kritérium | [Univerzalita_za_poruch.pdf](stability/output/pdf/Univerzalita_za_poruch.pdf) | [360 pravidel](stability/Registr_poruch.csv) · [vyřazené návrhy](stability/v2/ledger/rejected.csv) · [330 číslic](stability/v2/data/stabilni.txt) | [Reprodukce_poruch.zip](stability/Reprodukce_poruch.zip) |
+| Aplikace | [Vyuziti_R2.pdf](applications/Vyuziti_R2.pdf) | [Odvození](applications/MATEMATIKA.md) · [kalkulačka](applications/Kalkulacka_R2.html) · [kód testu](applications/efficiency.cpp) | [Reprodukce_R2.zip](applications/Reprodukce_R2.zip) |
+
+**Kalkulačka.** Uložte HTML soubor a otevřete ho v prohlížeči. Funguje offline. Přijímá i délky kroků v milisekundách po jednotlivých úlohách. Výsledek závisí na předpokladech uvedených v kalkulačce.
+
+**Rychlá kontrola.** Následující příkazy z kořene repozitáře vyžadují pouze standardní knihovnu Pythonu. První kontroluje oba stupně kontrolních součtů, souhlas přiložených kopií s archivy, původní i nové porovnání a z dílčích dat znovu spočítá chyby, rozlišení časování a výsledky obou kamerových záznamů. Druhý navíc obnoví všechny tři úplné projekty v nové složce. Zvolte dosud neexistující cestu.
+
+```sh
+python experiments/issue-20-r2-waiting/verify.py
+python experiments/issue-20-r2-waiting/verify.py --extract ../r2-reproduction
+```
+
+**Přepočet experimentů.** V samostatných prostředích s příslušnými požadavky zvolte v rozbalené složce požadovanou fázi. Příkazy níže jsou určeny ke spuštění vždy ze složky dané fáze. Výpočet obnovuje soubory, pracujte na kopii. Výchozí kontrola používá již archivované výsledky. Úplný přepočet má volbu `--full` a může vyžadovat stažení externích dat.
+
+| Složka | Kontrola | Podrobnosti |
+|---|---|---|
+| `search` | `python reproduce.py --integrity` | [První průzkum](search/README.md) |
+| `stability` | `python v2/run.py --integrity` | [Pět poruch](stability/README.md) |
+| `applications` | `python run.py --integrity` | [Použití R₂](applications/README.md) |
+
+V archivu zůstávají i velké mezivýsledky, například tabulka `applications/results/synthetic.csv`. Původní datové soubory kamery a úplný výpis OEIS nejsou součástí repozitáře. Ukládáme postup získání, kontrolní součty a výsledky. Podklady obsahují pouze studii a její reprodukční soubory.
+
+### Co si přečíst před replikací
+
+- [Opravený protokol](stability/v2/universality/protocol.md) a [doplněk F](stability/v2/universality/protocol_F.md) odlišují shodu nezávislých metod na 50 číslicích od shody každé poruchy se základem na 30 číslicích.
+- [Definice F](stability/v2/spec/F/spec.md), [první řešitel](stability/v2/solve/F/solve.py), [nezávislá metoda](stability/v2/check/F/verify.py), [konečné meze a asymptotika](stability/v2/extension/README.md) a [oponentura](stability/v2/skepticF/audit.md) dokumentují matematické předpoklady.
+- [Rozsah filtru](stability/v2/filter/MEZE.md) zachycuje přesné meze testů i otevřené kombinace. Absence zásahu nedokazuje algebraickou nezávislost.
+- [Plán](applications/plan.md), [doplňkové zkoušky](applications/followup.md) a [ověření na nových semenech](applications/efficiency.md) rozlišují průzkum a následné hodnocení. Výsledky zahrnují [chybu odhadů](applications/results/efficiency_summary.csv), [párový bootstrap](applications/results/paired.json), [diagnostiku časování](applications/results/clock_summary.csv) a [přenos kalibrace](applications/results/transfer.csv).
+
 ## Zdroje a otevřená kontrola
 
 - [Gallager, kap. 4, rovnice (4.15)](https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/931ffa0940899c27f34b71ad64fd2bb0_MIT6_262S11_chap04.pdf#page=14) a [Virtamo, M/G/1](https://ecs.syr.edu/faculty/fawcett/handouts/CSE681summer/Lecture10/queueNotes/E_lect11.pdf#page=2) popisují obecné vztahy pro zbývající dobu a čekání.

@@ -1,0 +1,312 @@
+{
+  "total": {
+    "draws": 234,
+    "assessed": 228,
+    "unused": 6,
+    "accepted": 120,
+    "rejected": 108,
+    "duplicates": 12,
+    "recognized": 0,
+    "rejections_by_reason": {
+      "affine": 1,
+      "branch_weight": 4,
+      "contraction": 4,
+      "degree": 1,
+      "duplicate": 12,
+      "edges": 28,
+      "edges+factors": 15,
+      "edges+lengths": 2,
+      "exchange": 5,
+      "factors": 18,
+      "lengths": 2,
+      "margins": 3,
+      "nonprimitive": 1,
+      "occupied": 5,
+      "powers": 2,
+      "rank_one": 1,
+      "symmetric": 4
+    }
+  },
+  "rounds": {
+    "1": {
+      "draws": 78,
+      "assessed": 78,
+      "unused": 0,
+      "accepted": 60,
+      "rejected": 18,
+      "duplicates": 5,
+      "recognized": 0,
+      "rejections_by_reason": {
+        "degree": 1,
+        "duplicate": 5,
+        "nonprimitive": 1,
+        "occupied": 5,
+        "powers": 2,
+        "symmetric": 4
+      }
+    },
+    "2": {
+      "draws": 156,
+      "assessed": 150,
+      "unused": 6,
+      "accepted": 60,
+      "rejected": 90,
+      "duplicates": 7,
+      "recognized": 0,
+      "rejections_by_reason": {
+        "affine": 1,
+        "branch_weight": 4,
+        "contraction": 4,
+        "duplicate": 7,
+        "edges": 28,
+        "edges+factors": 15,
+        "edges+lengths": 2,
+        "exchange": 5,
+        "factors": 18,
+        "lengths": 2,
+        "margins": 3,
+        "rank_one": 1
+      }
+    }
+  },
+  "families": {
+    "A1": {
+      "draws": 10,
+      "assessed": 10,
+      "unused": 0,
+      "accepted": 10,
+      "rejected": 0,
+      "duplicates": 0,
+      "recognized": 0,
+      "rejections_by_reason": {}
+    },
+    "B1": {
+      "draws": 11,
+      "assessed": 11,
+      "unused": 0,
+      "accepted": 10,
+      "rejected": 1,
+      "duplicates": 0,
+      "recognized": 0,
+      "rejections_by_reason": {
+        "nonprimitive": 1
+      }
+    },
+    "C1": {
+      "draws": 10,
+      "assessed": 10,
+      "unused": 0,
+      "accepted": 10,
+      "rejected": 0,
+      "duplicates": 0,
+      "recognized": 0,
+      "rejections_by_reason": {}
+    },
+    "D1": {
+      "draws": 17,
+      "assessed": 17,
+      "unused": 0,
+      "accepted": 10,
+      "rejected": 7,
+      "duplicates": 2,
+      "recognized": 0,
+      "rejections_by_reason": {
+        "duplicate": 2,
+        "occupied": 5
+      }
+    },
+    "E1": {
+      "draws": 17,
+      "assessed": 17,
+      "unused": 0,
+      "accepted": 10,
+      "rejected": 7,
+      "duplicates": 3,
+      "recognized": 0,
+      "rejections_by_reason": {
+        "duplicate": 3,
+        "symmetric": 4
+      }
+    },
+    "F1": {
+      "draws": 13,
+      "assessed": 13,
+      "unused": 0,
+      "accepted": 10,
+      "rejected": 3,
+      "duplicates": 0,
+      "recognized": 0,
+      "rejections_by_reason": {
+        "degree": 1,
+        "powers": 2
+      }
+    },
+    "A2": {
+      "draws": 23,
+      "assessed": 23,
+      "unused": 0,
+      "accepted": 10,
+      "rejected": 13,
+      "duplicates": 2,
+      "recognized": 0,
+      "rejections_by_reason": {
+        "affine": 1,
+        "branch_weight": 4,
+        "duplicate": 2,
+        "exchange": 5,
+        "rank_one": 1
+      }
+    },
+    "B2": {
+      "draws": 15,
+      "assessed": 15,
+      "unused": 0,
+      "accepted": 10,
+      "rejected": 5,
+      "duplicates": 5,
+      "recognized": 0,
+      "rejections_by_reason": {
+        "duplicate": 5
+      }
+    },
+    "C2": {
+      "draws": 13,
+      "assessed": 13,
+      "unused": 0,
+      "accepted": 10,
+      "rejected": 3,
+      "duplicates": 0,
+      "recognized": 0,
+      "rejections_by_reason": {
+        "margins": 3
+      }
+    },
+    "D2": {
+      "draws": 16,
+      "assessed": 10,
+      "unused": 6,
+      "accepted": 10,
+      "rejected": 0,
+      "duplicates": 0,
+      "recognized": 0,
+      "rejections_by_reason": {}
+    },
+    "E2": {
+      "draws": 14,
+      "assessed": 14,
+      "unused": 0,
+      "accepted": 10,
+      "rejected": 4,
+      "duplicates": 0,
+      "recognized": 0,
+      "rejections_by_reason": {
+        "contraction": 4
+      }
+    },
+    "F2": {
+      "draws": 75,
+      "assessed": 75,
+      "unused": 0,
+      "accepted": 10,
+      "rejected": 65,
+      "duplicates": 0,
+      "recognized": 0,
+      "rejections_by_reason": {
+        "edges": 28,
+        "edges+factors": 15,
+        "edges+lengths": 2,
+        "factors": 18,
+        "lengths": 2
+      }
+    }
+  },
+  "codes_cs": {
+    "accepted": "Zařazeno",
+    "duplicate": "Opakování téhož systému po sjednocení zápisu",
+    "occupied": "Jiný systém se stejnou již zastoupenou dvojicí (q,b)",
+    "symmetric": "Shodné exponenty p=q vedou k rovným podílům",
+    "nonprimitive": "Koeficienty a, b, c mají společného dělitele většího než 1",
+    "degree": "Stupeň polynomu P je menší než 5",
+    "powers": "Exponenty mají společného dělitele většího než 1",
+    "square": "Polynom P má násobný kořen",
+    "recognized": "Rozpoznán známý systém",
+    "same_branches": "Obě větve jsou totožné",
+    "same_lengths": "Shoda multimnožin délek bloků do 96 včetně",
+    "exchange": "Symetrie u=v určuje výsledek 1/2",
+    "branch_weight": "Při w=u nebo w=v ztrácí jedna větev po vytknutí vlastní kvadratický člen",
+    "rank_one": "Kvadratická forma má hodnost jedna, protože w²=u·v",
+    "affine": "Při 2w=u+v je exponent pro pevnou celkovou velikost afinní funkcí velikosti levé větve",
+    "margins": "Barvy 1 a 2 mají shodné počty potomků obou krajních barev 0 a 3",
+    "contraction": "Nesplněna podmínka kontrakce 2r≤b²",
+    "unused": "Předem vylosováno a po přijetí deseti systémů již nevyužito",
+    "edges": "Nesprávné pořadí okrajů otvoru (L≥U)",
+    "factors": "Nesprávné pořadí dělitelů výšek (p≤q)",
+    "lengths": "Délky D, H, L, U mají společného dělitele většího než 1",
+    "edges+factors": "Současně platí L≥U a p≤q",
+    "edges+lengths": "Platí L≥U a délky D, H, L, U mají společného dělitele většího než 1"
+  },
+  "notes_cs": [
+    "Čísla tahů začínají v každé rodině od jedné. Seed má v registru původní datový typ.",
+    "Sloupec duplicita_tahu ukazuje na první výskyt i tehdy, když byl tento výskyt také vyřazen. Pak je duplicita_ID prázdné.",
+    "U D1 ukazuje obsazená_dvojice_ID na dříve přijaté ID se stejnou dvojicí (q,b). Jde o samostatnou podmínku výběru.",
+    "Po vyřazení pokračuje obsazování téhož místa následujícím tahem. Výsledný tah a ID označují první následně přijatý systém, u přijatého tahu jej samotný.",
+    "Původní parametry se obnovují ze seedu. Při sjednocení zápisu se u A1 seřadí b,c, u C1 větve a u E1 dvojice p,q. U B1 se krátí a,b,c a u F1 váhy největším společným dělitelem.",
+    "Otisk je kód rodiny a sjednocený zápis parametrů. U C1 se místo parametrů používá seřazený seznam délek bloků do 96 včetně násobností a bloku 0. SHA-256 se počítá z textu otisku v UTF-8 bez koncového odřádkování.",
+    "Různé otisky odlišují záznamy v tomto výběru. Samy o sobě nedokazují rozdílnost hodnot invariantů ani novost systémů.",
+    "Počet rozpoznaných systémů vychází jen z posouzení uvedeného ve specifikacích.",
+    "V A2 se při porovnání otisků připouští záměna větví. Parametry u a v zůstávají v původním pořadí, protože určují orientaci události. Případy u=v jsou odděleně vykázány jako symetrické.",
+    "V C2 se pro otisk použije lexikograficky nejmenší tabulka mezi 24 přejmenováními barev. Původní parametry obsahují také index v katalogu 68 376 tabulek, počítaný od nuly.",
+    "V D2 se zachovává počáteční poloha periody. Původní parametry obsahují i vylosované desetibitové číslo. Tahy 11 až 16 pocházejí z úvodní dávky a po naplnění výběru se už neposuzovaly. Nemají náhradu.",
+    "Ve F2 se délky D,H,L,U krátí největším společným dělitelem. Některé tahy porušují více podmínek. V součtech se každá kombinace důvodů počítá jako jedno vyřazení."
+  ],
+  "source_sha256": {
+    "A1": {
+      "spec.md": "193ee24aaf0a4d5b5f03de9243266d5305a212a642eaa93e03c38c1944318059",
+      "spec.json": "813d4bf1cd6858fadfbf3cc716df49c7311a2a2373fa581c2d29691d1731d275"
+    },
+    "B1": {
+      "spec.md": "0bfe43e7800de5cc2aae3cbc0d0cb694ff4b4202d42adfa62ce77c56d26dcb95",
+      "spec.json": "46d23c799126658ac51563a5e3cb00337a8008ce657f7ee06258cd936677bad4"
+    },
+    "C1": {
+      "spec.md": "862d44b5e6a98f0252abc8dce911bdec9d5c3b9b693459c94123230ce3ac69a4",
+      "spec.json": "85cfbb3bb250118c3003fee18e226bfd939a672ea33fce9249442119402d871a"
+    },
+    "D1": {
+      "spec.md": "01e75f3e5c5f483f6a21f4f3bd34d4b43a95f9baf21b2f0e7830eee7be6ad9ee",
+      "spec.json": "d118bfb235dd5dc8958ff139f0317d4658e5d34eaa229258826c9b1bd76ef878"
+    },
+    "E1": {
+      "spec.md": "f0a5c286eaf8e30773e22cacfa081458a15886bc4e646c39ff86dd1387e28ba7",
+      "spec.json": "f043bcf7b11f4f9bd6d5f13ca75f88ddc008f22f103f3289f7f7b40ef61e0371"
+    },
+    "F1": {
+      "spec.md": "453bc719c855f0153421978d4cbdfbffd83d341a385fc4ee0cdc34efc40bb90f",
+      "spec.json": "da3815dfc793b2081c4f29c79b35fe1eac8ae15caeed1fca9bd8d85ccc058b8b"
+    },
+    "A2": {
+      "spec.md": "8c32a0936fdbbfb75a19ec2fd38a9a9cbc1f04b9a490a9cdacd61f835acc8d13",
+      "spec.json": "e1527380369032329f3a9900acdcbad912e42ef880109396898b4c9edccccc8e"
+    },
+    "B2": {
+      "spec.md": "170d826aa29de6f401e24016da5020f3a95349fa2fd27bc41796006fb7dbb4f9",
+      "spec.json": "cc228b7d1fd96803e48191683b3516013d533699d301e94710016c03c58b8368"
+    },
+    "C2": {
+      "spec.md": "b35c65e565e49c769eedf337063449067232062e1e56e95f1f8c35a57a7d4658",
+      "spec.json": "1752b2d7b7a4cfb7b2ccf0cc213abd2b5a32fb8b60cf4f99a21132e15f36c50c"
+    },
+    "D2": {
+      "spec.md": "a6cb284aa06e5bb547424b895d0cc1512d4c47d730c1565176670cdbb2a65cf4",
+      "spec.json": "c2cb6363853c9d65c1e7d07a9a6aec3b7942c05668fa5f353c527830b6cfa65c"
+    },
+    "E2": {
+      "spec.md": "3979ea74299529e8277c26d2e0ed6d737885912b678f86e8f05df4689c6d69b7",
+      "spec.json": "1fde0b4e3cdd3a0f220054cd6249176b58b5457fa1ba60620b334c58b27251fb"
+    },
+    "F2": {
+      "spec.md": "47ddf68a47dc6c6db42621f78eab8e55ece6f9535e6fabbcfa115b8e8a6308c7",
+      "spec.json": "a90af7f573cc4c876cfa3d4e03d9a5c0bab737d99d5bd22958810cb577e7ea5c"
+    }
+  }
+}

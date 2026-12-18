@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+/applications/cache/
+/applications/results/synthetic.csv

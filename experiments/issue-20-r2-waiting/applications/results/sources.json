@@ -1,0 +1,28 @@
+[
+  {
+    "name": "shapes_rotation",
+    "url": "https://rpg.ifi.uzh.ch/datasets/davis/shapes_rotation.zip",
+    "sha256": "56aade6bf53dcf73e8fe40905ccac8385cd7606bc9a85103bf2c9f9045117551",
+    "rows": 23126288,
+    "kept": 18380039,
+    "first_ns": 0,
+    "last_ns": 59798386001,
+    "time_ns": 59798386001,
+    "backward": 0,
+    "ties": 3297560,
+    "rate_hz": 307366.80752040085
+  },
+  {
+    "name": "shapes_translation",
+    "url": "https://rpg.ifi.uzh.ch/datasets/davis/shapes_translation.zip",
+    "sha256": "83f46d6906a1d43ebda80e744b67ea221d5d183a6d82a875ec9297e1c5faac6f",
+    "rows": 17363976,
+    "kept": 13873134,
+    "first_ns": 0,
+    "last_ns": 59736244000,
+    "time_ns": 59736244000,
+    "backward": 0,
+    "ties": 2145109,
+    "rate_hz": 232239.81072529434
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "common_significant_digits": 60,
+  "solvers": {
+    "first": {
+      "input": "4.66920160910299067185320382046620161725818557747576863274565",
+      "comparison": {
+        "name": "Feigenbaum delta",
+        "same_sign_and_integer_part": true,
+        "common_fractional_digits": 59,
+        "prefix_match": true,
+        "rounded_match": true,
+        "absolute_error": "1.343004134330211E-60",
+        "relative_error": "2.876303588416304E-61"
+      },
+      "value_sha256": "4a5f03c5e3e03319cc40a26d99bd0990f5794aec4672f3d804a68c7879c35c62"
+    },
+    "second": {
+      "input": "4.66920160910299067185320382046620161725818557747576863274565",
+      "comparison": {
+        "name": "Feigenbaum delta",
+        "same_sign_and_integer_part": true,
+        "common_fractional_digits": 59,
+        "prefix_match": true,
+        "rounded_match": true,
+        "absolute_error": "1.343004134330211E-60",
+        "relative_error": "2.876303588416304E-61"
+      },
+      "value_sha256": "4a5f03c5e3e03319cc40a26d99bd0990f5794aec4672f3d804a68c7879c35c62"
+    }
+  },
+  "finite_orbits": {
+    "quadratic": {
+      "period": 32768,
+      "ratio": "4.669201608892069097374902068064",
+      "abs_deviation": "2.10922e-10"
+    },
+    "cosine": {
+      "period": 32768,
+      "ratio": "4.669201608063644572103375090318",
+      "abs_deviation": "1.03935e-9"
+    },
+    "quartic": {
+      "period": 32768,
+      "ratio": "4.669201611398708989883517305813",
+      "abs_deviation": "2.29572e-9"
+    }
+  },
+  "decision": "PASS"
+}

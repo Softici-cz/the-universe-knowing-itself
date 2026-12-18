@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>R₂ · Čekání ve frontě</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#153440;background:#f4f6f3;font:16px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1020px;margin:auto;padding:30px 26px}
+header{display:flex;justify-content:space-between;font-size:12px;letter-spacing:1.55px;font-weight:720;color:#07695e;border-bottom:1px solid #c7d7d2;padding-bottom:12px}h1{font:600 clamp(31px,4.2vw,45px)/1.07 Georgia,serif;margin:26px 0 12px;letter-spacing:-.7px}h2{font-size:18px;margin:0 0 14px}p{margin:7px 0}main>p{max-width:790px}section{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:21px 0}article,details{background:#fff;border:1px solid #d3dfdc;border-radius:12px;padding:24px}label{font-weight:620;font-size:15px;display:block;margin:12px 0 4px}small,.hint{color:#48616b;font-size:14px}.value{float:right;color:#036b5e}input,textarea,button{font:inherit;color:inherit}input[type=text],textarea{width:100%;border:1px solid #91aba8;border-radius:7px;background:#fbfdfc;padding:9px 10px}input[type=range]{width:100%;margin:7px 0 3px;accent-color:#087368}input:focus,button:focus,textarea:focus,summary:focus{outline:3px solid #eba979;outline-offset:3px}.dark{background:#112f40;color:white;border:0;display:flex;flex-direction:column;justify-content:space-between}.dark h2{color:#b6ede2}.big{font-size:clamp(34px,4vw,47px);display:block;letter-spacing:-1.6px;font-weight:580;line-height:1.25;margin:5px 0 7px}.dark .hint{color:#c7dce5}.line{display:flex;justify-content:space-between;align-items:baseline;gap:6px;border-top:1px solid #355161;margin-top:12px;padding-top:10px;font-size:14px}.line b{white-space:nowrap}nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}button{font-size:14px;cursor:pointer;background:white;padding:7px 13px;border-radius:20px;border:1px solid #9bb9b4;color:#046453;font-weight:600}button:hover,button[aria-pressed=true]{color:white;background:#096c62}aside{background:#fbecd9;border-left:4px solid #b75a27;padding:13px 17px;margin:18px 0}details{margin-top:12px;padding:16px 21px}summary{font-weight:660;cursor:pointer}details p{font-size:15px;margin-top:10px}#err{color:#fadaa8}#msg{white-space:pre-line;font-size:15px}#case{font-size:14px;line-height:1.5;padding-top:11px;color:#c7dce5}footer{color:#4d666b;font-size:13px;margin:18px 0}#log{font:14px/1.4 monospace;margin:10px 0 6px}#plot{width:100%;height:auto;display:block;margin-top:10px}#pnt{fill:#fff;stroke:#0b7567;stroke-width:3}
+@media(max-width:730px){main{padding:18px 15px}section{grid-template-columns:1fr}article{padding:19px}header{font-size:10px}button{padding:7px 10px}.big{font-size:38px}}
+</style></head>
+<body><main>
+<header><span>RESEARCH &nbsp; / &nbsp; R₂</span><span>VÝPOČET BEZ PŘIPOJENÍ</span></header>
+<h1>Od dalšího kroku k čekání ve frontě</h1>
+<p>Pokud máte časové značky dílčích kroků, můžete v modelu F01 odhadnout, jak dlouho příchozí úloha čeká před začátkem obsluhy. Vzorec předpokládá jediného obsluhujícího a nezávislé úlohy.</p>
+<nav aria-label="Příklady"><button id="a">Příklad 100 ms</button><button id="b">Měření v SimPy</button><button id="c">SimPy se ztrátou 10 %</button></nav>
+<section>
+<article><h2>Vstupní údaje</h2>
+<label for="w">Čekání do dalšího záznamu v ms</label>
+<input type="text" inputmode="decimal" id="w" value="100" maxlength="24">
+<p class="hint">Průměr od náhodného okamžiku během práce. Běžný průměr délek kroků sem nepatří.</p>
+<label for="util">Využití obsluhy <span class="value" id="uval"></span></label>
+<input type="range" min="1" max="99" value="75" step="1" id="util">
+<label for="p">Známá ztráta vnitřních událostí <span class="value" id="pval"></span></label>
+<input type="range" min="0" max="30" value="0" step="0.5" id="p">
+<p class="hint">Použijte jen pro nezávislé náhodné ztráty. Dokončení každé úlohy se musí vždy zaznamenat.</p>
+</article>
+<article class="dark" aria-live="polite">
+<div><h2>Průměrné čekání ve frontě</h2>
+<span class="big" id="out"></span>
+<span id="err"></span><p class="hint" id="hint"></p></div>
+<div>
+<div class="line"><span>Do konce právě běžící úlohy</span><b id="end"></b></div>
+<div class="line"><span>Použitý poměr R(p)</span><b id="factor"></b></div>
+<div class="line"><span>Bez korekce ztrát</span><b id="noadjust"></b></div>
+<div class="line"><span>Při použití prostého 0,30</span><b id="rough"></b></div>
+<div id="case"></div></div></article>
+</section>
+<aside><strong>Kdy je výpočet použitelný</strong>
+<p>Úlohy musí odpovídat skokovému růstu ve dvou dimenzích, kde se sčítá slabá základní intenzita a intenzita úměrná ploše. Výpočet používá limitu pro slabé buzení. Fronta musí být stabilní, s Poissonovými příchody, bez priorit a s obsluhou v pořadí příchodu. Z neověřených dat lze získat jen ilustrativní scénář.</p></aside>
+<details><summary>Výpočet z vlastních časů kroků</summary>
+<p>Vložte jednu dokončenou úlohu na řádek. Pište délky všech zaznamenaných kroků v milisekundách včetně posledního. Oddělte je mezerou nebo středníkem. Přijímáme desetinnou čárku i tečku. Vynechte časy nečinnosti. Data zůstávají v prohlížeči.</p>
+<textarea aria-label="Délky kroků v milisekundách" id="log" rows="5" spellcheck="false" placeholder="30 50 10&#10;60 80&#10;12,5 15 45"></textarea>
+<button id="use">Vyhodnotit a dosadit</button> <button id="clear">Vymazat</button>
+<p id="msg" role="status"></p></details>
+<details><summary>Vzorce, předpoklady a přesnost</summary>
+<p>Je-li τ délka kroku a T součet délek v jedné úloze, pak průměr do další události při náhodné kontrole je w = Στ² / (2 Στ). Průměr do konce právě probíhající úlohy je v = ΣT² / (2 ΣT). Jejich poměr je Στ² / ΣT². Tyto popisné vztahy platí pro celý záznam dokončených úloh i bez modelu F01.</p>
+<p>Pro předpokládanou frontu M/G/1 platí Pollaczekův–Chinčinův vztah E[W] = ρ v / (1 − ρ). Modelová náhrada v ≈ w / R(p) využívá tabulku pro pravděpodobnost ztráty p. Bez ztrát je R(0) ≈ 0,29939202834. Žádné procento ztráty se z dat automaticky neodhaduje.</p>
+<p>U intervalů zatížených dlouhými vzácnými úlohami může být výběrová chyba velká. Pro představu v testu s úplným záznamem a 100 000 obsluhami na dávku dosáhla odmocnina průměrné čtvercové relativní chyby asi 3,45 %. Tento výsledek neudává chybu vašich dat. Přenos na jiný proces je potřeba ověřit na nezávislém vzorku.</p>
+<p>V použitém modelu začíná čtverec s rovnoměrným poloměrem mezi 0 a 1. V každém kroku se poloměr zvětší o vzdálenost podnětu od středu v maximové normě. Po dosažení jedné začíná další úloha. Limitní poměr předpokládá rovnoměrné rozložení bodů v malých oknech, exponenciální čekání a skoky násobené faktorem 1 + √U pro rovnoměrné U. Podrobnosti, omezení, zdroje a kód jsou v přiložené studii a archivu.</p></details>
+<footer>RESEARCH &nbsp; · &nbsp; 18. 12. 2026 &nbsp; · &nbsp; Modelová kalkulačka pro F01</footer></main>
+<script>
+'use strict';
+const by=id=>document.getElementById(id),grid=[0.2993920283400994, 0.30052821770301147, 0.30167260247523364, 0.3028252676897448, 0.3039862995193824, 0.3051557852955254, 0.30633381352714073, 0.30752047392019927, 0.30871585739747104, 0.3099200561187074, 0.31113316350121933, 0.31235527424086096, 0.3135864843334269, 0.3148268910964735, 0.3160765931915739, 0.3173356906470155, 0.31860428488095216, 0.31988247872501957, 0.32117037644842583, 0.3224680837825281, 0.32377570794590604, 0.3250933576699444, 0.3264211432249366, 0.32775917644672087, 0.3291075707638627, 0.3304664412253956, 0.33183590452913364, 0.33321607905057, 0.3346070848723748, 0.33600904381450714, 0.33742207946495556, 0.33884631721112324, 0.3402818842718717, 0.34172890973024167, 0.3431875245668644, 0.34465786169408386, 0.34614005599080405, 0.34763424433808177, 0.3491405656554817, 0.35065916093821364, 0.35219017329507113, 0.35373374798719104, 0.3552900324676554, 0.3568591764219565, 0.3584413318093465, 0.3600366529050948, 0.3616452963436755, 0.3632674211629094, 0.3649031888490843, 0.366552763383079, 0.3682163112875173, 0.36989400167497766, 0.37158600629728716, 0.3732924995959268, 0.3750136587535784, 0.3767496637468416, 0.3785006974001534, 0.380266945440941, 0.3820485965560403, 0.3838458424494155, 0.3856588779012121],ex=[101.18403020641311, 109.4105234481634, 339.3239825097737];
+const fmt=(x,n=2)=>x.toLocaleString('cs-CZ',{maximumFractionDigits:n}), ms=v=>v<0.01&&v>0?v.toExponential(3).replace('.',',')+' ms':fmt(v,2)+' ms';
+let from='',measured=0;
+const val=x=>Number(x.trim().replace(',','.'));
+function show(){
+ const w=val(by('w').value),rho=+by('util').value/100,p=+by('p').value,k=rho/(1-rho),r=grid[Math.round(p*2)];
+ by('uval').textContent=fmt(rho*100)+' %';by('pval').textContent=fmt(p)+' %';by('factor').textContent=fmt(r,8);
+ for(const id of ['err','out','end','noadjust','rough','hint','case'])by(id).textContent='';
+ if(!(w>0 && w<=1e12)){by('err').textContent='Zadejte kladnou hodnotu v milisekundách, nejvýše 10¹².';return;}
+ by('out').textContent=ms(k*w/r);by('end').textContent=ms(w/r);
+ by('noadjust').textContent=ms(k*w/grid[0]);by('rough').textContent=ms(k*w/.30);
+ by('hint').textContent='Využití '+fmt(rho*100)+' % násobí dobu do dokončení faktorem '+fmt(k,3)+'.';
+ if(measured)by('case').textContent=from+' Přímo z celkových délek vychází odhad čekání ve frontě '+ms(k*measured)+'.';
+}
+function select(id){for(const i of ['a','b','c'])by(i).setAttribute('aria-pressed',String(i===id))}
+function preset(i){
+ select(i);by('util').value=75;by('p').value=i==='c'?10:0;
+ by('w').value=i==='a'?'100':ex[i==='b'?0:1].toFixed(7).replace('.',',');
+ measured=i==='a'?0:ex[2];from='SimPy, 1 200 000 úloh.';by('msg').textContent='';show();
+}
+for(const id of ['a','b','c'])by(id).onclick=()=>preset(id);
+for(const id of ['w','p','util'])by(id).oninput=()=>{select('');if(id==='w'){measured=0;by('msg').textContent='';}show()};
+by('log').oninput=()=>{by('msg').textContent=''};
+by('clear').onclick=()=>{by('log').value='';by('msg').textContent='';preset('a')};
+by('use').onclick=()=>{
+ const rows=by('log').value.trim().split(/\r?\n/).filter(t=>t.trim()),m=by('msg');
+ if(!rows.length){m.textContent='Vložte nejméně jeden řádek s délkami.';return}
+ let t=0,s=0,d=0,h4=0;
+ for(let j=0;j<rows.length;j++){
+    let total=0;
+    for(const a of rows[j].trim().split(/[;\s]+/)){
+       const v=val(a);
+       if(!(Number.isFinite(v)&&v>0&&v<=1e12)){m.textContent='Na řádku '+(j+1)+' je neplatná nebo nekladná délka.';return}
+       d+=v*v;total+=v;
+    }
+    t+=total;s+=total*total;h4+=total**4;
+ }
+ if(!(s>0&&t>0&&h4>0&&Number.isFinite(h4))){m.textContent='Časy jsou mimo číselný rozsah.';return}
+ measured=s/(2*t);from='Vlastní měření.';select('');by('w').value=String(d/(2*t)).replace('.',',');
+ m.textContent='Dokončených úloh '+fmt(rows.length)+' · naměřený poměr '+fmt(d/s,6)+' · do konce úlohy '+ms(measured)+'.\nEfektivní počet podle vah T² je '+fmt(s*s/h4,1)+'. Čím menší je vůči počtu úloh, tím více rozhodují o výsledku dlouhé úlohy. Zkontrolujte také nastavenou ztrátu událostí.';show();
+};
+preset('a');
+</script></body></html>

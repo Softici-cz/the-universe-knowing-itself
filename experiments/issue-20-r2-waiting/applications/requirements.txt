@@ -1,0 +1,6 @@
+numpy==2.3.5
+pandas==2.2.3
+simpy==4.1.1
+scipy==1.17.0
+python-flint==0.9.0
+reportlab==4.4.10

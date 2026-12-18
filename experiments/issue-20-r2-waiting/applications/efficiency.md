@@ -1,0 +1,5 @@
+# Ověření nápadu na novém vzorku
+
+Při průzkumu hlavní simulace jsme zjistili, že odhad průměrného čekání z délky dílčích kroků přes R₂ má nižší výběrový rozptyl než běžný odhad založený na celkových délkách úloh. Na jiných náhodných proudech to nyní zkusíme potvrdit.
+
+Před porovnáním volíme homogenní pravidlo, β/a = 0,0001 a intenzitu β = 5 za sekundu. Cílem je odhadnout střední čekání ve frontě při známém využití 75 %. Vyhodnotíme 1 000 nových nezávislých dávek po 100 000 obsluhách, ve všech metodách stejné úlohy. Změříme odmocninu průměrné čtvercové relativní chyby (RMSRE) a průměrnou absolutní relativní chybu. Cílová hodnota je vymezena analytickým intervalem. Ukážeme nejhorší i nejlepší možné skóre vzhledem k této nejistotě a párový bootstrap dávek kolem středu intervalu. Srovnáme empirickou metodu celých úloh, metodu dílčích čekání dělených hodnotou R₂, totéž s 0,30, vliv 10 % nezaznamenaných vnitřních událostí a pro orientaci také předpověď při známé hodnotě β. Přístup ke známému β je dodatečná informace.

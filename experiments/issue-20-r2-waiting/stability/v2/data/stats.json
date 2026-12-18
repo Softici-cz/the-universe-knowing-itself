@@ -1,0 +1,199 @@
+{
+  "counts": {
+    "algdep": 204,
+    "algdep_hit": 4,
+    "pure": 204,
+    "linear": 204,
+    "pair": 3264,
+    "blocks": 157692,
+    "triple": 9520,
+    "configurations": 170884
+  },
+  "minima": {
+    "pure": 5117621,
+    "linear": 59270451,
+    "pair": 255738567,
+    "blocks": 217447952,
+    "triple": 1324417
+  },
+  "comparisons": {
+    "A": {
+      "states": 60,
+      "methods_pass_50": 60,
+      "methods_min_prefix": 330,
+      "changes": {
+        "match": 0,
+        "different": 50,
+        "inconclusive": 0
+      },
+      "groups": {
+        "match": 0,
+        "different": 10,
+        "inconclusive": 0
+      }
+    },
+    "B": {
+      "states": 60,
+      "methods_pass_50": 60,
+      "methods_min_prefix": 330,
+      "changes": {
+        "match": 19,
+        "different": 31,
+        "inconclusive": 0
+      },
+      "groups": {
+        "match": 0,
+        "different": 10,
+        "inconclusive": 0
+      }
+    },
+    "C": {
+      "states": 60,
+      "methods_pass_50": 60,
+      "methods_min_prefix": 330,
+      "changes": {
+        "match": 50,
+        "different": 0,
+        "inconclusive": 0
+      },
+      "groups": {
+        "match": 10,
+        "different": 0,
+        "inconclusive": 0
+      }
+    },
+    "D": {
+      "states": 60,
+      "methods_pass_50": 60,
+      "methods_min_prefix": 330,
+      "changes": {
+        "match": 0,
+        "different": 50,
+        "inconclusive": 0
+      },
+      "groups": {
+        "match": 0,
+        "different": 10,
+        "inconclusive": 0
+      }
+    },
+    "E": {
+      "states": 60,
+      "methods_pass_50": 60,
+      "methods_min_prefix": 330,
+      "changes": {
+        "match": 50,
+        "different": 0,
+        "inconclusive": 0
+      },
+      "groups": {
+        "match": 10,
+        "different": 0,
+        "inconclusive": 0
+      }
+    },
+    "A-D": {
+      "states": 240,
+      "methods_pass_50": 240,
+      "methods_min_prefix": 330,
+      "changes": {
+        "match": 69,
+        "different": 131,
+        "inconclusive": 0
+      },
+      "groups": {
+        "match": 10,
+        "different": 30,
+        "inconclusive": 0
+      }
+    },
+    "A-E": {
+      "states": 300,
+      "methods_pass_50": 300,
+      "methods_min_prefix": 330,
+      "changes": {
+        "match": 119,
+        "different": 131,
+        "inconclusive": 0
+      },
+      "groups": {
+        "match": 20,
+        "different": 30,
+        "inconclusive": 0
+      }
+    },
+    "F": {
+      "states": 60,
+      "methods_pass_50": 60,
+      "methods_min_prefix": 330,
+      "changes": {
+        "match": 50,
+        "different": 0,
+        "inconclusive": 0
+      },
+      "groups": {
+        "match": 10,
+        "different": 0,
+        "inconclusive": 0
+      }
+    }
+  },
+  "snapshot": {
+    "sha256": "4be041d20ec4541b4d1c7959fae5b9b28e427ff830570c7224532650fddfb68e",
+    "header": [
+      "# OEIS Sequence Data (http://oeis.org/stripped.gz)",
+      "# Last Modified: December 16 05:59 UTC 2026",
+      "# Use of this content is governed by the",
+      "# OEIS End-User License: http://oeis.org/LICENSE"
+    ],
+    "rows": 402872
+  },
+  "accepted": 360,
+  "full_proposals": 805,
+  "omitted": {
+    "table": 4,
+    "word": 1,
+    "rule": 405,
+    "unused": 40
+  },
+  "B_counts": [
+    3,
+    0,
+    0,
+    0,
+    3,
+    0,
+    3,
+    4,
+    4,
+    2
+  ],
+  "algebraic_degrees": {
+    "A": {
+      "15": 6,
+      "14": 6,
+      "17": 6,
+      "22": 6,
+      "19": 6,
+      "18": 6,
+      "20": 6,
+      "21": 6,
+      "23": 6,
+      "16": 6
+    },
+    "B": {
+      "3": 24,
+      "5": 12,
+      "7": 15,
+      "1": 9
+    },
+    "C": {
+      "1": 60
+    },
+    "D": {
+      "12": 6,
+      "13": 24,
+      "14": 30
+    }
+  }
+}

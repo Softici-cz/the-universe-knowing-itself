@@ -1,0 +1,4 @@
+# The archived byte streams and corresponding copies are verified with SHA-256.
+* -text
+*.zip binary
+*.pdf binary
