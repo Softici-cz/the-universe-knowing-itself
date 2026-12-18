@@ -6,7 +6,7 @@
 
 Could a civilization that has never seen a circle discover π? Give two observers the same sequence of independent readings from one continuous distribution. One [counts pairs that straddle a reference value](research/01-pi-without-circles.md), including the final pair that fails. The mean count, excluding the reference, is **π**. The other [counts through the first drop](research/02-e-at-the-first-descent.md). The mean is **e**.
 
-[τ and σ](#two-constants-from-one-game) · [Questions over time](#can-every-question-have-its-day) · [Main results](#what-can-an-observer-discover) · [Experiments](#try-the-experiments) · [All 26 notes](#research-notes) · [Origins](#where-the-question-came-from)
+[τ and σ](#two-constants-from-one-game) · [Questions over time](#can-every-question-have-its-day) · [Main results](#what-can-an-observer-discover) · [Experiments](#try-the-experiments) · [All 27 notes](#research-notes) · [Origins](#where-the-question-came-from)
 
 ## Two constants from one game
 
@@ -80,6 +80,7 @@ $$
 | [Can a normal decimal be predicted?](research/25-when-randomness-depends-on-the-observer.md) | Every fixed suffix rule scores 10% in the limit. A growing window gives 34 errors on the first million digits of $X_{3,7}$ and approaches 100% accuracy. |
 | [Can a descendant help its creator?](research/24-learning-from-descendants.md) | In the nine-place model a useful hint cuts the verifier's mean cost from **5.35 to 3.89** readings. Even a bad hint can be checked. The sender's work is additional. |
 | [Can one bit reveal the direction of a film?](research/26-arrow-of-time.md) | On a three-site ring, watching one site gives **50%** accuracy. Watching the sites in turn gives **96.08%** after twelve steps. Both observers save one bit per frame. |
+| [How much geometry survives in three counts?](research/27-block-order.md) | Two short patterns give sharp volume bounds. A random source can have exactly the same limiting density as a deterministic one. |
 | [How long must an observer watch a repeating signal?](research/quadratic-waiting/) | In a slowly switching binary chain, the best waiting time for one fixed finite-state test grows as the **square of the correlation time**. Knowing the refresh rate reduces the order to linear. [Read the proof (PDF)](research/quadratic-waiting/quadratic-waiting.pdf) |
 
 **[Can a world identify its creator?](research/24-learning-from-descendants.md#could-a-response-identify-the-creator)** If two mechanisms give the same conditional responses to every available action, even a learner that adapts its questions cannot distinguish them. A new intervention can change the answer.
@@ -146,6 +147,7 @@ Two sensors collect the same total energy. Can you tell which one accelerated st
 | [24 · What Can a World Learn from Its Descendants?](research/24-learning-from-descendants.md) | What can a creator learn from a source it cannot trust? |
 | [25 · When Randomness Depends on the Observer](research/25-when-randomness-depends-on-the-observer.md) | How can a normal number yield a million correct predictions from 28 digits? |
 | [26 · Can an Observer Discover the Arrow of Time with One Bit?](research/26-arrow-of-time.md) | Which comparisons, correlations and references make a direction visible? |
+| [27 · Block Order and Hyperbolic Volume](research/27-block-order.md) | Which arrangements maximize the loss per switch, and where does the density of independent blocks reach its minimum? |
 
 **Another experiment.** Download [Two Observers, One Stream](https://github.com/Softici-cz/the-universe-knowing-itself/raw/refs/heads/main/experiments/two-observers.html) as an HTML file and open it locally. You can also [run the Python checks](experiments/README.md) or [browse the evidence by type](research/README.md).
 

@@ -1,0 +1,40 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=20mm,top=20mm,bottom=22mm,headheight=27pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,booktabs,longtable,array,calc,titlesec,graphicx,fancyhdr,xcolor,hyperref}
+\setmainfont{Noto Serif}[Scale=.975]
+\setsansfont{Noto Sans}[Scale=.95]
+\setmonofont{DejaVu Sans Mono}[Scale=.84]
+\definecolor{ink}{HTML}{1B3145}
+\definecolor{teal}{HTML}{006F68}
+\definecolor{muted}{HTML}{50677A}
+\definecolor{linecol}{HTML}{BFD4D8}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={@TITLE@},pdfauthor={The Universe Knowing Itself contributors},pdfsubject={Research Note 27, preprint v1}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\bfseries\color{teal}RESEARCH\quad\color{muted} @SERIES@}
+\fancyhead[R]{\sffamily\small\color{muted}@DATE@}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height .85pt\hfill}}
+\fancyfoot[L]{\sffamily\small\color{muted}The Universe Knowing Itself\quad /\quad @NOTE@}
+\fancyfoot[R]{\sffamily\small\bfseries\color{teal}\thepage\quad/\quad \pageref*{endpage}}
+\titleformat{\section}{\sffamily\bfseries\fontsize{23}{26}\selectfont\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\bfseries\fontsize{19}{23}\selectfont\color{ink}}{}{0pt}{}
+\titleformat{\subsubsection}{\sffamily\bfseries\fontsize{13}{16}\selectfont\color{teal}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\titlespacing*{\subsection}{0pt}{0pt}{8pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{3pt}
+\setcounter{secnumdepth}{-1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\setlength{\emergencystretch}{3em}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\LTpre}{3pt}\setlength{\LTpost}{4pt}
+\renewcommand{\arraystretch}{1.1}
+\newcommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcommand{\pandocbounded}[1]{#1}
+\newcommand{\passthrough}[1]{#1}
+\begin{document}
+\color{ink}
+\raggedright
+\linespread{1.10}\selectfont
+\input{body}\label{endpage}
+\end{document}
